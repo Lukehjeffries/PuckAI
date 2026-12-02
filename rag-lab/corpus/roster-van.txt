@@ -1,0 +1,59 @@
+Source: https://api-web.nhle.com/v1/roster/VAN/current. The server redirected to https://api-web.nhle.com/v1/roster/VAN/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Vancouver Canucks (VAN) roster has 16 forwards, 9 defensemen, and 3 goalies.
+
+Arshdeep Bains is a left wing (L) for the Vancouver Canucks. He wears sweater number 13, shoots/catches left, and is 6'0" (72 inches) and 184 pounds. Born 2001-01-09 in Surrey, BC, CAN. Player ID 8483395.
+
+Brock Boeser is a right wing (R) for the Vancouver Canucks. He wears sweater number 6, shoots/catches right, and is 6'1" (73 inches) and 208 pounds. Born 1997-02-25 in Burnsville, MN, USA. Player ID 8478444.
+
+Filip Chytil is a center (C) for the Vancouver Canucks. He wears sweater number 77, shoots/catches left, and is 6'2" (74 inches) and 210 pounds. Born 1999-09-05 in Kromeriz, CZE. Player ID 8480078.
+
+Paul Cotter is a left wing (L) for the Vancouver Canucks. He wears sweater number 47, shoots/catches left, and is 6'2" (74 inches) and 213 pounds. Born 1999-11-16 in Canton, MI, USA. Player ID 8481032.
+
+Jake DeBrusk is a left wing (L) for the Vancouver Canucks. He wears sweater number 74, shoots/catches left, and is 6'1" (73 inches) and 198 pounds. Born 1996-10-17 in Edmonton, AB, CAN. Player ID 8478498.
+
+Brendan Gallagher is a right wing (R) for the Vancouver Canucks. He wears sweater number 7, shoots/catches right, and is 5'9" (69 inches) and 185 pounds. Born 1992-05-06 in Edmonton, AB, CAN. Player ID 8475848.
+
+Linus Karlsson is a center (C) for the Vancouver Canucks. He wears sweater number 94, shoots/catches right, and is 6'1" (73 inches) and 178 pounds. Born 1999-11-16 in Landsbro, SWE. Player ID 8481024.
+
+Jonathan Lekkerimäki is a right wing (R) for the Vancouver Canucks. He wears sweater number 88, shoots/catches right, and is 5'11" (71 inches) and 172 pounds. Born 2004-07-24 in Tullinge, SWE. Player ID 8483476.
+
+Ty Mueller is a center (C) for the Vancouver Canucks. He wears sweater number 39, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 2003-02-26 in Edmonton, AB, CAN. Player ID 8484406.
+
+Drew O'Connor is a left wing (L) for the Vancouver Canucks. He wears sweater number 18, shoots/catches left, and is 6'4" (76 inches) and 209 pounds. Born 1998-06-09 in Chatham, NJ, USA. Player ID 8482055.
+
+Liam Ohgren is a left wing (L) for the Vancouver Canucks. He wears sweater number 92, shoots/catches left, and is 6'0" (72 inches) and 187 pounds. Born 2004-01-28 in Stockholm, SWE. Player ID 8483499.
+
+Elias Pettersson is a center (C) for the Vancouver Canucks. He wears sweater number 40, shoots/catches left, and is 6'2" (74 inches) and 176 pounds. Born 1998-11-12 in Sundsvall, SWE. Player ID 8480012.
+
+Jacob Quillan is a center (C) for the Vancouver Canucks. He wears sweater number 62, shoots/catches left, and is 6'1" (73 inches) and 204 pounds. Born 2002-02-02 in Dartmouth, NS, CAN. Player ID 8484901.
+
+Cole Reinhardt is a left wing (L) for the Vancouver Canucks. He wears sweater number 29, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 2000-02-01 in Calgary, AB, CAN. Player ID 8481133.
+
+Marco Rossi is a center (C) for the Vancouver Canucks. He wears sweater number 23, shoots/catches left, and is 5'9" (69 inches) and 182 pounds. Born 2001-09-23 in Feldkirch, AUT. Player ID 8482079.
+
+Chase Wouters is a center (C) for the Vancouver Canucks. He wears sweater number 21, shoots/catches right, and is 6'0" (72 inches) and 182 pounds. Born 2000-02-08 in North Battleford, SK, CAN. Player ID 8481163.
+
+Guillaume Brisebois is a defenseman (D) for the Vancouver Canucks. He wears sweater number 55, shoots/catches left, and is 6'2" (74 inches) and 175 pounds. Born 1997-07-21 in Longueuil, QC, CAN. Player ID 8478465.
+
+Zeev Buium is a defenseman (D) for the Vancouver Canucks. He wears sweater number 8, shoots/catches left, and is 6'0" (72 inches) and 183 pounds. Born 2005-12-07 in San Diego, CA, USA. Player ID 8484798.
+
+Cameron Crotty is a defenseman (D) for the Vancouver Canucks. He wears sweater number 51, shoots/catches right, and is 6'3" (75 inches) and 212 pounds. Born 1999-05-05 in Ottawa, ON, CAN. Player ID 8480075.
+
+Filip Hronek is a defenseman (D) for the Vancouver Canucks. He wears sweater number 17, shoots/catches right, and is 6'0" (72 inches) and 190 pounds. Born 1997-11-02 in Hradec Kralove, CZE. Player ID 8479425.
+
+Kirill Kudryavtsev is a defenseman (D) for the Vancouver Canucks. He wears sweater number 59, shoots/catches left, and is 5'11" (71 inches) and 200 pounds. Born 2004-02-05 in Yaroslavl, RUS. Player ID 8483467.
+
+Jamie Oleksiak is a defenseman (D) for the Vancouver Canucks. He wears sweater number 4, shoots/catches left, and is 6'7" (79 inches) and 252 pounds. Born 1992-12-21 in Toronto, ON, CAN. Player ID 8476467.
+
+Elias Pettersson is a defenseman (D) for the Vancouver Canucks. He wears sweater number 25, shoots/catches left, and is 6'2" (74 inches) and 185 pounds. Born 2004-02-16 in Vasteras, SWE. Player ID 8483678.
+
+Luke Schenn is a defenseman (D) for the Vancouver Canucks. He wears sweater number 2, shoots/catches right, and is 6'2" (74 inches) and 225 pounds. Born 1989-11-02 in Saskatoon, SK, CAN. Player ID 8474568.
+
+Tom Willander is a defenseman (D) for the Vancouver Canucks. He wears sweater number 5, shoots/catches right, and is 6'1" (73 inches) and 180 pounds. Born 2005-02-09 in Stockholm, SWE. Player ID 8484240.
+
+Thatcher Demko is a goalie (G) for the Vancouver Canucks. He wears sweater number 35, shoots/catches left, and is 6'4" (76 inches) and 192 pounds. Born 1995-12-08 in San Diego, CA, USA. Player ID 8477967.
+
+Kevin Lankinen is a goalie (G) for the Vancouver Canucks. He wears sweater number 32, shoots/catches left, and is 6'2" (74 inches) and 198 pounds. Born 1995-04-28 in Helsinki, FIN. Player ID 8480947.
+
+Leevi Meriläinen is a goalie (G) for the Vancouver Canucks. He wears sweater number 31, shoots/catches left, and is 6'3" (75 inches) and 186 pounds. Born 2002-08-13 in Oulu, FIN. Player ID 8482447.

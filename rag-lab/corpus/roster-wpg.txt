@@ -1,0 +1,53 @@
+Source: https://api-web.nhle.com/v1/roster/WPG/current. The server redirected to https://api-web.nhle.com/v1/roster/WPG/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Winnipeg Jets (WPG) roster has 14 forwards, 9 defensemen, and 2 goalies.
+
+Morgan Barron is a center (C) for the Winnipeg Jets. He wears sweater number 36, shoots/catches left, and is 6'4" (76 inches) and 220 pounds. Born 1998-12-02 in Halifax, NS, CAN. Player ID 8480289.
+
+Viggo Björck is a center (C) for the Winnipeg Jets. He wears sweater number 61, shoots/catches right, and is 5'9" (69 inches) and 177 pounds. Born 2008-03-12 in Stockholm, SWE. Player ID 8486025.
+
+Kyle Connor is a left wing (L) for the Winnipeg Jets. He wears sweater number 81, shoots/catches left, and is 6'1" (73 inches) and 183 pounds. Born 1996-12-09 in Shelby Township, MI, USA. Player ID 8478398.
+
+Alex Iafallo is a left wing (L) for the Winnipeg Jets. He wears sweater number 9, shoots/catches left, and is 6'0" (72 inches) and 201 pounds. Born 1993-12-21 in Eden, NY, USA. Player ID 8480113.
+
+Cole Koepke is a left wing (L) for the Winnipeg Jets. He wears sweater number 45, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 1998-05-17 in Two Harbors, MN, USA. Player ID 8481043.
+
+Adam Lowry is a center (C) for the Winnipeg Jets. He wears sweater number 17, shoots/catches left, and is 6'5" (77 inches) and 210 pounds. Born 1993-03-29 in St. Louis, MO, USA. Player ID 8476392.
+
+Dawson Mercer is a center (C) for the Winnipeg Jets. He wears sweater number 19, shoots/catches right, and is 6'0" (72 inches) and 180 pounds. Born 2001-10-27 in Carbonear, NL, CAN. Player ID 8482110.
+
+Vladislav Namestnikov is a center (C) for the Winnipeg Jets. He wears sweater number 7, shoots/catches left, and is 6'0" (72 inches) and 181 pounds. Born 1992-11-22 in Zhukovskiy, RUS. Player ID 8476480.
+
+Nino Niederreiter is a right wing (R) for the Winnipeg Jets. He wears sweater number 62, shoots/catches left, and is 6'2" (74 inches) and 218 pounds. Born 1992-09-08 in Chur, CHE. Player ID 8475799.
+
+Cole Perfetti is a center (C) for the Winnipeg Jets. He wears sweater number 91, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 2002-01-01 in Whitby, ON, CAN. Player ID 8482149.
+
+Isak Rosen is a right wing (R) for the Winnipeg Jets. He wears sweater number 27, shoots/catches left, and is 6'0" (72 inches) and 185 pounds. Born 2003-03-15 in Solna, SWE. Player ID 8482765.
+
+Mark Scheifele is a center (C) for the Winnipeg Jets. He wears sweater number 55, shoots/catches right, and is 6'3" (75 inches) and 207 pounds. Born 1993-03-15 in Kitchener, ON, CAN. Player ID 8476460.
+
+Gabriel Vilardi is a center (C) for the Winnipeg Jets. He wears sweater number 13, shoots/catches right, and is 6'3" (75 inches) and 216 pounds. Born 1999-08-16 in Kingston, ON, CAN. Player ID 8480014.
+
+Brayden Yager is a center (C) for the Winnipeg Jets. He wears sweater number 29, shoots/catches right, and is 5'11" (71 inches) and 180 pounds. Born 2005-01-03 in Saskatoon, SK, CAN. Player ID 8484242.
+
+Tyrel Bauer is a defenseman (D) for the Winnipeg Jets. He wears sweater number 77, shoots/catches right, and is 6'3" (75 inches) and 207 pounds. Born 2002-03-23 in Calgary, AB, CAN. Player ID 8482459.
+
+Dylan DeMelo is a defenseman (D) for the Winnipeg Jets. He wears sweater number 2, shoots/catches right, and is 6'1" (73 inches) and 194 pounds. Born 1993-05-01 in London, ON, CAN. Player ID 8476331.
+
+Mario Ferraro is a defenseman (D) for the Winnipeg Jets. He wears sweater number 38, shoots/catches left, and is 5'11" (71 inches) and 200 pounds. Born 1998-09-17 in Toronto, ON, CAN. Player ID 8479983.
+
+Haydn Fleury is a defenseman (D) for the Winnipeg Jets. He wears sweater number 24, shoots/catches left, and is 6'4" (76 inches) and 207 pounds. Born 1996-07-08 in Carlyle, SK, CAN. Player ID 8477938.
+
+Josh Morrissey is a defenseman (D) for the Winnipeg Jets. He wears sweater number 44, shoots/catches left, and is 6'0" (72 inches) and 195 pounds. Born 1995-03-28 in Calgary, AB, CAN. Player ID 8477504.
+
+Neal Pionk is a defenseman (D) for the Winnipeg Jets. He wears sweater number 4, shoots/catches right, and is 6'0" (72 inches) and 190 pounds. Born 1995-07-29 in Omaha, NE, USA. Player ID 8480145.
+
+Elias Salomonsson is a defenseman (D) for the Winnipeg Jets. He wears sweater number 57, shoots/catches right, and is 6'0" (72 inches) and 172 pounds. Born 2004-08-31 in Skelleftea, SWE. Player ID 8483510.
+
+Dylan Samberg is a defenseman (D) for the Winnipeg Jets. He wears sweater number 54, shoots/catches left, and is 6'4" (76 inches) and 216 pounds. Born 1999-01-24 in Saginaw, MN, USA. Player ID 8480049.
+
+Henry Thrun is a defenseman (D) for the Winnipeg Jets. He wears sweater number 8, shoots/catches left, and is 6'2" (74 inches) and 211 pounds. Born 2001-03-12 in Southborough, MA, USA. Player ID 8481567.
+
+Nico Daws is a goalie (G) for the Winnipeg Jets. He wears sweater number 35, shoots/catches left, and is 6'4" (76 inches) and 205 pounds. Born 2000-12-22 in Munich, DEU. Player ID 8482076.
+
+Stuart Skinner is a goalie (G) for the Winnipeg Jets. He wears sweater number 74, shoots/catches left, and is 6'4" (76 inches) and 215 pounds. Born 1998-11-01 in Edmonton, AB, CAN. Player ID 8479973.

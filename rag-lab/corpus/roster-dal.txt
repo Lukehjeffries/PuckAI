@@ -1,0 +1,55 @@
+Source: https://api-web.nhle.com/v1/roster/DAL/current. The server redirected to https://api-web.nhle.com/v1/roster/DAL/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Dallas Stars (DAL) roster has 15 forwards, 9 defensemen, and 2 goalies.
+
+Jamie Benn is a left wing (L) for the Dallas Stars. He wears sweater number 14, shoots/catches left, and is 6'3" (75 inches) and 210 pounds. Born 1989-07-18 in Victoria, BC, CAN. Player ID 8473994.
+
+Colin Blackwell is a center (C) for the Dallas Stars. He wears sweater number 15, shoots/catches right, and is 5'8" (68 inches) and 181 pounds. Born 1993-03-28 in North Andover, MA, USA. Player ID 8476278.
+
+Oskar Bäck is a center (C) for the Dallas Stars. He wears sweater number 10, shoots/catches left, and is 6'4" (76 inches) and 207 pounds. Born 2000-03-12 in Karlstad, SWE. Player ID 8480840.
+
+Matt Duchene is a center (C) for the Dallas Stars. He wears sweater number 95, shoots/catches left, and is 5'11" (71 inches) and 211 pounds. Born 1991-01-16 in Haliburton, ON, CAN. Player ID 8475168.
+
+Radek Faksa is a center (C) for the Dallas Stars. He wears sweater number 12, shoots/catches left, and is 6'3" (75 inches) and 216 pounds. Born 1994-01-09 in Vitkov, CZE. Player ID 8476889.
+
+Roope Hintz is a center (C) for the Dallas Stars. He wears sweater number 24, shoots/catches left, and is 6'3" (75 inches) and 217 pounds. Born 1996-11-17 in Nokia, FIN. Player ID 8478449.
+
+Justin Hryckowian is a center (C) for the Dallas Stars. He wears sweater number 49, shoots/catches left, and is 5'11" (71 inches) and 198 pounds. Born 2001-02-23 in L'Ile-Bizard, QC, CAN. Player ID 8484829.
+
+Arttu Hyry is a right wing (R) for the Dallas Stars. He wears sweater number 25, shoots/catches right, and is 6'3" (75 inches) and 211 pounds. Born 2001-04-06 in Oulu, FIN. Player ID 8484938.
+
+Wyatt Johnston is a center (C) for the Dallas Stars. He wears sweater number 53, shoots/catches right, and is 6'1" (73 inches) and 187 pounds. Born 2003-05-14 in Toronto, ON, CAN. Player ID 8482740.
+
+Joel Kiviranta is a left wing (L) for the Dallas Stars. He wears sweater number 22, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 1996-03-23 in Vantaa, FIN. Player ID 8481641.
+
+David Perron is a left wing (L) for the Dallas Stars. He wears sweater number 16, shoots/catches right, and is 6'0" (72 inches) and 202 pounds. Born 1988-05-28 in Sherbrooke, QC, CAN. Player ID 8474102.
+
+Mikko Rantanen is a right wing (R) for the Dallas Stars. He wears sweater number 96, shoots/catches left, and is 6'4" (76 inches) and 228 pounds. Born 1996-10-29 in Nousiainen, FIN. Player ID 8478420.
+
+Jason Robertson is a left wing (L) for the Dallas Stars. He wears sweater number 21, shoots/catches left, and is 6'3" (75 inches) and 204 pounds. Born 1999-07-22 in Arcadia, CA, USA. Player ID 8480027.
+
+Tyler Seguin is a center (C) for the Dallas Stars. He wears sweater number 91, shoots/catches right, and is 6'2" (74 inches) and 205 pounds. Born 1992-01-31 in Brampton, ON, CAN. Player ID 8475794.
+
+Sam Steel is a center (C) for the Dallas Stars. He wears sweater number 18, shoots/catches left, and is 6'0" (72 inches) and 185 pounds. Born 1998-02-03 in Ardrossan, AB, CAN. Player ID 8479351.
+
+Lian Bichsel is a defenseman (D) for the Dallas Stars. He wears sweater number 6, shoots/catches left, and is 6'7" (79 inches) and 237 pounds. Born 2004-05-18 in Olten, CHE. Player ID 8483425.
+
+Kyle Burroughs is a defenseman (D) for the Dallas Stars. He wears sweater number 28, shoots/catches right, and is 6'0" (72 inches) and 193 pounds. Born 1995-07-12 in Vancouver, BC, CAN. Player ID 8477335.
+
+Kyle Capobianco is a defenseman (D) for the Dallas Stars. He wears sweater number 20, shoots/catches left, and is 6'3" (75 inches) and 194 pounds. Born 1997-08-13 in Mississauga, ON, CAN. Player ID 8478476.
+
+Thomas Harley is a defenseman (D) for the Dallas Stars. He wears sweater number 55, shoots/catches left, and is 6'3" (75 inches) and 214 pounds. Born 2001-08-19 in Syracuse, NY, USA. Player ID 8481581.
+
+Miro Heiskanen is a defenseman (D) for the Dallas Stars. He wears sweater number 4, shoots/catches left, and is 6'2" (74 inches) and 197 pounds. Born 1999-07-18 in Espoo, FIN. Player ID 8480036.
+
+Esa Lindell is a defenseman (D) for the Dallas Stars. He wears sweater number 23, shoots/catches left, and is 6'3" (75 inches) and 217 pounds. Born 1994-05-23 in Vantaa, FIN. Player ID 8476902.
+
+Nils Lundkvist is a defenseman (D) for the Dallas Stars. He wears sweater number 5, shoots/catches right, and is 6'1" (73 inches) and 194 pounds. Born 2000-07-27 in Pitea, SWE. Player ID 8480878.
+
+Tyler Myers is a defenseman (D) for the Dallas Stars. He wears sweater number 57, shoots/catches right, and is 6'8" (80 inches) and 229 pounds. Born 1990-02-01 in Houston, TX, USA. Player ID 8474574.
+
+Trey Taylor is a defenseman (D) for the Dallas Stars. He wears sweater number 27, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 2002-02-04 in Richmond, BC, CAN. Player ID 8485468.
+
+Casey DeSmith is a goalie (G) for the Dallas Stars. He wears sweater number 1, shoots/catches left, and is 6'0" (72 inches) and 188 pounds. Born 1991-08-13 in Rochester, NH, USA. Player ID 8479193.
+
+Jake Oettinger is a goalie (G) for the Dallas Stars. He wears sweater number 29, shoots/catches left, and is 6'6" (78 inches) and 225 pounds. Born 1998-12-18 in Lakeville, MN, USA. Player ID 8479979.

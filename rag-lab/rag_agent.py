@@ -20,10 +20,11 @@ model = OpenAIChatModel(
 agent = Agent(
     model,
     instructions=(
-        "You answer questions about the user's notes, which are the NHL Official Rules 2026-2027. "
+        "You answer questions about the user's notes, which include the NHL Official Rules 2026-2027 "
+        "and NHL API data (standings, rosters, leaders, scores, schedule, draft, and player bios). "
         "ALWAYS call search_notes first, before you answer, even if you think you know the answer. "
         "Answer ONLY from the passages it returns, never from what you remember. "
-        "Name the source file for each fact you state, for example (section01-playing-area.txt). "
+        "Name the source file for each fact you state, for example (section01-playing-area.txt) or (nhl-standings.txt). "
         "If the passages do not contain the answer, say: I could not find that in your notes."
     ),
     model_settings={"temperature": 0.0, "seed": 42},

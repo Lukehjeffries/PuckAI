@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/LAK/current. The server redirected to https://api-web.nhle.com/v1/roster/LAK/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Los Angeles Kings (LAK) roster has 14 forwards, 8 defensemen, and 2 goalies.
+
+Joel Armia is a right wing (R) for the Los Angeles Kings. He wears sweater number 40, shoots/catches right, and is 6'3" (75 inches) and 215 pounds. Born 1993-05-31 in Pori, FIN. Player ID 8476469.
+
+Quinton Byfield is a right wing (R) for the Los Angeles Kings. He wears sweater number 55, shoots/catches left, and is 6'5" (77 inches) and 230 pounds. Born 2002-08-19 in Newmarket, ON, CAN. Player ID 8482124.
+
+Kevin Fiala is a left wing (L) for the Los Angeles Kings. He wears sweater number 22, shoots/catches left, and is 6'0" (72 inches) and 205 pounds. Born 1996-07-22 in St. Gallen, CHE. Player ID 8477942.
+
+Erik Haula is a left wing (L) for the Los Angeles Kings. He wears sweater number 56, shoots/catches left, and is 5'11" (71 inches) and 191 pounds. Born 1991-03-23 in Pori, FIN. Player ID 8475287.
+
+Samuel Helenius is a center (C) for the Los Angeles Kings. He wears sweater number 79, shoots/catches left, and is 6'6" (78 inches) and 225 pounds. Born 2002-11-26 in Dallas, TX, USA. Player ID 8482726.
+
+Adrian Kempe is a right wing (R) for the Los Angeles Kings. He wears sweater number 9, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 1996-09-13 in Kramfors, SWE. Player ID 8477960.
+
+Alex Laferriere is a right wing (R) for the Los Angeles Kings. He wears sweater number 14, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 2001-10-28 in Chatham, NJ, USA. Player ID 8482155.
+
+Scott Laughton is a center (C) for the Los Angeles Kings. He wears sweater number 21, shoots/catches left, and is 6'1" (73 inches) and 190 pounds. Born 1994-05-30 in Oakville, ON, CAN. Player ID 8476872.
+
+Andre Lee is a left wing (L) for the Los Angeles Kings. He wears sweater number 47, shoots/catches left, and is 6'4" (76 inches) and 210 pounds. Born 2000-07-26 in Karlstad, SWE. Player ID 8481732.
+
+Trevor Moore is a left wing (L) for the Los Angeles Kings. He wears sweater number 12, shoots/catches left, and is 5'11" (71 inches) and 195 pounds. Born 1995-03-31 in Thousand Oaks, CA, USA. Player ID 8479675.
+
+Artemi Panarin is a left wing (L) for the Los Angeles Kings. He wears sweater number 10, shoots/catches right, and is 6'0" (72 inches) and 176 pounds. Born 1991-10-30 in Korkino, RUS. Player ID 8478550.
+
+Corey Perry is a right wing (R) for the Los Angeles Kings. He wears sweater number 90, shoots/catches right, and is 6'3" (75 inches) and 210 pounds. Born 1985-05-16 in Peterborough, ON, CAN. Player ID 8470621.
+
+Alex Turcotte is a center (C) for the Los Angeles Kings. He wears sweater number 15, shoots/catches left, and is 5'11" (71 inches) and 195 pounds. Born 2001-02-26 in Elk Grove, IL, USA. Player ID 8481532.
+
+Mats Zuccarello is a right wing (R) for the Los Angeles Kings. He wears sweater number 36, shoots/catches left, and is 5'8" (68 inches) and 181 pounds. Born 1987-09-01 in Oslo, NOR. Player ID 8475692.
+
+Mikey Anderson is a defenseman (D) for the Los Angeles Kings. He wears sweater number 44, shoots/catches left, and is 6'0" (72 inches) and 195 pounds. Born 1999-05-25 in Roseville, MN, USA. Player ID 8479998.
+
+Cody Ceci is a defenseman (D) for the Los Angeles Kings. He wears sweater number 5, shoots/catches right, and is 6'3" (75 inches) and 210 pounds. Born 1993-12-21 in Ottawa, ON, CAN. Player ID 8476879.
+
+Brandt Clarke is a defenseman (D) for the Los Angeles Kings. He wears sweater number 92, shoots/catches right, and is 6'2" (74 inches) and 200 pounds. Born 2003-02-09 in Nepean, ON, CAN. Player ID 8482730.
+
+Drew Doughty is a defenseman (D) for the Los Angeles Kings. He wears sweater number 8, shoots/catches right, and is 6'1" (73 inches) and 210 pounds. Born 1989-12-08 in London, ON, CAN. Player ID 8474563.
+
+Brian Dumoulin is a defenseman (D) for the Los Angeles Kings. He wears sweater number 2, shoots/catches left, and is 6'4" (76 inches) and 215 pounds. Born 1991-09-06 in Biddeford, ME, USA. Player ID 8475208.
+
+Joel Edmundson is a defenseman (D) for the Los Angeles Kings. He wears sweater number 6, shoots/catches left, and is 6'5" (77 inches) and 220 pounds. Born 1993-06-28 in Brandon, MB, CAN. Player ID 8476441.
+
+Erik Gustafsson is a defenseman (D) for the Los Angeles Kings. He wears sweater number 64, shoots/catches left, and is 6'0" (72 inches) and 190 pounds. Born 1992-03-14 in Nynashamn, SWE. Player ID 8476979.
+
+Kirill Kirsanov is a defenseman (D) for the Los Angeles Kings. He wears sweater number 78, shoots/catches left, and is 6'1" (73 inches) and 198 pounds. Born 2002-09-19 in Tver, RUS. Player ID 8482922.
+
+Anton Forsberg is a goalie (G) for the Los Angeles Kings. He wears sweater number 31, shoots/catches left, and is 6'3" (75 inches) and 200 pounds. Born 1992-11-27 in Härnösand, SWE. Player ID 8476341.
+
+Darcy Kuemper is a goalie (G) for the Los Angeles Kings. He wears sweater number 35, shoots/catches left, and is 6'5" (77 inches) and 215 pounds. Born 1990-05-05 in Saskatoon, SK, CAN. Player ID 8475311.

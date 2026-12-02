@@ -1,0 +1,49 @@
+Source: https://api-web.nhle.com/v1/roster/OTT/current. The server redirected to https://api-web.nhle.com/v1/roster/OTT/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Ottawa Senators (OTT) roster has 15 forwards, 6 defensemen, and 2 goalies.
+
+Michael Amadio is a right wing (R) for the Ottawa Senators. He wears sweater number 22, shoots/catches right, and is 6'1" (73 inches) and 206 pounds. Born 1996-05-13 in Sault Ste. Marie, ON, CAN. Player ID 8478020.
+
+Drake Batherson is a right wing (R) for the Ottawa Senators. He wears sweater number 19, shoots/catches right, and is 6'3" (75 inches) and 209 pounds. Born 1998-04-27 in Fort Wayne, IN, USA. Player ID 8480208.
+
+Andre Burakovsky is a left wing (L) for the Ottawa Senators. He wears sweater number 95, shoots/catches left, and is 6'3" (75 inches) and 203 pounds. Born 1995-02-09 in Klagenfurt, AUT. Player ID 8477444.
+
+Nick Cousins is a center (C) for the Ottawa Senators. He wears sweater number 21, shoots/catches left, and is 5'11" (71 inches) and 191 pounds. Born 1993-07-20 in Belleville, ON, CAN. Player ID 8476393.
+
+Dylan Cozens is a center (C) for the Ottawa Senators. He wears sweater number 24, shoots/catches right, and is 6'3" (75 inches) and 205 pounds. Born 2001-02-09 in Whitehorse, YT, CAN. Player ID 8481528.
+
+William Eklund is a left wing (L) for the Ottawa Senators. He wears sweater number 27, shoots/catches left, and is 5'10" (70 inches) and 185 pounds. Born 2002-10-12 in Stockholm, SWE. Player ID 8482667.
+
+Warren Foegele is a left wing (L) for the Ottawa Senators. He wears sweater number 37, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 1996-04-01 in Markham, ON, CAN. Player ID 8477998.
+
+Claude Giroux is a right wing (R) for the Ottawa Senators. He wears sweater number 28, shoots/catches right, and is 5'11" (71 inches) and 186 pounds. Born 1988-01-12 in Hearst, ON, CAN. Player ID 8473512.
+
+Ridly Greig is a center (C) for the Ottawa Senators. He wears sweater number 71, shoots/catches left, and is 6'0" (72 inches) and 184 pounds. Born 2002-08-08 in Lethbridge, AB, CAN. Player ID 8482092.
+
+Stephen Halliday is a center (C) for the Ottawa Senators. He wears sweater number 34, shoots/catches left, and is 6'4" (76 inches) and 214 pounds. Born 2002-07-02 in Ajax, ON, CAN. Player ID 8483676.
+
+Hayden Hodgson is a right wing (R) for the Ottawa Senators. He wears sweater number 42, shoots/catches right, and is 6'2" (74 inches) and 221 pounds. Born 1996-03-02 in Windsor, ON, CAN. Player ID 8478173.
+
+Shane Pinto is a center (C) for the Ottawa Senators. He wears sweater number 12, shoots/catches right, and is 6'3" (75 inches) and 206 pounds. Born 2000-11-12 in Franklin Square, NY, USA. Player ID 8481596.
+
+Tim Stützle is a center (C) for the Ottawa Senators. He wears sweater number 18, shoots/catches left, and is 6'0" (72 inches) and 187 pounds. Born 2002-01-15 in Viersen, DEU. Player ID 8482116.
+
+Philip Tomasino is a right wing (R) for the Ottawa Senators. He wears sweater number 62, shoots/catches right, and is 6'0" (72 inches) and 190 pounds. Born 2001-07-28 in Mississauga, ON, CAN. Player ID 8481577.
+
+Fabian Zetterlund is a left wing (L) for the Ottawa Senators. He wears sweater number 20, shoots/catches right, and is 5'11" (71 inches) and 208 pounds. Born 1999-08-25 in Karlstad, SWE. Player ID 8480188.
+
+Thomas Chabot is a defenseman (D) for the Ottawa Senators. He wears sweater number 72, shoots/catches left, and is 6'2" (74 inches) and 203 pounds. Born 1997-01-30 in Sainte-Marie, QC, CAN. Player ID 8478469.
+
+Tyler Kleven is a defenseman (D) for the Ottawa Senators. He wears sweater number 43, shoots/catches left, and is 6'5" (77 inches) and 225 pounds. Born 2002-01-10 in Fargo, ND, USA. Player ID 8482095.
+
+Nikolas Matinpalo is a defenseman (D) for the Ottawa Senators. He wears sweater number 33, shoots/catches right, and is 6'3" (75 inches) and 213 pounds. Born 1998-10-05 in Espoo, FIN. Player ID 8484321.
+
+Jake Sanderson is a defenseman (D) for the Ottawa Senators. He wears sweater number 85, shoots/catches left, and is 6'2" (74 inches) and 202 pounds. Born 2002-07-08 in Whitefish, MT, USA. Player ID 8482105.
+
+Jordan Spence is a defenseman (D) for the Ottawa Senators. He wears sweater number 10, shoots/catches right, and is 5'11" (71 inches) and 188 pounds. Born 2001-02-24 in Manly, AUS. Player ID 8481606.
+
+Artem Zub is a defenseman (D) for the Ottawa Senators. He wears sweater number 2, shoots/catches right, and is 6'3" (75 inches) and 201 pounds. Born 1995-10-03 in Khabarovsk, RUS. Player ID 8482245.
+
+Samuel Ersson is a goalie (G) for the Ottawa Senators. He wears sweater number 30, shoots/catches left, and is 6'3" (75 inches) and 194 pounds. Born 1999-10-20 in Falun, SWE. Player ID 8481035.
+
+Linus Ullmark is a goalie (G) for the Ottawa Senators. He wears sweater number 35, shoots/catches left, and is 6'4" (76 inches) and 223 pounds. Born 1993-07-31 in Lugnvik, SWE. Player ID 8476999.

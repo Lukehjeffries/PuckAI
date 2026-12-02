@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/FLA/current. The server redirected to https://api-web.nhle.com/v1/roster/FLA/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Florida Panthers (FLA) roster has 15 forwards, 7 defensemen, and 2 goalies.
+
+Aleksander Barkov is a center (C) for the Florida Panthers. He wears sweater number 16, shoots/catches left, and is 6'3" (75 inches) and 214 pounds. Born 1995-09-02 in Tampere, FIN. Player ID 8477493.
+
+Sam Bennett is a center (C) for the Florida Panthers. He wears sweater number 9, shoots/catches left, and is 6'1" (73 inches) and 193 pounds. Born 1996-06-20 in Holland Landing, ON, CAN. Player ID 8477935.
+
+Lars Eller is a center (C) for the Florida Panthers. He wears sweater number 20, shoots/catches left, and is 6'2" (74 inches) and 207 pounds. Born 1989-05-08 in Rodovre, DNK. Player ID 8474189.
+
+Jonah Gadjovich is a left wing (L) for the Florida Panthers. He wears sweater number 12, shoots/catches left, and is 6'3" (75 inches) and 211 pounds. Born 1998-10-12 in Whitby, ON, CAN. Player ID 8479981.
+
+Garnet Hathaway is a right wing (R) for the Florida Panthers. He wears sweater number 21, shoots/catches right, and is 6'2" (74 inches) and 212 pounds. Born 1991-11-23 in Naples, FL, USA. Player ID 8477903.
+
+Bokondji Imama is a left wing (L) for the Florida Panthers. He wears sweater number 14, shoots/catches left, and is 6'1" (73 inches) and 223 pounds. Born 1996-08-03 in Montréal, QC, CAN. Player ID 8478147.
+
+Anton Lundell is a center (C) for the Florida Panthers. He wears sweater number 15, shoots/catches left, and is 6'1" (73 inches) and 196 pounds. Born 2001-10-03 in Espoo, FIN. Player ID 8482113.
+
+Eetu Luostarinen is a center (C) for the Florida Panthers. He wears sweater number 27, shoots/catches left, and is 6'3" (75 inches) and 191 pounds. Born 1998-09-02 in Siilinjarvi, FIN. Player ID 8480185.
+
+Brad Marchand is a left wing (L) for the Florida Panthers. He wears sweater number 63, shoots/catches left, and is 5'9" (69 inches) and 180 pounds. Born 1988-05-11 in Halifax, NS, CAN. Player ID 8473419.
+
+Sam Reinhart is a center (C) for the Florida Panthers. He wears sweater number 13, shoots/catches right, and is 6'1" (73 inches) and 196 pounds. Born 1995-11-06 in West Vancouver, BC, CAN. Player ID 8477933.
+
+Cole Schwindt is a right wing (R) for the Florida Panthers. He wears sweater number 79, shoots/catches right, and is 6'3" (75 inches) and 210 pounds. Born 2001-04-25 in Kitchener, ON, CAN. Player ID 8481655.
+
+Brady Tkachuk is a left wing (L) for the Florida Panthers. He wears sweater number 8, shoots/catches left, and is 6'4" (76 inches) and 226 pounds. Born 1999-09-16 in Scottsdale, AZ, USA. Player ID 8480801.
+
+Matthew Tkachuk is a left wing (L) for the Florida Panthers. He wears sweater number 19, shoots/catches left, and is 6'2" (74 inches) and 202 pounds. Born 1997-12-11 in Scottsdale, AZ, USA. Player ID 8479314.
+
+Carter Verhaeghe is a center (C) for the Florida Panthers. He wears sweater number 23, shoots/catches left, and is 6'2" (74 inches) and 183 pounds. Born 1995-08-14 in Toronto, ON, CAN. Player ID 8477409.
+
+Sandis Vilmanis is a left wing (L) for the Florida Panthers. He wears sweater number 95, shoots/catches left, and is 6'1" (73 inches) and 192 pounds. Born 2004-01-23 in Riga, LVA. Player ID 8483771.
+
+Uvis Balinskis is a defenseman (D) for the Florida Panthers. He wears sweater number 26, shoots/catches left, and is 6'0" (72 inches) and 196 pounds. Born 1996-08-01 in Ventspils, LVA. Player ID 8484304.
+
+Aaron Ekblad is a defenseman (D) for the Florida Panthers. He wears sweater number 5, shoots/catches right, and is 6'4" (76 inches) and 220 pounds. Born 1996-02-07 in Windsor, ON, CAN. Player ID 8477932.
+
+Gustav Forsling is a defenseman (D) for the Florida Panthers. He wears sweater number 42, shoots/catches left, and is 6'1" (73 inches) and 199 pounds. Born 1996-06-12 in Linkoping, SWE. Player ID 8478055.
+
+Radko Gudas is a defenseman (D) for the Florida Panthers. He wears sweater number 6, shoots/catches right, and is 6'0" (72 inches) and 208 pounds. Born 1990-06-05 in Prague, CZE. Player ID 8475462.
+
+Seth Jones is a defenseman (D) for the Florida Panthers. He wears sweater number 3, shoots/catches right, and is 6'4" (76 inches) and 213 pounds. Born 1994-10-03 in Arlington, TX, USA. Player ID 8477495.
+
+Dmitry Kulikov is a defenseman (D) for the Florida Panthers. He wears sweater number 7, shoots/catches left, and is 6'1" (73 inches) and 212 pounds. Born 1990-10-29 in Lipetsk, RUS. Player ID 8475179.
+
+Niko Mikkola is a defenseman (D) for the Florida Panthers. He wears sweater number 77, shoots/catches left, and is 6'6" (78 inches) and 204 pounds. Born 1996-04-27 in Kiiminki, FIN. Player ID 8478859.
+
+Jacob Markstrom is a goalie (G) for the Florida Panthers. He wears sweater number 25, shoots/catches left, and is 6'6" (78 inches) and 207 pounds. Born 1990-01-31 in Gavle, SWE. Player ID 8474593.
+
+Akira Schmid is a goalie (G) for the Florida Panthers. He wears sweater number 40, shoots/catches left, and is 6'5" (77 inches) and 190 pounds. Born 2000-05-12 in Bern, CHE. Player ID 8481033.

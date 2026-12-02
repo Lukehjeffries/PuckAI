@@ -1,0 +1,57 @@
+Source: https://api-web.nhle.com/v1/player/8478402/landing. Retrieved 2026-12-02 10:08 EST.
+
+Connor McDavid is a C for the Edmonton Oilers (EDM). Sweater number 97. Height 6'2" (74 inches), weight 190 pounds. Shoots/catches left. Born 1997-01-13 in Richmond Hill, Ontario, CAN. Player ID 8478402.
+
+Connor McDavid was drafted in 2015 by EDM, round 1, pick 1 of that round (overall pick 1).
+
+Connor McDavid's 2026-27 regular-season stats: 30 games played, 17 goals, 47 assists, 64 points, 26 plus-minus, 14 penalty minutes, 2 power-play goals, 27 power-play points, 2 shorthanded goals, 2 shorthanded points, 0 game-winning goals, 0 overtime goals, 78 shots, 0.218 shooting percentage.
+
+Connor McDavid's NHL regular-season career totals: 824 games played, 426 goals, 858 assists, 1284 points, 212 plus-minus, 344 penalty minutes, 102 power-play goals, 445 power-play points, 11 shorthanded goals, 21 shorthanded points, 76 game-winning goals, 17 overtime goals, 2791 shots, 0.153 shooting percentage, 21:56 average time on ice, 0.479 faceoff win percentage.
+
+Connor McDavid's NHL playoff career totals: 102 games played, 45 goals, 111 assists, 156 points, 23 plus-minus, 30 penalty minutes, 14 power-play goals, 58 power-play points, 2 shorthanded goals, 3 shorthanded points, 5 game-winning goals, 2 overtime goals, 350 shots, 0.129 shooting percentage, 23:38 average time on ice, 0.461 faceoff win percentage.
+
+Connor McDavid's NHL season-by-season record:
+
+2015-16, regular season, Edmonton Oilers, 45 GP, 16-32-48, plus-minus -1, TOI 18:53.
+
+2016-17, regular season, Edmonton Oilers, 82 GP, 30-70-100, plus-minus 27, TOI 21:08.
+
+2016-17, playoffs, Edmonton Oilers, 13 GP, 5-4-9, plus-minus 3, TOI 22:25.
+
+2017-18, regular season, Edmonton Oilers, 82 GP, 41-67-108, plus-minus 20, TOI 21:33.
+
+2018-19, regular season, Edmonton Oilers, 78 GP, 41-75-116, plus-minus 3, TOI 22:50.
+
+2019-20, regular season, Edmonton Oilers, 64 GP, 34-63-97, plus-minus -6, TOI 21:52.
+
+2019-20, playoffs, Edmonton Oilers, 4 GP, 5-4-9, plus-minus 1, TOI 22:23.
+
+2020-21, regular season, Edmonton Oilers, 56 GP, 33-72-105, plus-minus 21, TOI 22:09.
+
+2020-21, playoffs, Edmonton Oilers, 4 GP, 1-3-4, plus-minus -2, TOI 30:24.
+
+2021-22, regular season, Edmonton Oilers, 80 GP, 44-79-123, plus-minus 28, TOI 22:04.
+
+2021-22, playoffs, Edmonton Oilers, 16 GP, 10-23-33, plus-minus 15, TOI 23:02.
+
+2022-23, regular season, Edmonton Oilers, 82 GP, 64-89-153, plus-minus 22, TOI 22:23.
+
+2022-23, playoffs, Edmonton Oilers, 12 GP, 8-12-20, plus-minus -1, TOI 23:43.
+
+2023-24, regular season, Edmonton Oilers, 76 GP, 32-100-132, plus-minus 35, TOI 21:22.
+
+2023-24, playoffs, Edmonton Oilers, 25 GP, 8-34-42, plus-minus 12, TOI 23:02.
+
+2024-25, regular season, Edmonton Oilers, 67 GP, 26-74-100, plus-minus 20, TOI 22:02.
+
+2024-25, playoffs, Edmonton Oilers, 22 GP, 7-26-33, plus-minus 3, TOI 24:26.
+
+2025-26, regular season, Edmonton Oilers, 82 GP, 48-90-138, plus-minus 17, TOI 22:59.
+
+2025-26, playoffs, Edmonton Oilers, 6 GP, 1-5-6, plus-minus -8, TOI 23:33.
+
+2026-27, regular season, Edmonton Oilers, 30 GP, 17-47-64, plus-minus 26, TOI 23:51.
+
+Connor McDavid's last 5 games: 2026-12-01 vs BUF: 1 goals, 1 assists, 2 points, 2 shots, TOI 25:07. 2026-11-28 at SEA: 1 goals, 1 assists, 2 points, 2 shots, TOI 26:38. 2026-11-27 vs SEA: 1 goals, 0 assists, 1 points, 2 shots, TOI 24:18. 2026-11-24 vs VGK: 1 goals, 0 assists, 1 points, 4 shots, TOI 23:14. 2026-11-22 at STL: 0 goals, 1 assists, 1 points, 2 shots, TOI 26:58.
+
+Connor McDavid's awards: Art Ross Trophy (2025-26, 2022-23, 2021-22, 2020-21, 2017-18, 2016-17); Conn Smythe Trophy (2023-24); Hart Memorial Trophy (2022-23, 2020-21, 2016-17); Maurice “Rocket” Richard Trophy (2022-23); Ted Lindsay Award (2025-26, 2022-23, 2020-21, 2017-18, 2016-17).

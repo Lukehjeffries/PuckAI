@@ -1,0 +1,55 @@
+Source: https://api-web.nhle.com/v1/roster/MTL/current. The server redirected to https://api-web.nhle.com/v1/roster/MTL/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Montréal Canadiens (MTL) roster has 16 forwards, 8 defensemen, and 2 goalies.
+
+Josh Anderson is a right wing (R) for the Montréal Canadiens. He wears sweater number 17, shoots/catches right, and is 6'3" (75 inches) and 226 pounds. Born 1994-05-07 in Burlington, ON, CAN. Player ID 8476981.
+
+Owen Beck is a center (C) for the Montréal Canadiens. He wears sweater number 62, shoots/catches right, and is 6'0" (72 inches) and 199 pounds. Born 2004-02-03 in Port Hope, ON, CAN. Player ID 8483424.
+
+Brett Berard is a left wing (L) for the Montréal Canadiens. He wears sweater number 37, shoots/catches left, and is 5'9" (69 inches) and 175 pounds. Born 2002-09-09 in Providence, RI, USA. Player ID 8482132.
+
+Zachary Bolduc is a right wing (R) for the Montréal Canadiens. He wears sweater number 76, shoots/catches left, and is 6'0" (72 inches) and 187 pounds. Born 2003-02-24 in Trois-Rivières, QC, CAN. Player ID 8482737.
+
+Cole Caufield is a right wing (R) for the Montréal Canadiens. He wears sweater number 13, shoots/catches right, and is 5'8" (68 inches) and 175 pounds. Born 2001-01-02 in Mosinee, WI, USA. Player ID 8481540.
+
+Phillip Danault is a center (C) for the Montréal Canadiens. He wears sweater number 24, shoots/catches left, and is 6'1" (73 inches) and 200 pounds. Born 1993-02-24 in Victoriaville, QC, CAN. Player ID 8476479.
+
+Ivan Demidov is a right wing (R) for the Montréal Canadiens. He wears sweater number 93, shoots/catches left, and is 6'1" (73 inches) and 192 pounds. Born 2005-12-10 in Sergiyev Posad, RUS. Player ID 8484984.
+
+Jake Evans is a center (C) for the Montréal Canadiens. He wears sweater number 71, shoots/catches right, and is 6'0" (72 inches) and 190 pounds. Born 1996-06-02 in Toronto, ON, CAN. Player ID 8478133.
+
+Oliver Kapanen is a center (C) for the Montréal Canadiens. He wears sweater number 91, shoots/catches right, and is 6'2" (74 inches) and 194 pounds. Born 2003-07-29 in Timra, SWE. Player ID 8482775.
+
+Chris Kreider is a left wing (L) for the Montréal Canadiens. He wears sweater number 22, shoots/catches left, and is 6'3" (75 inches) and 232 pounds. Born 1991-04-30 in Boxford, MA, USA. Player ID 8475184.
+
+Dylan Larkin is a center (C) for the Montréal Canadiens. He wears sweater number 89, shoots/catches left, and is 6'1" (73 inches) and 198 pounds. Born 1996-07-30 in Waterford, MI, USA. Player ID 8477946.
+
+Alex Newhook is a center (C) for the Montréal Canadiens. He wears sweater number 15, shoots/catches left, and is 5'11" (71 inches) and 200 pounds. Born 2001-01-28 in St. John's, NL, CAN. Player ID 8481618.
+
+Juraj Slafkovský is a left wing (L) for the Montréal Canadiens. He wears sweater number 20, shoots/catches left, and is 6'3" (75 inches) and 225 pounds. Born 2004-03-30 in Kosice, SVK. Player ID 8483515.
+
+Nick Suzuki is a center (C) for the Montréal Canadiens. He wears sweater number 14, shoots/catches right, and is 5'11" (71 inches) and 207 pounds. Born 1999-08-10 in London, ON, CAN. Player ID 8480018.
+
+Alexandre Texier is a left wing (L) for the Montréal Canadiens. He wears sweater number 85, shoots/catches left, and is 6'1" (73 inches) and 196 pounds. Born 1999-09-13 in Saint-Martin-d'Hères, FRA. Player ID 8480074.
+
+Florian Xhekaj is a left wing (L) for the Montréal Canadiens. He wears sweater number 63, shoots/catches left, and is 6'3" (75 inches) and 195 pounds. Born 2004-06-27 in Hamilton, ON, CAN. Player ID 8484403.
+
+Alexandre Carrier is a defenseman (D) for the Montréal Canadiens. He wears sweater number 45, shoots/catches right, and is 5'11" (71 inches) and 174 pounds. Born 1996-10-08 in Quebec City, QC, CAN. Player ID 8478851.
+
+Noah Dobson is a defenseman (D) for the Montréal Canadiens. He wears sweater number 53, shoots/catches right, and is 6'4" (76 inches) and 200 pounds. Born 2000-01-07 in Summerside, PE, CAN. Player ID 8480865.
+
+Adam Engstrom is a defenseman (D) for the Montréal Canadiens. He wears sweater number 42, shoots/catches left, and is 6'2" (74 inches) and 193 pounds. Born 2003-11-17 in Jarna, SWE. Player ID 8483686.
+
+Kaiden Guhle is a defenseman (D) for the Montréal Canadiens. He wears sweater number 21, shoots/catches left, and is 6'3" (75 inches) and 202 pounds. Born 2002-01-18 in Edmonton, AB, CAN. Player ID 8482087.
+
+Lane Hutson is a defenseman (D) for the Montréal Canadiens. He wears sweater number 48, shoots/catches left, and is 5'9" (69 inches) and 162 pounds. Born 2004-02-14 in Holland, MI, USA. Player ID 8483457.
+
+Mike Matheson is a defenseman (D) for the Montréal Canadiens. He wears sweater number 8, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 1994-02-27 in Pointe-Claire, QC, CAN. Player ID 8476875.
+
+David Reinbacher is a defenseman (D) for the Montréal Canadiens. He wears sweater number 64, shoots/catches right, and is 6'3" (75 inches) and 207 pounds. Born 2004-10-25 in Hohenems, AUT. Player ID 8484220.
+
+Arber Xhekaj is a defenseman (D) for the Montréal Canadiens. He wears sweater number 72, shoots/catches left, and is 6'4" (76 inches) and 240 pounds. Born 2001-01-30 in Hamilton, ON, CAN. Player ID 8482964.
+
+Jakub Dobes is a goalie (G) for the Montréal Canadiens. He wears sweater number 75, shoots/catches left, and is 6'4" (76 inches) and 215 pounds. Born 2001-05-27 in Ostrava, CZE. Player ID 8482487.
+
+Jacob Fowler is a goalie (G) for the Montréal Canadiens. He wears sweater number 32, shoots/catches left, and is 6'1" (73 inches) and 223 pounds. Born 2004-11-24 in Melbourne, FL, USA. Player ID 8484170.

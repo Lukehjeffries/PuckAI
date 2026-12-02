@@ -1,0 +1,21 @@
+Source: https://api-web.nhle.com/v1/score/now. The server redirected to https://api-web.nhle.com/v1/score/2026-12-01. Retrieved 2026-12-02 10:08 EST.
+
+NHL scores for 2026-12-01. This snapshot has 9 games. Previous date 2026-11-30; next date 2026-12-02.
+
+Flames (CGY) 3 at Red Wings (DET) 1, 2026-12-01. The game is final. Ended after period 3 (REG). Venue: Little Caesars Arena. Shots on goal: CGY 17, DET 30.
+
+Panthers (FLA) 6 at Islanders (NYI) 3, 2026-12-01. The game is final. Ended after period 3 (REG). Venue: UBS Arena. Shots on goal: FLA 29, NYI 24.
+
+Canucks (VAN) 0 at Capitals (WSH) 3, 2026-12-01. The game is final. Ended after period 3 (REG). Venue: Capital One Arena. Shots on goal: VAN 23, WSH 21.
+
+Sharks (SJS) 2 at Devils (NJD) 5, 2026-12-01. The game is final. Ended after period 3 (REG). Venue: Prudential Center. Shots on goal: SJS 22, NJD 34.
+
+Avalanche (COL) 6 at Bruins (BOS) 3, 2026-12-01. The game is final. Ended after period 3 (REG). Venue: TD Garden. Shots on goal: COL 40, BOS 23.
+
+Sabres (BUF) 2 at Oilers (EDM) 3, 2026-12-01. The game is final. Ended after period 5 (SO). Venue: Rogers Place. Shots on goal: BUF 31, EDM 22.
+
+Stars (DAL) 4 at Kraken (SEA) 2, 2026-12-01. The game is final. Ended after period 3 (REG). Venue: Climate Pledge Arena. Shots on goal: DAL 34, SEA 16.
+
+Wild (MIN) 5 at Ducks (ANA) 4, 2026-12-01. The game is final. Ended after period 4 (OT). Venue: Honda Center. Shots on goal: MIN 29, ANA 26.
+
+Golden Knights (VGK) 3 at Kings (LAK) 4, 2026-12-01. The game is final. Ended after period 5 (SO). Venue: Crypto.com Arena. Shots on goal: VGK 25, LAK 28.

@@ -1,0 +1,55 @@
+Source: https://api-web.nhle.com/v1/roster/BUF/current. The server redirected to https://api-web.nhle.com/v1/roster/BUF/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Buffalo Sabres (BUF) roster has 15 forwards, 8 defensemen, and 3 goalies.
+
+Zach Benson is a left wing (L) for the Buffalo Sabres. He wears sweater number 6, shoots/catches left, and is 5'10" (70 inches) and 178 pounds. Born 2005-05-12 in Chilliwack, BC, CAN. Player ID 8484145.
+
+Sam Carrick is a center (C) for the Buffalo Sabres. He wears sweater number 10, shoots/catches right, and is 6'0" (72 inches) and 209 pounds. Born 1992-02-04 in Stouffville, ON, CAN. Player ID 8475842.
+
+Justin Danforth is a right wing (R) for the Buffalo Sabres. He wears sweater number 15, shoots/catches right, and is 5'8" (68 inches) and 193 pounds. Born 1993-03-15 in Oshawa, ON, CAN. Player ID 8479941.
+
+Josh Doan is a right wing (R) for the Buffalo Sabres. He wears sweater number 91, shoots/catches right, and is 6'2" (74 inches) and 198 pounds. Born 2002-02-01 in Scottsdale, AZ, USA. Player ID 8482659.
+
+Konsta Helenius is a center (C) for the Buffalo Sabres. He wears sweater number 94, shoots/catches right, and is 5'11" (71 inches) and 194 pounds. Born 2006-05-11 in Ylojarvi, FIN. Player ID 8484797.
+
+Tyson Kozak is a center (C) for the Buffalo Sabres. He wears sweater number 48, shoots/catches left, and is 5'11" (71 inches) and 187 pounds. Born 2002-12-29 in Souris, MB, CAN. Player ID 8482896.
+
+Peyton Krebs is a center (C) for the Buffalo Sabres. He wears sweater number 19, shoots/catches left, and is 6'0" (72 inches) and 191 pounds. Born 2001-01-26 in Calgary, AB, CAN. Player ID 8481522.
+
+Jiri Kulich is a center (C) for the Buffalo Sabres. He wears sweater number 20, shoots/catches left, and is 6'1" (73 inches) and 195 pounds. Born 2004-04-14 in Kadan, CZE. Player ID 8483468.
+
+Beck Malenstyn is a left wing (L) for the Buffalo Sabres. He wears sweater number 29, shoots/catches left, and is 6'3" (75 inches) and 209 pounds. Born 1998-02-04 in Delta, BC, CAN. Player ID 8479359.
+
+Ryan McLeod is a center (C) for the Buffalo Sabres. He wears sweater number 71, shoots/catches left, and is 6'3" (75 inches) and 198 pounds. Born 1999-09-21 in Mississauga, ON, CAN. Player ID 8480802.
+
+Josh Norris is a center (C) for the Buffalo Sabres. He wears sweater number 9, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 1999-05-05 in Oxford, MI, USA. Player ID 8480064.
+
+Noah Ostlund is a center (C) for the Buffalo Sabres. He wears sweater number 86, shoots/catches left, and is 5'11" (71 inches) and 182 pounds. Born 2004-03-11 in Stockholm, SWE. Player ID 8483500.
+
+Jack Quinn is a right wing (R) for the Buffalo Sabres. He wears sweater number 22, shoots/catches right, and is 6'1" (73 inches) and 188 pounds. Born 2001-09-19 in Ottawa, ON, CAN. Player ID 8482097.
+
+Tage Thompson is a center (C) for the Buffalo Sabres. He wears sweater number 72, shoots/catches right, and is 6'6" (78 inches) and 220 pounds. Born 1997-10-30 in Phoenix, AZ, USA. Player ID 8479420.
+
+Jason Zucker is a left wing (L) for the Buffalo Sabres. He wears sweater number 17, shoots/catches left, and is 5'11" (71 inches) and 200 pounds. Born 1992-01-16 in Newport Beach, CA, USA. Player ID 8475722.
+
+Louis Crevier is a defenseman (D) for the Buffalo Sabres. He wears sweater number 46, shoots/catches right, and is 6'8" (80 inches) and 236 pounds. Born 2001-05-04 in Quebec City, QC, CAN. Player ID 8481806.
+
+Rasmus Dahlin is a defenseman (D) for the Buffalo Sabres. He wears sweater number 26, shoots/catches left, and is 6'3" (75 inches) and 206 pounds. Born 2000-04-13 in Lidkoping, SWE. Player ID 8480839.
+
+Matt Grzelcyk is a defenseman (D) for the Buffalo Sabres. He wears sweater number 24, shoots/catches left, and is 5'10" (70 inches) and 180 pounds. Born 1994-01-05 in Charlestown, MA, USA. Player ID 8476891.
+
+Zach Metsa is a defenseman (D) for the Buffalo Sabres. He wears sweater number 73, shoots/catches right, and is 5'9" (69 inches) and 201 pounds. Born 1998-10-19 in Delafield, WI, USA. Player ID 8484305.
+
+Owen Power is a defenseman (D) for the Buffalo Sabres. He wears sweater number 25, shoots/catches left, and is 6'6" (78 inches) and 226 pounds. Born 2002-11-22 in Mississauga, ON, CAN. Player ID 8482671.
+
+Mattias Samuelsson is a defenseman (D) for the Buffalo Sabres. He wears sweater number 23, shoots/catches left, and is 6'4" (76 inches) and 234 pounds. Born 2000-03-14 in Philadelphia, PA, USA. Player ID 8480807.
+
+Conor Timmins is a defenseman (D) for the Buffalo Sabres. He wears sweater number 21, shoots/catches right, and is 6'3" (75 inches) and 213 pounds. Born 1998-09-18 in St. Catharines, ON, CAN. Player ID 8479982.
+
+Olen Zellweger is a defenseman (D) for the Buffalo Sabres. He wears sweater number 8, shoots/catches left, and is 5'10" (70 inches) and 193 pounds. Born 2003-09-10 in Calgary, AB, CAN. Player ID 8482803.
+
+Colten Ellis is a goalie (G) for the Buffalo Sabres. He wears sweater number 92, shoots/catches left, and is 6'1" (73 inches) and 194 pounds. Born 2000-10-05 in Whycocomagh, NS, CAN. Player ID 8481551.
+
+Ukko-Pekka Luukkonen is a goalie (G) for the Buffalo Sabres. He wears sweater number 1, shoots/catches left, and is 6'5" (77 inches) and 223 pounds. Born 1999-03-09 in Espoo, FIN. Player ID 8480045.
+
+Alex Lyon is a goalie (G) for the Buffalo Sabres. He wears sweater number 34, shoots/catches left, and is 6'1" (73 inches) and 199 pounds. Born 1992-12-09 in Baudette, MN, USA. Player ID 8479312.

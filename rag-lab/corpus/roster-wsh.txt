@@ -1,0 +1,55 @@
+Source: https://api-web.nhle.com/v1/roster/WSH/current. The server redirected to https://api-web.nhle.com/v1/roster/WSH/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Washington Capitals (WSH) roster has 14 forwards, 9 defensemen, and 3 goalies.
+
+Anthony Beauvillier is a right wing (R) for the Washington Capitals. He wears sweater number 72, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 1997-06-08 in Sorel-Tracy, QC, CAN. Player ID 8478463.
+
+Pierre-Luc Dubois is a center (C) for the Washington Capitals. He wears sweater number 80, shoots/catches left, and is 6'4" (76 inches) and 220 pounds. Born 1998-06-24 in Ste-Agathe-des-Monts, QC, CAN. Player ID 8479400.
+
+Ethen Frank is a right wing (R) for the Washington Capitals. He wears sweater number 53, shoots/catches right, and is 5'11" (71 inches) and 200 pounds. Born 1998-02-05 in Aurora, CO, USA. Player ID 8483573.
+
+Boone Jenner is a center (C) for the Washington Capitals. He wears sweater number 22, shoots/catches left, and is 6'2" (74 inches) and 210 pounds. Born 1993-06-15 in Dorchester, ON, CAN. Player ID 8476432.
+
+Jordan Kyrou is a right wing (R) for the Washington Capitals. He wears sweater number 25, shoots/catches right, and is 6'1" (73 inches) and 190 pounds. Born 1998-05-05 in Toronto, ON, CAN. Player ID 8479385.
+
+Ryan Leonard is a right wing (R) for the Washington Capitals. He wears sweater number 9, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 2005-01-21 in Northampton, MA, USA. Player ID 8484186.
+
+Ivan Miroshnichenko is a left wing (L) for the Washington Capitals. He wears sweater number 63, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 2004-02-04 in Ussuriysk, RUS. Player ID 8483491.
+
+Alex Ovechkin is a left wing (L) for the Washington Capitals. He wears sweater number 8, shoots/catches right, and is 6'3" (75 inches) and 238 pounds. Born 1985-09-17 in Moscow, RUS. Player ID 8471214.
+
+Aliaksei Protas is a left wing (L) for the Washington Capitals. He wears sweater number 21, shoots/catches left, and is 6'6" (78 inches) and 250 pounds. Born 2001-01-06 in Vitebsk, BLR. Player ID 8481656.
+
+Ilya Protas is a left wing (L) for the Washington Capitals. He wears sweater number 62, shoots/catches left, and is 6'6" (78 inches) and 230 pounds. Born 2006-07-18 in Vitebsk, BLR. Player ID 8484999.
+
+Justin Sourdif is a center (C) for the Washington Capitals. He wears sweater number 34, shoots/catches right, and is 6'0" (72 inches) and 200 pounds. Born 2002-03-24 in Richmond, BC, CAN. Player ID 8482088.
+
+Dylan Strome is a center (C) for the Washington Capitals. He wears sweater number 17, shoots/catches left, and is 6'4" (76 inches) and 200 pounds. Born 1997-03-07 in Mississauga, ON, CAN. Player ID 8478440.
+
+Alex Tuch is a right wing (R) for the Washington Capitals. He wears sweater number 89, shoots/catches right, and is 6'4" (76 inches) and 225 pounds. Born 1996-05-10 in Syracuse, NY, USA. Player ID 8477949.
+
+Tom Wilson is a right wing (R) for the Washington Capitals. He wears sweater number 43, shoots/catches right, and is 6'4" (76 inches) and 230 pounds. Born 1994-03-29 in Toronto, ON, CAN. Player ID 8476880.
+
+Jakob Chychrun is a defenseman (D) for the Washington Capitals. He wears sweater number 6, shoots/catches left, and is 6'3" (75 inches) and 215 pounds. Born 1998-03-31 in Boca Raton, FL, USA. Player ID 8479345.
+
+Vincent Desharnais is a defenseman (D) for the Washington Capitals. He wears sweater number 73, shoots/catches right, and is 6'7" (79 inches) and 230 pounds. Born 1996-05-29 in Laval, QC, CAN. Player ID 8479576.
+
+Martin Fehérváry is a defenseman (D) for the Washington Capitals. He wears sweater number 42, shoots/catches left, and is 6'2" (74 inches) and 215 pounds. Born 1999-10-06 in Bratislava, SVK. Player ID 8480796.
+
+Justin Holl is a defenseman (D) for the Washington Capitals. He wears sweater number 4, shoots/catches right, and is 6'4" (76 inches) and 200 pounds. Born 1992-01-30 in Tonka Bay, MN, USA. Player ID 8475718.
+
+Cole Hutson is a defenseman (D) for the Washington Capitals. He wears sweater number 44, shoots/catches left, and is 6'0" (72 inches) and 180 pounds. Born 2006-06-28 in St. Louis, MO, USA. Player ID 8484873.
+
+Timothy Liljegren is a defenseman (D) for the Washington Capitals. He wears sweater number 27, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 1999-04-30 in Kristianstad, SWE. Player ID 8480043.
+
+Matt Roy is a defenseman (D) for the Washington Capitals. He wears sweater number 3, shoots/catches right, and is 6'2" (74 inches) and 220 pounds. Born 1995-03-01 in Detroit, MI, USA. Player ID 8478911.
+
+Rasmus Sandin is a defenseman (D) for the Washington Capitals. He wears sweater number 38, shoots/catches left, and is 5'11" (71 inches) and 189 pounds. Born 2000-03-07 in Uppsala, SWE. Player ID 8480873.
+
+Jack St. Ivany is a defenseman (D) for the Washington Capitals. He wears sweater number 29, shoots/catches right, and is 6'4" (76 inches) and 197 pounds. Born 1999-07-22 in Manhattan Beach, CA, USA. Player ID 8481030.
+
+Charlie Lindgren is a goalie (G) for the Washington Capitals. He wears sweater number 79, shoots/catches right, and is 6'2" (74 inches) and 190 pounds. Born 1993-12-18 in Lakeville, MN, USA. Player ID 8479292.
+
+Clay Stevenson is a goalie (G) for the Washington Capitals. He wears sweater number 33, shoots/catches left, and is 6'5" (77 inches) and 200 pounds. Born 1999-03-03 in Drayton Valley, AB, CAN. Player ID 8483532.
+
+Logan Thompson is a goalie (G) for the Washington Capitals. He wears sweater number 48, shoots/catches right, and is 6'4" (76 inches) and 205 pounds. Born 1997-02-25 in Calgary, AB, CAN. Player ID 8480313.

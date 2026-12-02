@@ -1,0 +1,59 @@
+Source: https://api-web.nhle.com/v1/roster/EDM/current. The server redirected to https://api-web.nhle.com/v1/roster/EDM/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Edmonton Oilers (EDM) roster has 17 forwards, 8 defensemen, and 3 goalies.
+
+Colton Dach is a center (C) for the Edmonton Oilers. He wears sweater number 34, shoots/catches left, and is 6'3" (75 inches) and 215 pounds. Born 2003-01-04 in Fort Saskatchewan, AB, CAN. Player ID 8482703.
+
+Jason Dickinson is a center (C) for the Edmonton Oilers. He wears sweater number 16, shoots/catches left, and is 6'2" (74 inches) and 204 pounds. Born 1995-07-04 in Georgetown, ON, CAN. Player ID 8477450.
+
+Leon Draisaitl is a center (C) for the Edmonton Oilers. He wears sweater number 29, shoots/catches left, and is 6'3" (75 inches) and 215 pounds. Born 1995-10-27 in Cologne, DEU. Player ID 8477934.
+
+Alex Formenton is a left wing (L) for the Edmonton Oilers. He wears sweater number 26, shoots/catches left, and is 6'3" (75 inches) and 193 pounds. Born 1999-09-13 in Barrie, ON, CAN. Player ID 8480029.
+
+Trent Frederic is a center (C) for the Edmonton Oilers. He wears sweater number 10, shoots/catches left, and is 6'3" (75 inches) and 218 pounds. Born 1998-02-11 in St. Louis, MO, USA. Player ID 8479365.
+
+Filip Hallander is a center (C) for the Edmonton Oilers. He wears sweater number 19, shoots/catches left, and is 6'2" (74 inches) and 207 pounds. Born 2000-06-29 in Sundsvall, SWE. Player ID 8480842.
+
+Isaac Howard is a left wing (L) for the Edmonton Oilers. He wears sweater number 53, shoots/catches left, and is 5'10" (70 inches) and 185 pounds. Born 2004-03-30 in Hudson, WI, USA. Player ID 8483455.
+
+Zach Hyman is a left wing (L) for the Edmonton Oilers. He wears sweater number 18, shoots/catches right, and is 6'1" (73 inches) and 208 pounds. Born 1992-06-09 in Toronto, ON, CAN. Player ID 8475786.
+
+Mattias Janmark is a center (C) for the Edmonton Oilers. He wears sweater number 13, shoots/catches left, and is 6'1" (73 inches) and 205 pounds. Born 1992-12-08 in Danderyd, SWE. Player ID 8477406.
+
+Max Jones is a left wing (L) for the Edmonton Oilers. He wears sweater number 46, shoots/catches left, and is 6'3" (75 inches) and 225 pounds. Born 1998-02-17 in Rochester, MI, USA. Player ID 8479368.
+
+Mathieu Joseph is a right wing (R) for the Edmonton Oilers. He wears sweater number 21, shoots/catches left, and is 6'1" (73 inches) and 188 pounds. Born 1997-02-09 in Laval, QC, CAN. Player ID 8478472.
+
+Kasperi Kapanen is a right wing (R) for the Edmonton Oilers. He wears sweater number 42, shoots/catches right, and is 6'1" (73 inches) and 197 pounds. Born 1996-07-23 in Kuopio, FIN. Player ID 8477953.
+
+Connor McDavid is a center (C) for the Edmonton Oilers. He wears sweater number 97, shoots/catches left, and is 6'2" (74 inches) and 190 pounds. Born 1997-01-13 in Richmond Hill, ON, CAN. Player ID 8478402.
+
+Owen Michaels is a right wing (R) for the Edmonton Oilers. He wears sweater number 43, shoots/catches right, and is 6'1" (73 inches) and 184 pounds. Born 2002-05-01 in Detroit, MI, USA. Player ID 8486161.
+
+Ryan Nugent-Hopkins is a center (C) for the Edmonton Oilers. He wears sweater number 93, shoots/catches left, and is 6'0" (72 inches) and 190 pounds. Born 1993-04-12 in Burnaby, BC, CAN. Player ID 8476454.
+
+Vasily Podkolzin is a right wing (R) for the Edmonton Oilers. He wears sweater number 92, shoots/catches left, and is 6'1" (73 inches) and 212 pounds. Born 2001-06-24 in Moscow, RUS. Player ID 8481617.
+
+Matt Savoie is a center (C) for the Edmonton Oilers. He wears sweater number 22, shoots/catches right, and is 5'9" (69 inches) and 180 pounds. Born 2004-01-01 in St. Albert, AB, CAN. Player ID 8483512.
+
+Evan Bouchard is a defenseman (D) for the Edmonton Oilers. He wears sweater number 2, shoots/catches right, and is 6'2" (74 inches) and 196 pounds. Born 1999-10-20 in Oakville, ON, CAN. Player ID 8480803.
+
+Mattias Ekholm is a defenseman (D) for the Edmonton Oilers. He wears sweater number 14, shoots/catches left, and is 6'4" (76 inches) and 211 pounds. Born 1990-05-24 in Borlange, SWE. Player ID 8475218.
+
+Ty Emberson is a defenseman (D) for the Edmonton Oilers. He wears sweater number 49, shoots/catches right, and is 6'1" (73 inches) and 202 pounds. Born 2000-05-23 in Eau Claire, WI, USA. Player ID 8480834.
+
+Shakir Mukhamadullin is a defenseman (D) for the Edmonton Oilers. He wears sweater number 85, shoots/catches left, and is 6'5" (77 inches) and 205 pounds. Born 2002-01-10 in Ufa, RUS. Player ID 8482166.
+
+Connor Murphy is a defenseman (D) for the Edmonton Oilers. He wears sweater number 5, shoots/catches right, and is 6'4" (76 inches) and 210 pounds. Born 1993-03-26 in Boston, MA, USA. Player ID 8476473.
+
+Alec Regula is a defenseman (D) for the Edmonton Oilers. He wears sweater number 75, shoots/catches right, and is 6'4" (76 inches) and 216 pounds. Born 2000-08-06 in West Bloomfield, MI, USA. Player ID 8480831.
+
+Ryan Shea is a defenseman (D) for the Edmonton Oilers. He wears sweater number 6, shoots/catches left, and is 6'1" (73 inches) and 195 pounds. Born 1997-02-11 in Milton, MA, USA. Player ID 8478854.
+
+Jake Walman is a defenseman (D) for the Edmonton Oilers. He wears sweater number 96, shoots/catches left, and is 6'1" (73 inches) and 210 pounds. Born 1996-02-20 in Toronto, ON, CAN. Player ID 8478013.
+
+Frederik Andersen is a goalie (G) for the Edmonton Oilers. He wears sweater number 30, shoots/catches left, and is 6'4" (76 inches) and 229 pounds. Born 1989-10-02 in Herning, DNK. Player ID 8475883.
+
+Tristan Jarry is a goalie (G) for the Edmonton Oilers. He wears sweater number 35, shoots/catches left, and is 6'1" (73 inches) and 201 pounds. Born 1995-04-29 in Surrey, BC, CAN. Player ID 8477465.
+
+Devon Levi is a goalie (G) for the Edmonton Oilers. He wears sweater number 27, shoots/catches left, and is 6'0" (72 inches) and 187 pounds. Born 2001-12-27 in Dollard-des-Ormeaux, QC, CAN. Player ID 8482221.

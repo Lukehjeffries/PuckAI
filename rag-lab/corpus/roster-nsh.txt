@@ -1,0 +1,49 @@
+Source: https://api-web.nhle.com/v1/roster/NSH/current. The server redirected to https://api-web.nhle.com/v1/roster/NSH/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Nashville Predators (NSH) roster has 13 forwards, 8 defensemen, and 2 goalies.
+
+Mavrik Bourque is a center (C) for the Nashville Predators. He wears sweater number 22, shoots/catches right, and is 5'11" (71 inches) and 187 pounds. Born 2002-01-08 in Plessisville, QC, CAN. Player ID 8482145.
+
+Ross Colton is a center (C) for the Nashville Predators. He wears sweater number 79, shoots/catches left, and is 6'0" (72 inches) and 194 pounds. Born 1996-09-11 in Robbinsville, NJ, USA. Player ID 8479525.
+
+Jack Drury is a center (C) for the Nashville Predators. He wears sweater number 18, shoots/catches left, and is 5'11" (71 inches) and 186 pounds. Born 2000-02-03 in New York, NY, USA. Player ID 8480835.
+
+Adam Edstrom is a center (C) for the Nashville Predators. He wears sweater number 84, shoots/catches left, and is 6'7" (79 inches) and 232 pounds. Born 2000-10-12 in Karlstad, SWE. Player ID 8481726.
+
+Filip Forsberg is a left wing (L) for the Nashville Predators. He wears sweater number 9, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 1994-08-13 in Ostervala, SWE. Player ID 8476887.
+
+Nils Hoglander is a left wing (L) for the Nashville Predators. He wears sweater number 21, shoots/catches left, and is 5'9" (69 inches) and 185 pounds. Born 2000-12-20 in Bockträsk, SWE. Player ID 8481535.
+
+Alexander Kerfoot is a center (C) for the Nashville Predators. He wears sweater number 14, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 1994-08-11 in Vancouver, BC, CAN. Player ID 8477021.
+
+Jonathan Marchessault is a center (C) for the Nashville Predators. He wears sweater number 81, shoots/catches right, and is 5'9" (69 inches) and 185 pounds. Born 1990-12-27 in Cap-Rouge, QC, CAN. Player ID 8476539.
+
+Ryan O'Reilly is a center (C) for the Nashville Predators. He wears sweater number 90, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 1991-02-07 in Clinton, ON, CAN. Player ID 8475158.
+
+Vitali Pinchuk is a center (C) for the Nashville Predators. He wears sweater number 51, shoots/catches left, and is 6'3" (75 inches) and 203 pounds. Born 2002-01-11 in Zhlobin, BLR. Player ID 8486189.
+
+Reid Schaefer is a left wing (L) for the Nashville Predators. He wears sweater number 49, shoots/catches left, and is 6'5" (77 inches) and 226 pounds. Born 2003-09-21 in Edmonton, AB, CAN. Player ID 8483513.
+
+Steven Stamkos is a center (C) for the Nashville Predators. He wears sweater number 91, shoots/catches right, and is 6'1" (73 inches) and 193 pounds. Born 1990-02-07 in Markham, ON, CAN. Player ID 8474564.
+
+Shane Wright is a center (C) for the Nashville Predators. He wears sweater number 15, shoots/catches right, and is 6'1" (73 inches) and 192 pounds. Born 2004-01-05 in Burlington, ON, CAN. Player ID 8483524.
+
+Nicolas Hague is a defenseman (D) for the Nashville Predators. He wears sweater number 41, shoots/catches left, and is 6'6" (78 inches) and 245 pounds. Born 1998-12-05 in Kitchener, ON, CAN. Player ID 8479980.
+
+Daemon Hunt is a defenseman (D) for the Nashville Predators. He wears sweater number 52, shoots/catches left, and is 6'1" (73 inches) and 193 pounds. Born 2002-05-15 in Brandon, MB, CAN. Player ID 8482094.
+
+Roman Josi is a defenseman (D) for the Nashville Predators. He wears sweater number 59, shoots/catches left, and is 6'1" (73 inches) and 201 pounds. Born 1990-06-01 in Bern, CHE. Player ID 8474600.
+
+Ilya Lyubushkin is a defenseman (D) for the Nashville Predators. He wears sweater number 46, shoots/catches right, and is 6'2" (74 inches) and 206 pounds. Born 1994-04-06 in Moscow, RUS. Player ID 8480950.
+
+Nick Perbix is a defenseman (D) for the Nashville Predators. He wears sweater number 48, shoots/catches right, and is 6'4" (76 inches) and 206 pounds. Born 1998-06-15 in Elk River, MN, USA. Player ID 8480246.
+
+Brady Skjei is a defenseman (D) for the Nashville Predators. He wears sweater number 76, shoots/catches left, and is 6'3" (75 inches) and 210 pounds. Born 1994-03-26 in Lakeville, MN, USA. Player ID 8476869.
+
+Jayden Struble is a defenseman (D) for the Nashville Predators. He wears sweater number 3, shoots/catches left, and is 6'0" (72 inches) and 207 pounds. Born 2001-09-08 in Cumberland, RI, USA. Player ID 8481593.
+
+Adam Wilsby is a defenseman (D) for the Nashville Predators. He wears sweater number 2, shoots/catches left, and is 6'1" (73 inches) and 188 pounds. Born 2000-08-07 in Stockholm, SWE. Player ID 8482482.
+
+Justus Annunen is a goalie (G) for the Nashville Predators. He wears sweater number 29, shoots/catches left, and is 6'4" (76 inches) and 210 pounds. Born 2000-03-11 in Kempele, FIN. Player ID 8481020.
+
+Juuse Saros is a goalie (G) for the Nashville Predators. He wears sweater number 74, shoots/catches left, and is 5'11" (71 inches) and 180 pounds. Born 1995-04-19 in Forssa, FIN. Player ID 8477424.

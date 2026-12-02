@@ -1,0 +1,55 @@
+Source: https://api-web.nhle.com/v1/roster/ANA/current. The server redirected to https://api-web.nhle.com/v1/roster/ANA/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Anaheim Ducks (ANA) roster has 15 forwards, 8 defensemen, and 3 goalies.
+
+Leo Carlsson is a center (C) for the Anaheim Ducks. He wears sweater number 91, shoots/catches left, and is 6'3" (75 inches) and 215 pounds. Born 2004-12-26 in Karlstad, SWE. Player ID 8484153.
+
+Judd Caulfield is a right wing (R) for the Anaheim Ducks. He wears sweater number 28, shoots/catches right, and is 6'3" (75 inches) and 220 pounds. Born 2001-03-19 in Grand Forks, ND, USA. Player ID 8481538.
+
+Sam Colangelo is a right wing (R) for the Anaheim Ducks. He wears sweater number 12, shoots/catches right, and is 6'2" (74 inches) and 209 pounds. Born 2001-12-26 in Stoneham, MA, USA. Player ID 8482118.
+
+Cutter Gauthier is a left wing (L) for the Anaheim Ducks. He wears sweater number 61, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 2004-01-19 in Skelleftea, SWE. Player ID 8483445.
+
+Mikael Granlund is a center (C) for the Anaheim Ducks. He wears sweater number 64, shoots/catches left, and is 5'10" (70 inches) and 192 pounds. Born 1992-02-26 in Oulu, FIN. Player ID 8475798.
+
+A.J. Greer is a left wing (L) for the Anaheim Ducks. He wears sweater number 18, shoots/catches left, and is 6'3" (75 inches) and 224 pounds. Born 1996-12-14 in Joliette, QC, CAN. Player ID 8478421.
+
+Alex Killorn is a left wing (L) for the Anaheim Ducks. He wears sweater number 17, shoots/catches left, and is 6'1" (73 inches) and 202 pounds. Born 1989-09-14 in Halifax, NS, CAN. Player ID 8473986.
+
+Jeff Malott is a left wing (L) for the Anaheim Ducks. He wears sweater number 39, shoots/catches left, and is 6'5" (77 inches) and 212 pounds. Born 1996-08-07 in Burlington, ON, CAN. Player ID 8482408.
+
+Roger McQueen is a center (C) for the Anaheim Ducks. He wears sweater number 95, shoots/catches right, and is 6'5" (77 inches) and 206 pounds. Born 2006-10-02 in Saskatoon, SK, CAN. Player ID 8485400.
+
+Nikita Nesterenko is a center (C) for the Anaheim Ducks. He wears sweater number 13, shoots/catches left, and is 6'2" (74 inches) and 206 pounds. Born 2001-09-10 in Brooklyn, NY, USA. Player ID 8481754.
+
+Ryan Poehling is a center (C) for the Anaheim Ducks. He wears sweater number 25, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 1999-01-03 in Lakeville, MN, USA. Player ID 8480068.
+
+Beckett Sennecke is a right wing (R) for the Anaheim Ducks. He wears sweater number 45, shoots/catches right, and is 6'3" (75 inches) and 208 pounds. Born 2006-01-28 in Toronto, ON, CAN. Player ID 8484762.
+
+Troy Terry is a right wing (R) for the Anaheim Ducks. He wears sweater number 19, shoots/catches right, and is 6'0" (72 inches) and 193 pounds. Born 1997-09-10 in Denver, CO, USA. Player ID 8478873.
+
+Frank Vatrano is a right wing (R) for the Anaheim Ducks. He wears sweater number 77, shoots/catches left, and is 5'11" (71 inches) and 203 pounds. Born 1994-03-14 in East Longmeadow, MA, USA. Player ID 8478366.
+
+Tim Washe is a center (C) for the Anaheim Ducks. He wears sweater number 42, shoots/catches left, and is 6'3" (75 inches) and 215 pounds. Born 2001-08-25 in Detroit, MI, USA. Player ID 8485512.
+
+Drew Helleson is a defenseman (D) for the Anaheim Ducks. He wears sweater number 14, shoots/catches right, and is 6'3" (75 inches) and 207 pounds. Born 2001-03-26 in Farmington, MN, USA. Player ID 8481563.
+
+Tyson Hinds is a defenseman (D) for the Anaheim Ducks. He wears sweater number 55, shoots/catches left, and is 6'3" (75 inches) and 204 pounds. Born 2003-03-12 in Gatineau, QC, CAN. Player ID 8482731.
+
+Jackson LaCombe is a defenseman (D) for the Anaheim Ducks. He wears sweater number 2, shoots/catches left, and is 6'2" (74 inches) and 212 pounds. Born 2001-01-09 in Eden Prairie, MN, USA. Player ID 8481605.
+
+Tristan Luneau is a defenseman (D) for the Anaheim Ducks. He wears sweater number 67, shoots/catches right, and is 6'1" (73 inches) and 211 pounds. Born 2004-01-12 in Victoriaville, QC, CAN. Player ID 8483482.
+
+Pavel Mintyukov is a defenseman (D) for the Anaheim Ducks. He wears sweater number 98, shoots/catches left, and is 6'2" (74 inches) and 210 pounds. Born 2003-11-25 in Moscow, RUS. Player ID 8483490.
+
+Travis Mitchell is a defenseman (D) for the Anaheim Ducks. He wears sweater number 34, shoots/catches left, and is 6'3" (75 inches) and 202 pounds. Born 1999-11-25 in South Lyon, MI, USA. Player ID 8484262.
+
+Ian Moore is a defenseman (D) for the Anaheim Ducks. He wears sweater number 3, shoots/catches right, and is 6'3" (75 inches) and 209 pounds. Born 2002-01-04 in Salt Lake City, UT, USA. Player ID 8482178.
+
+Stian Solberg is a defenseman (D) for the Anaheim Ducks. He wears sweater number 50, shoots/catches left, and is 6'2" (74 inches) and 204 pounds. Born 2005-12-29 in Oslo, NOR. Player ID 8484859.
+
+Laurent Brossoit is a goalie (G) for the Anaheim Ducks. He wears sweater number 31, shoots/catches left, and is 6'2" (74 inches) and 217 pounds. Born 1993-03-23 in Port Alberni, BC, CAN. Player ID 8476316.
+
+Lukas Dostal is a goalie (G) for the Anaheim Ducks. He wears sweater number 1, shoots/catches left, and is 6'2" (74 inches) and 190 pounds. Born 2000-06-22 in Brno, CZE. Player ID 8480843.
+
+Ville Husso is a goalie (G) for the Anaheim Ducks. He wears sweater number 33, shoots/catches left, and is 6'3" (75 inches) and 202 pounds. Born 1995-02-06 in Helsinki, FIN. Player ID 8478024.

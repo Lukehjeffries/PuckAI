@@ -1,0 +1,21 @@
+Source: https://api-web.nhle.com/v1/skater-stats-leaders/current?limit=10. The server redirected to https://api-web.nhle.com/v1/skater-stats-leaders/20262027/2?limit=10. Retrieved 2026-12-02 10:08 EST.
+
+Current NHL skater statistical leaders (top 10 in each category) for the season the /current endpoint resolved to.
+
+Points leaders: 1. Connor McDavid (EDM, C) 64. 2. Leon Draisaitl (EDM, C) 51. 3. Kirill Kaprizov (MIN, L) 50. 4. Evan Bouchard (EDM, D) 46. 5. Kyle Connor (WPG, L) 38. 6. Jack Eichel (VGK, C) 37. 7. Sebastian Aho (CAR, C) 36. 8. Auston Matthews (TOR, C) 36. 9. Macklin Celebrini (SJS, C) 36. 10. Jack Hughes (NJD, C) 36.
+
+Goals leaders: 1. Leon Draisaitl (EDM, C) 26. 2. Cutter Gauthier (ANA, L) 24. 3. Kyle Connor (WPG, L) 22. 4. Kirill Kaprizov (MIN, L) 20. 5. Artturi Lehkonen (COL, L) 18. 6. Connor McDavid (EDM, C) 17. 7. Tage Thompson (BUF, C) 17. 8. Tim Stützle (OTT, C) 16. 9. Sebastian Aho (CAR, C) 15. 10. Matt Boldy (MIN, L) 15.
+
+Assists leaders: 1. Connor McDavid (EDM, C) 47. 2. Evan Bouchard (EDM, D) 33. 3. Kirill Kaprizov (MIN, L) 30. 4. Matthew Tkachuk (FLA, L) 29. 5. Mitch Marner (VGK, R) 29. 6. Jackson LaCombe (ANA, D) 28. 7. Mark Scheifele (WPG, C) 26. 8. Quinn Hughes (MIN, D) 26. 9. Adam Fox (NYR, D) 26. 10. Leon Draisaitl (EDM, C) 25.
+
+Plus-minus leaders: 1. Kirill Kaprizov (MIN, L) 28. 2. Matt Boldy (MIN, L) 27. 3. Connor McDavid (EDM, C) 26. 4. Evan Bouchard (EDM, D) 26. 5. Joel Eriksson Ek (MIN, C) 25. 6. Logan Stankoven (CAR, C) 23. 7. Artturi Lehkonen (COL, L) 23. 8. Mattias Ekholm (EDM, D) 23. 9. Devon Toews (COL, D) 21. 10. Leon Draisaitl (EDM, C) 21.
+
+Power-play goals leaders: 1. Cutter Gauthier (ANA, L) 13. 2. Leon Draisaitl (EDM, C) 11. 3. Kirill Kaprizov (MIN, L) 8. 4. Kyle Connor (WPG, L) 8. 5. Tomas Hertl (VGK, C) 7. 6. Sebastian Aho (CAR, C) 7. 7. Steven Stamkos (NSH, C) 7. 8. Nick Schmaltz (UTA, C) 7. 9. Victor Olofsson (VGK, L) 7. 10. Sam Reinhart (FLA, C) 6.
+
+Shorthanded goals leaders: 1. Tim Stützle (OTT, C) 2. 2. Alex Tuch (WSH, R) 2. 3. Will Cuylle (NYR, L) 2. 4. Connor McDavid (EDM, C) 2. 5. Emil Heineman (NYI, L) 2. 6. Adam Edstrom (NSH, C) 2. 7. Mark Stone (VGK, R) 2. 8. Jake Evans (MTL, C) 1. 9. Travis Sanheim (PHI, D) 1. 10. Jake Middleton (CGY, D) 1.
+
+Penalty minutes leaders: 1. Nikita Zadorov (BOS, D) 84. 2. Brady Tkachuk (FLA, L) 60. 3. Tom Wilson (WSH, R) 56. 4. Arber Xhekaj (MTL, D) 52. 5. Adam Klapka (CGY, R) 52. 6. Nick Cousins (OTT, C) 51. 7. Jeremy Lauzon (VGK, D) 50. 8. Brandon Montour (SEA, D) 45. 9. Mark Kastelic (BOS, C) 45. 10. Florian Xhekaj (MTL, L) 44.
+
+Faceoff percentage leaders: 1. Arttu Hyry (DAL, R) 0.631. 2. Claude Giroux (OTT, R) 0.626. 3. Elias Lindholm (BOS, C) 0.613. 4. Vincent Trocheck (UTA, C) 0.605. 5. Kevin Stenlund (UTA, C) 0.596. 6. Adam Fantilli (CBJ, C) 0.593. 7. Tim Stützle (OTT, C) 0.591. 8. Sean Couturier (PHI, C) 0.588. 9. Tomas Hertl (VGK, C) 0.585. 10. Chandler Stephenson (SEA, C) 0.577.
+
+Time on ice per game leaders: 1. Zach Werenski (CBJ, D) 27:55. 2. Quinn Hughes (MIN, D) 27:49. 3. Filip Hronek (VAN, D) 27:11. 4. Matthew Schaefer (NYI, D) 26:45. 5. Brock Faber (MIN, D) 26:28. 6. Jackson LaCombe (ANA, D) 26:21. 7. Moritz Seider (DET, D) 25:53. 8. Evan Bouchard (EDM, D) 25:46. 9. Miro Heiskanen (DAL, D) 25:32. 10. Lane Hutson (MTL, D) 25:27.

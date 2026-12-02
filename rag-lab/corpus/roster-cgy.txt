@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/CGY/current. The server redirected to https://api-web.nhle.com/v1/roster/CGY/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Calgary Flames (CGY) roster has 14 forwards, 8 defensemen, and 2 goalies.
+
+Mikael Backlund is a center (C) for the Calgary Flames. He wears sweater number 11, shoots/catches left, and is 6'0" (72 inches) and 206 pounds. Born 1989-03-17 in Vasteras, SWE. Player ID 8474150.
+
+Jonathan Castagna is a center (C) for the Calgary Flames. He wears sweater number 38, shoots/catches left, and is 6'1" (73 inches) and 183 pounds. Born 2005-04-20 in Toronto, ON, CAN. Player ID 8484154.
+
+Matt Coronato is a right wing (R) for the Calgary Flames. He wears sweater number 27, shoots/catches right, and is 5'10" (70 inches) and 183 pounds. Born 2002-11-14 in Greenlawn, NY, USA. Player ID 8482679.
+
+Joel Farabee is a left wing (L) for the Calgary Flames. He wears sweater number 86, shoots/catches left, and is 6'0" (72 inches) and 186 pounds. Born 2000-02-25 in Syracuse, NY, USA. Player ID 8480797.
+
+Morgan Frost is a center (C) for the Calgary Flames. He wears sweater number 16, shoots/catches left, and is 6'0" (72 inches) and 193 pounds. Born 1999-05-14 in Aurora, ON, CAN. Player ID 8480028.
+
+Matvei Gridin is a right wing (R) for the Calgary Flames. He wears sweater number 92, shoots/catches left, and is 6'1" (73 inches) and 182 pounds. Born 2006-03-01 in Kurgan, RUS. Player ID 8484860.
+
+Jonathan Huberdeau is a left wing (L) for the Calgary Flames. He wears sweater number 10, shoots/catches left, and is 6'1" (73 inches) and 200 pounds. Born 1993-06-04 in Saint-Jerome, QC, CAN. Player ID 8476456.
+
+Adam Klapka is a right wing (R) for the Calgary Flames. He wears sweater number 43, shoots/catches right, and is 6'8" (80 inches) and 235 pounds. Born 2000-09-14 in Praha, CZE. Player ID 8483609.
+
+Brennan Othmann is a left wing (L) for the Calgary Flames. He wears sweater number 78, shoots/catches left, and is 6'0" (72 inches) and 192 pounds. Born 2003-01-05 in Pickering, ON, CAN. Player ID 8482747.
+
+Martin Pospisil is a center (C) for the Calgary Flames. He wears sweater number 76, shoots/catches left, and is 6'2" (74 inches) and 173 pounds. Born 1999-11-19 in Zvolen, SVK. Player ID 8481028.
+
+Yegor Sharangovich is a center (C) for the Calgary Flames. He wears sweater number 17, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 1998-06-06 in Minsk, BLR. Player ID 8481068.
+
+Ryan Strome is a center (C) for the Calgary Flames. He wears sweater number 22, shoots/catches right, and is 6'1" (73 inches) and 192 pounds. Born 1993-07-11 in Mississauga, ON, CAN. Player ID 8476458.
+
+Aydar Suniev is a left wing (L) for the Calgary Flames. He wears sweater number 61, shoots/catches left, and is 6'2" (74 inches) and 198 pounds. Born 2004-11-16 in Kazan, RUS. Player ID 8484234.
+
+Maxim Tsyplakov is a right wing (R) for the Calgary Flames. He wears sweater number 72, shoots/catches left, and is 6'3" (75 inches) and 203 pounds. Born 1998-09-19 in Moscow, RUS. Player ID 8484958.
+
+Kevin Bahl is a defenseman (D) for the Calgary Flames. He wears sweater number 7, shoots/catches left, and is 6'6" (78 inches) and 230 pounds. Born 2000-06-27 in New Westminster, BC, CAN. Player ID 8480860.
+
+Joel Hanley is a defenseman (D) for the Calgary Flames. He wears sweater number 44, shoots/catches left, and is 5'11" (71 inches) and 186 pounds. Born 1991-06-08 in Keswick, ON, CAN. Player ID 8477810.
+
+Yan Kuznetsov is a defenseman (D) for the Calgary Flames. He wears sweater number 37, shoots/catches left, and is 6'4" (76 inches) and 209 pounds. Born 2002-03-09 in Murmansk, RUS. Player ID 8482165.
+
+Jake Middleton is a defenseman (D) for the Calgary Flames. He wears sweater number 55, shoots/catches left, and is 6'3" (75 inches) and 219 pounds. Born 1996-01-02 in Wainwright, AB, CAN. Player ID 8478136.
+
+Simon Nemec is a defenseman (D) for the Calgary Flames. He wears sweater number 71, shoots/catches right, and is 6'1" (73 inches) and 190 pounds. Born 2004-02-15 in Liptovský Mikuláš, SVK. Player ID 8483495.
+
+Brayden Pachal is a defenseman (D) for the Calgary Flames. He wears sweater number 94, shoots/catches right, and is 6'2" (74 inches) and 202 pounds. Born 1999-08-23 in Estevan, SK, CAN. Player ID 8481167.
+
+Zayne Parekh is a defenseman (D) for the Calgary Flames. He wears sweater number 19, shoots/catches right, and is 6'0" (72 inches) and 179 pounds. Born 2006-02-15 in Markham, ON, CAN. Player ID 8484768.
+
+Zach Whitecloud is a defenseman (D) for the Calgary Flames. He wears sweater number 28, shoots/catches right, and is 6'2" (74 inches) and 210 pounds. Born 1996-11-28 in Brandon, MB, CAN. Player ID 8480727.
+
+Devin Cooley is a goalie (G) for the Calgary Flames. He wears sweater number 1, shoots/catches left, and is 6'5" (77 inches) and 192 pounds. Born 1997-05-25 in Los Gatos, CA, USA. Player ID 8482445.
+
+Dustin Wolf is a goalie (G) for the Calgary Flames. He wears sweater number 32, shoots/catches left, and is 6'0" (72 inches) and 166 pounds. Born 2001-04-16 in Gilroy, CA, USA. Player ID 8481692.

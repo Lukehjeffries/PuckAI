@@ -1,0 +1,11 @@
+Source: https://api-web.nhle.com/v1/goalie-stats-leaders/current?limit=10. The server redirected to https://api-web.nhle.com/v1/goalie-stats-leaders/20262027/2?limit=10. Retrieved 2026-12-02 10:08 EST.
+
+Current NHL goalie statistical leaders (top 10 in each category) for the season the /current endpoint resolved to.
+
+Wins leaders: 1. Jesper Wallstedt (MIN, G) 17. 2. Jake Oettinger (DAL, G) 15. 3. Mackenzie Blackwood (COL, G) 14. 4. Pyotr Kochetkov (CAR, G) 14. 5. Linus Ullmark (OTT, G) 14. 6. Andrei Vasilevskiy (TBL, G) 12. 7. Devon Levi (EDM, G) 12. 8. Ilya Sorokin (NYI, G) 11. 9. Joel Hofer (STL, G) 11. 10. Jeremy Swayman (BOS, G) 11.
+
+Save percentage leaders: 1. Linus Ullmark (OTT, G) 0.932. 2. Daniil Tarasov (DET, G) 0.927. 3. Joel Hofer (STL, G) 0.919. 4. Jesper Wallstedt (MIN, G) 0.916. 5. Juuse Saros (NSH, G) 0.913. 6. Jacob Fowler (MTL, G) 0.913. 7. Ilya Sorokin (NYI, G) 0.912. 8. Pyotr Kochetkov (CAR, G) 0.911. 9. Devin Cooley (CGY, G) 0.911. 10. Jake Oettinger (DAL, G) 0.909.
+
+Goals-against average leaders: 1. Linus Ullmark (OTT, G) 1.68. 2. Pyotr Kochetkov (CAR, G) 1.81. 3. Daniil Tarasov (DET, G) 1.90. 4. Jake Oettinger (DAL, G) 2.16. 5. Jesper Wallstedt (MIN, G) 2.18. 6. Joel Hofer (STL, G) 2.36. 7. Brandon Bussi (CAR, G) 2.43. 8. Connor Hellebuyck (NJD, G) 2.44. 9. Jacob Fowler (MTL, G) 2.44. 10. Dylan Garand (NYR, G) 2.46.
+
+Shutouts leaders: 1. Jake Oettinger (DAL, G) 5. 2. Karel Vejmelka (UTA, G) 3. 3. Tristan Jarry (EDM, G) 2. 4. Daniil Tarasov (DET, G) 2. 5. Arturs Silovs (PIT, G) 2. 6. Pyotr Kochetkov (CAR, G) 2. 7. Jacob Fowler (MTL, G) 2. 8. Joel Hofer (STL, G) 2. 9. Mackenzie Blackwood (COL, G) 2. 10. Joonas Korpisalo (NYR, G) 1.

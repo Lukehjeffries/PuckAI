@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/CBJ/current. The server redirected to https://api-web.nhle.com/v1/roster/CBJ/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current Columbus Blue Jackets (CBJ) roster has 15 forwards, 7 defensemen, and 2 goalies.
+
+Charlie Coyle is a center (C) for the Columbus Blue Jackets. He wears sweater number 3, shoots/catches right, and is 6'3" (75 inches) and 215 pounds. Born 1992-03-02 in East Weymouth, MA, USA. Player ID 8475745.
+
+Luca Del Bel Belluz is a center (C) for the Columbus Blue Jackets. He wears sweater number 93, shoots/catches left, and is 6'1" (73 inches) and 188 pounds. Born 2003-11-10 in Woodbridge, ON, CAN. Player ID 8483432.
+
+Adam Fantilli is a center (C) for the Columbus Blue Jackets. He wears sweater number 19, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 2004-10-12 in Nobleton, ON, CAN. Player ID 8484166.
+
+Conor Garland is a right wing (R) for the Columbus Blue Jackets. He wears sweater number 83, shoots/catches right, and is 5'10" (70 inches) and 175 pounds. Born 1996-03-11 in Scituate, MA, USA. Player ID 8478856.
+
+Kent Johnson is a center (C) for the Columbus Blue Jackets. He wears sweater number 91, shoots/catches left, and is 6'0" (72 inches) and 175 pounds. Born 2002-10-18 in Port Moody, BC, CAN. Player ID 8482660.
+
+Matthew Knies is a left wing (L) for the Columbus Blue Jackets. He wears sweater number 89, shoots/catches left, and is 6'3" (75 inches) and 227 pounds. Born 2002-10-17 in Phoenix, AZ, USA. Player ID 8482720.
+
+Ryan Lomberg is a left wing (L) for the Columbus Blue Jackets. He wears sweater number 94, shoots/catches left, and is 5'9" (69 inches) and 179 pounds. Born 1994-12-09 in Richmond Hill, ON, CAN. Player ID 8479066.
+
+Isac Lundeström is a center (C) for the Columbus Blue Jackets. He wears sweater number 21, shoots/catches left, and is 6'1" (73 inches) and 199 pounds. Born 1999-11-06 in Gallivare, SWE. Player ID 8480806.
+
+Sean Monahan is a center (C) for the Columbus Blue Jackets. He wears sweater number 23, shoots/catches left, and is 6'2" (74 inches) and 200 pounds. Born 1994-10-12 in Brampton, ON, CAN. Player ID 8477497.
+
+Valeri Nichushkin is a right wing (R) for the Columbus Blue Jackets. He wears sweater number 43, shoots/catches left, and is 6'4" (76 inches) and 217 pounds. Born 1995-03-04 in Chelyabinsk, RUS. Player ID 8477501.
+
+Mathieu Olivier is a right wing (R) for the Columbus Blue Jackets. He wears sweater number 24, shoots/catches right, and is 6'1" (73 inches) and 232 pounds. Born 1997-02-11 in Biloxi, MS, USA. Player ID 8479671.
+
+Mikael Pyyhtia is a left wing (L) for the Columbus Blue Jackets. He wears sweater number 82, shoots/catches left, and is 6'0" (72 inches) and 177 pounds. Born 2001-12-17 in Turku, FIN. Player ID 8482451.
+
+Cole Sillinger is a center (C) for the Columbus Blue Jackets. He wears sweater number 4, shoots/catches left, and is 6'0" (72 inches) and 203 pounds. Born 2003-05-16 in Columbus, OH, USA. Player ID 8482705.
+
+Dmitri Voronkov is a left wing (L) for the Columbus Blue Jackets. He wears sweater number 10, shoots/catches left, and is 6'5" (77 inches) and 230 pounds. Born 2000-09-10 in Angarsk, RUS. Player ID 8481716.
+
+Jack Williams is a center (C) for the Columbus Blue Jackets. He wears sweater number 92, shoots/catches right, and is 6'0" (72 inches) and 189 pounds. Born 2002-03-02 in Biddeford, ME, USA. Player ID 8485469.
+
+Jake Christiansen is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 2, shoots/catches left, and is 6'0" (72 inches) and 199 pounds. Born 1999-09-12 in West Vancouver, BC, CAN. Player ID 8481161.
+
+Dante Fabbro is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 15, shoots/catches right, and is 6'0" (72 inches) and 202 pounds. Born 1998-06-20 in Coquitlam, BC, CAN. Player ID 8479371.
+
+Erik Gudbranson is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 44, shoots/catches right, and is 6'5" (77 inches) and 222 pounds. Born 1992-01-07 in Ottawa, ON, CAN. Player ID 8475790.
+
+Denton Mateychuk is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 5, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 2004-07-12 in Winnipeg, MB, CAN. Player ID 8483485.
+
+Ivan Provorov is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 9, shoots/catches left, and is 6'1" (73 inches) and 224 pounds. Born 1997-01-13 in Yaroslavl, RUS. Player ID 8478500.
+
+Damon Severson is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 78, shoots/catches right, and is 6'2" (74 inches) and 208 pounds. Born 1994-08-07 in Melville, SK, CAN. Player ID 8476923.
+
+Zach Werenski is a defenseman (D) for the Columbus Blue Jackets. He wears sweater number 8, shoots/catches left, and is 6'2" (74 inches) and 216 pounds. Born 1997-07-19 in Grosse Pointe, MI, USA. Player ID 8478460.
+
+Jet Greaves is a goalie (G) for the Columbus Blue Jackets. He wears sweater number 73, shoots/catches left, and is 6'0" (72 inches) and 192 pounds. Born 2001-03-30 in Cambridge, ON, CAN. Player ID 8482982.
+
+Cam Talbot is a goalie (G) for the Columbus Blue Jackets. He wears sweater number 33, shoots/catches left, and is 6'3" (75 inches) and 205 pounds. Born 1987-07-05 in Caledonia, ON, CAN. Player ID 8475660.

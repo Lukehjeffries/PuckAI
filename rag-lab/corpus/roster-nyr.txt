@@ -1,0 +1,59 @@
+Source: https://api-web.nhle.com/v1/roster/NYR/current. The server redirected to https://api-web.nhle.com/v1/roster/NYR/20262027. Retrieved 2026-12-02 10:08 EST.
+
+The current New York Rangers (NYR) roster has 17 forwards, 8 defensemen, and 3 goalies.
+
+Oliver Bjorkstrand is a right wing (R) for the New York Rangers. He wears sweater number 28, shoots/catches right, and is 6'0" (72 inches) and 176 pounds. Born 1995-04-10 in Herning, DNK. Player ID 8477416.
+
+Jaroslav Chmelar is a right wing (R) for the New York Rangers. He wears sweater number 49, shoots/catches right, and is 6'5" (77 inches) and 238 pounds. Born 2003-07-20 in Nove Mesto nad Metuji, CZE. Player ID 8482877.
+
+Will Cuylle is a left wing (L) for the New York Rangers. He wears sweater number 50, shoots/catches left, and is 6'3" (75 inches) and 216 pounds. Born 2002-02-05 in Toronto, ON, CAN. Player ID 8482157.
+
+Pavel Dorofeyev is a right wing (R) for the New York Rangers. He wears sweater number 16, shoots/catches left, and is 6'1" (73 inches) and 194 pounds. Born 2000-10-26 in Nizhny Tagil, RUS. Player ID 8481604.
+
+Glenn Gawdin is a center (C) for the New York Rangers. He wears sweater number 15, shoots/catches right, and is 6'1" (73 inches) and 202 pounds. Born 1997-03-25 in Richmond, BC, CAN. Player ID 8478446.
+
+Tye Kartye is a left wing (L) for the New York Rangers. He wears sweater number 24, shoots/catches left, and is 6'0" (72 inches) and 197 pounds. Born 2001-04-30 in Kingston, ON, CAN. Player ID 8481789.
+
+Noah Laba is a center (C) for the New York Rangers. He wears sweater number 42, shoots/catches right, and is 6'3" (75 inches) and 218 pounds. Born 2003-08-04 in Northville, MI, USA. Player ID 8483690.
+
+Alexis Lafrenière is a left wing (L) for the New York Rangers. He wears sweater number 13, shoots/catches left, and is 6'1" (73 inches) and 193 pounds. Born 2001-10-11 in St-Eustache, QC, CAN. Player ID 8482109.
+
+J.T. Miller is a center (C) for the New York Rangers. He wears sweater number 10, shoots/catches left, and is 6'1" (73 inches) and 219 pounds. Born 1993-03-14 in East Palestine, OH, USA. Player ID 8476468.
+
+Gabe Perreault is a right wing (R) for the New York Rangers. He wears sweater number 94, shoots/catches left, and is 5'11" (71 inches) and 178 pounds. Born 2005-05-07 in Sherbrooke, QC, CAN. Player ID 8484210.
+
+Taylor Raddysh is a right wing (R) for the New York Rangers. He wears sweater number 14, shoots/catches right, and is 6'2" (74 inches) and 205 pounds. Born 1998-02-18 in Caledon, ON, CAN. Player ID 8479390.
+
+Matt Rempe is a center (C) for the New York Rangers. He wears sweater number 73, shoots/catches right, and is 6'9" (81 inches) and 268 pounds. Born 2002-06-29 in Calgary, AB, CAN. Player ID 8482460.
+
+Max Sasson is a center (C) for the New York Rangers. He wears sweater number 63, shoots/catches left, and is 6'1" (73 inches) and 181 pounds. Born 2000-09-05 in Birmingham, MI, USA. Player ID 8484136.
+
+Adam Sykora is a left wing (L) for the New York Rangers. He wears sweater number 38, shoots/catches left, and is 5'11" (71 inches) and 192 pounds. Born 2004-09-07 in Piestany, SVK. Player ID 8483669.
+
+Eeli Tolvanen is a right wing (R) for the New York Rangers. He wears sweater number 17, shoots/catches left, and is 5'11" (71 inches) and 183 pounds. Born 1999-04-22 in Vihti, FIN. Player ID 8480009.
+
+Joseph Veleno is a center (C) for the New York Rangers. He wears sweater number 90, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 2000-01-13 in Montréal, QC, CAN. Player ID 8480813.
+
+Mika Zibanejad is a center (C) for the New York Rangers. He wears sweater number 93, shoots/catches right, and is 6'2" (74 inches) and 207 pounds. Born 1993-04-18 in Stockholm, SWE. Player ID 8476459.
+
+Sean Durzi is a defenseman (D) for the New York Rangers. He wears sweater number 5, shoots/catches right, and is 6'0" (72 inches) and 199 pounds. Born 1998-10-21 in Mississauga, ON, CAN. Player ID 8480434.
+
+Adam Fox is a defenseman (D) for the New York Rangers. He wears sweater number 23, shoots/catches right, and is 5'11" (71 inches) and 184 pounds. Born 1998-02-17 in Jericho, NY, USA. Player ID 8479323.
+
+Vladislav Gavrikov is a defenseman (D) for the New York Rangers. He wears sweater number 44, shoots/catches left, and is 6'3" (75 inches) and 222 pounds. Born 1995-11-21 in Yaroslavl, RUS. Player ID 8478882.
+
+Scott Morrow is a defenseman (D) for the New York Rangers. He wears sweater number 60, shoots/catches right, and is 6'2" (74 inches) and 211 pounds. Born 2002-11-01 in Darien, CT, USA. Player ID 8482666.
+
+Marcus Pettersson is a defenseman (D) for the New York Rangers. He wears sweater number 26, shoots/catches left, and is 6'4" (76 inches) and 179 pounds. Born 1996-05-08 in Skelleftea, SWE. Player ID 8477969.
+
+Matthew Robertson is a defenseman (D) for the New York Rangers. He wears sweater number 29, shoots/catches left, and is 6'4" (76 inches) and 218 pounds. Born 2001-03-09 in Edmonton, AB, CAN. Player ID 8481525.
+
+Braden Schneider is a defenseman (D) for the New York Rangers. He wears sweater number 4, shoots/catches right, and is 6'3" (75 inches) and 214 pounds. Born 2001-09-20 in Prince Albert, SK, CAN. Player ID 8482073.
+
+Alberts Smits is a defenseman (D) for the New York Rangers. He wears sweater number 12, shoots/catches left, and is 6'3" (75 inches) and 208 pounds. Born 2007-12-02 in Valmiera, LVA. Player ID 8485957.
+
+Dylan Garand is a goalie (G) for the New York Rangers. He wears sweater number 33, shoots/catches left, and is 6'1" (73 inches) and 182 pounds. Born 2002-06-07 in Victoria, BC, CAN. Player ID 8482193.
+
+Joonas Korpisalo is a goalie (G) for the New York Rangers. He wears sweater number 70, shoots/catches left, and is 6'3" (75 inches) and 205 pounds. Born 1994-04-28 in Pori, FIN. Player ID 8476914.
+
+Igor Shesterkin is a goalie (G) for the New York Rangers. He wears sweater number 31, shoots/catches left, and is 6'1" (73 inches) and 198 pounds. Born 1995-12-30 in Moscow, RUS. Player ID 8478048.
