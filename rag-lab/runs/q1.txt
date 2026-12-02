@@ -1,0 +1,4 @@
+=== Q1: How tall can the boards around an NHL rink be?
+  [tool call] search_notes({"query":"boards height"})
+  [tool result] '[section01-playing-area.txt] Rule 1 – Rink\n1.3 Boards and Glass - The rink shall be surrounded by a wall known as the “b'
+According to Rule 1 from section[section01-playing-area.txt], the boards around an NHL rink can extend not less than forty inches (40'') and not more than forty-eight inches (48'') above the level of the ice surface. The ideal height is forty-two inches (42''). Therefore, the maximum allowable height for the boards in question would be 48 inches or 4 feet.
