@@ -1,0 +1,49 @@
+Source: https://api-web.nhle.com/v1/roster/CAR/current. The server redirected to https://api-web.nhle.com/v1/roster/CAR/20262027. Retrieved 2026-12-11 14:53 EST.
+
+The current Carolina Hurricanes (CAR) roster has 14 forwards, 7 defensemen, and 2 goalies.
+
+Sebastian Aho is a center (C) for the Carolina Hurricanes. He wears sweater number 20, shoots/catches left, and is 6'0" (72 inches) and 189 pounds. Born 1997-07-26 in Rauma, FIN. Player ID 8478427.
+
+Jackson Blake is a right wing (R) for the Carolina Hurricanes. He wears sweater number 53, shoots/catches right, and is 5'11" (71 inches) and 185 pounds. Born 2003-08-03 in Fargo, ND, USA. Player ID 8482809.
+
+William Carrier is a left wing (L) for the Carolina Hurricanes. He wears sweater number 28, shoots/catches left, and is 6'2" (74 inches) and 214 pounds. Born 1994-12-20 in LaSalle, QC, CAN. Player ID 8477478.
+
+Nicolas Deslauriers is a left wing (L) for the Carolina Hurricanes. He wears sweater number 44, shoots/catches left, and is 6'1" (73 inches) and 218 pounds. Born 1991-02-22 in LaSalle, QC, CAN. Player ID 8475235.
+
+Nikolaj Ehlers is a left wing (L) for the Carolina Hurricanes. He wears sweater number 27, shoots/catches left, and is 6'0" (72 inches) and 168 pounds. Born 1996-02-14 in Aalborg, DNK. Player ID 8477940.
+
+Taylor Hall is a left wing (L) for the Carolina Hurricanes. He wears sweater number 71, shoots/catches left, and is 6'1" (73 inches) and 210 pounds. Born 1991-11-14 in Calgary, AB, CAN. Player ID 8475791.
+
+Mark Jankowski is a left wing (L) for the Carolina Hurricanes. He wears sweater number 77, shoots/catches left, and is 6'4" (76 inches) and 200 pounds. Born 1994-09-13 in Hamilton, ON, CAN. Player ID 8476873.
+
+Seth Jarvis is a right wing (R) for the Carolina Hurricanes. He wears sweater number 24, shoots/catches right, and is 5'10" (70 inches) and 180 pounds. Born 2002-02-01 in Winnipeg, MB, CAN. Player ID 8482093.
+
+Jesperi Kotkaniemi is a center (C) for the Carolina Hurricanes. He wears sweater number 82, shoots/catches left, and is 6'3" (75 inches) and 212 pounds. Born 2000-07-06 in Pori, FIN. Player ID 8480829.
+
+Jordan Martinook is a left wing (L) for the Carolina Hurricanes. He wears sweater number 48, shoots/catches left, and is 6'1" (73 inches) and 208 pounds. Born 1992-07-25 in Brandon, MB, CAN. Player ID 8476921.
+
+Eric Robinson is a left wing (L) for the Carolina Hurricanes. He wears sweater number 50, shoots/catches left, and is 6'2" (74 inches) and 220 pounds. Born 1995-06-14 in Bellmawr, NJ, USA. Player ID 8480762.
+
+Jordan Staal is a center (C) for the Carolina Hurricanes. He wears sweater number 11, shoots/catches left, and is 6'4" (76 inches) and 220 pounds. Born 1988-09-10 in Thunder Bay, ON, CAN. Player ID 8473533.
+
+Logan Stankoven is a center (C) for the Carolina Hurricanes. He wears sweater number 22, shoots/catches right, and is 5'8" (68 inches) and 165 pounds. Born 2003-02-26 in Kamloops, BC, CAN. Player ID 8482702.
+
+Andrei Svechnikov is a right wing (R) for the Carolina Hurricanes. He wears sweater number 37, shoots/catches left, and is 6'3" (75 inches) and 200 pounds. Born 2000-03-26 in Barnaul, RUS. Player ID 8480830.
+
+Jalen Chatfield is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 5, shoots/catches right, and is 6'1" (73 inches) and 209 pounds. Born 1996-05-15 in Ypsilanti, MI, USA. Player ID 8478970.
+
+Shayne Gostisbehere is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 4, shoots/catches left, and is 5'11" (71 inches) and 183 pounds. Born 1993-04-20 in Pembroke Pines, FL, USA. Player ID 8476906.
+
+K'Andre Miller is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 19, shoots/catches left, and is 6'5" (77 inches) and 210 pounds. Born 2000-01-21 in St. Paul, MN, USA. Player ID 8480817.
+
+Alexander Nikishin is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 21, shoots/catches left, and is 6'3" (75 inches) and 218 pounds. Born 2001-10-02 in Orel, RUS. Player ID 8482100.
+
+Jaccob Slavin is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 74, shoots/catches left, and is 6'3" (75 inches) and 207 pounds. Born 1994-05-01 in Denver, CO, USA. Player ID 8476958.
+
+Juuso Välimäki is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 8, shoots/catches left, and is 6'2" (74 inches) and 201 pounds. Born 1998-10-06 in Tampere, FIN. Player ID 8479976.
+
+Sean Walker is a defenseman (D) for the Carolina Hurricanes. He wears sweater number 26, shoots/catches right, and is 5'11" (71 inches) and 191 pounds. Born 1994-11-13 in Keswick, ON, CAN. Player ID 8480336.
+
+Brandon Bussi is a goalie (G) for the Carolina Hurricanes. He wears sweater number 32, shoots/catches right, and is 6'4" (76 inches) and 218 pounds. Born 1998-06-25 in Sound Beach, NY, USA. Player ID 8483548.
+
+Pyotr Kochetkov is a goalie (G) for the Carolina Hurricanes. He wears sweater number 52, shoots/catches left, and is 6'3" (75 inches) and 196 pounds. Born 1999-06-25 in Penza, RUS. Player ID 8481611.

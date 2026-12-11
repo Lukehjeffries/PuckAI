@@ -1,0 +1,53 @@
+Source: https://api-web.nhle.com/v1/roster/UTA/current. The server redirected to https://api-web.nhle.com/v1/roster/UTA/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Utah Mammoth (UTA) roster has 14 forwards, 9 defensemen, and 2 goalies.
+
+Yegor Borikov is a right wing (R) for the Utah Mammoth. He wears sweater number 65, shoots/catches left, and is 6'1" (73 inches) and 187 pounds. Born 2005-08-28 in Zhlobin, BLR. Player ID 8485594.
+
+Michael Carcone is a left wing (L) for the Utah Mammoth. He wears sweater number 53, shoots/catches left, and is 5'9" (69 inches) and 182 pounds. Born 1996-05-19 in Ajax, ON, CAN. Player ID 8479619.
+
+Logan Cooley is a center (C) for the Utah Mammoth. He wears sweater number 92, shoots/catches left, and is 6'0" (72 inches) and 191 pounds. Born 2004-05-04 in Pittsburgh, PA, USA. Player ID 8483431.
+
+Lawson Crouse is a left wing (L) for the Utah Mammoth. He wears sweater number 67, shoots/catches left, and is 6'4" (76 inches) and 214 pounds. Born 1997-06-23 in Mt. Brydges, ON, CAN. Player ID 8478474.
+
+Dylan Guenther is a right wing (R) for the Utah Mammoth. He wears sweater number 11, shoots/catches right, and is 6'1" (73 inches) and 191 pounds. Born 2003-04-10 in Edmonton, AB, CAN. Player ID 8482699.
+
+Barrett Hayton is a center (C) for the Utah Mammoth. He wears sweater number 27, shoots/catches left, and is 6'1" (73 inches) and 200 pounds. Born 2000-06-09 in Peterborough, ON, CAN. Player ID 8480849.
+
+Clayton Keller is a right wing (R) for the Utah Mammoth. He wears sweater number 9, shoots/catches left, and is 5'10" (70 inches) and 175 pounds. Born 1998-07-29 in Chesterfield, MO, USA. Player ID 8479343.
+
+Anders Lee is a left wing (L) for the Utah Mammoth. He wears sweater number 72, shoots/catches left, and is 6'3" (75 inches) and 234 pounds. Born 1990-07-03 in Edina, MN, USA. Player ID 8475314.
+
+Jack McBain is a center (C) for the Utah Mammoth. He wears sweater number 22, shoots/catches left, and is 6'4" (76 inches) and 219 pounds. Born 2000-01-06 in Toronto, ON, CAN. Player ID 8480855.
+
+Liam O'Brien is a center (C) for the Utah Mammoth. He wears sweater number 38, shoots/catches left, and is 6'1" (73 inches) and 215 pounds. Born 1994-07-29 in Halifax, NS, CAN. Player ID 8477070.
+
+Nick Schmaltz is a center (C) for the Utah Mammoth. He wears sweater number 8, shoots/catches right, and is 6'0" (72 inches) and 184 pounds. Born 1996-02-23 in Madison, WI, USA. Player ID 8477951.
+
+Kevin Stenlund is a center (C) for the Utah Mammoth. He wears sweater number 82, shoots/catches right, and is 6'3" (75 inches) and 213 pounds. Born 1996-09-20 in Stockholm, SWE. Player ID 8478831.
+
+Vincent Trocheck is a center (C) for the Utah Mammoth. He wears sweater number 16, shoots/catches right, and is 5'11" (71 inches) and 187 pounds. Born 1993-07-11 in Pittsburgh, PA, USA. Player ID 8476389.
+
+Kailer Yamamoto is a right wing (R) for the Utah Mammoth. He wears sweater number 56, shoots/catches right, and is 5'9" (69 inches) and 178 pounds. Born 1998-09-29 in Spokane, WA, USA. Player ID 8479977.
+
+Nick DeSimone is a defenseman (D) for the Utah Mammoth. He wears sweater number 57, shoots/catches right, and is 6'2" (74 inches) and 194 pounds. Born 1994-11-21 in East Amherst, NY, USA. Player ID 8480084.
+
+Zac Jones is a defenseman (D) for the Utah Mammoth. He wears sweater number 15, shoots/catches left, and is 5'11" (71 inches) and 190 pounds. Born 2000-10-18 in Richmond, VA, USA. Player ID 8481708.
+
+Maveric Lamoureux is a defenseman (D) for the Utah Mammoth. He wears sweater number 10, shoots/catches right, and is 6'6" (78 inches) and 224 pounds. Born 2004-01-13 in Laval, QC, CAN. Player ID 8483472.
+
+John Marino is a defenseman (D) for the Utah Mammoth. He wears sweater number 6, shoots/catches right, and is 6'1" (73 inches) and 200 pounds. Born 1997-05-21 in North Easton, MA, USA. Player ID 8478507.
+
+Andrew Peeke is a defenseman (D) for the Utah Mammoth. He wears sweater number 20, shoots/catches right, and is 6'3" (75 inches) and 214 pounds. Born 1998-03-17 in Parkland, FL, USA. Player ID 8479369.
+
+Nate Schmidt is a defenseman (D) for the Utah Mammoth. He wears sweater number 88, shoots/catches left, and is 6'0" (72 inches) and 197 pounds. Born 1991-07-16 in St. Cloud, MN, USA. Player ID 8477220.
+
+Mikhail Sergachev is a defenseman (D) for the Utah Mammoth. He wears sweater number 98, shoots/catches left, and is 6'3" (75 inches) and 212 pounds. Born 1998-06-25 in Nizhnekamsk, RUS. Player ID 8479410.
+
+Dmitri Simashev is a defenseman (D) for the Utah Mammoth. He wears sweater number 26, shoots/catches left, and is 6'4" (76 inches) and 198 pounds. Born 2005-02-04 in Kostroma, RUS. Player ID 8484386.
+
+MacKenzie Weegar is a defenseman (D) for the Utah Mammoth. He wears sweater number 52, shoots/catches right, and is 6'0" (72 inches) and 206 pounds. Born 1994-01-07 in Ottawa, ON, CAN. Player ID 8477346.
+
+Sebastian Cossa is a goalie (G) for the Utah Mammoth. He wears sweater number 33, shoots/catches left, and is 6'6" (78 inches) and 221 pounds. Born 2002-11-21 in Hamilton, ON, CAN. Player ID 8482657.
+
+Karel Vejmelka is a goalie (G) for the Utah Mammoth. He wears sweater number 70, shoots/catches right, and is 6'4" (76 inches) and 221 pounds. Born 1996-05-25 in Trebic, CZE. Player ID 8478872.

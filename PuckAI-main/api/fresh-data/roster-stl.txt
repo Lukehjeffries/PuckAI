@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/STL/current. The server redirected to https://api-web.nhle.com/v1/roster/STL/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current St. Louis Blues (STL) roster has 14 forwards, 8 defensemen, and 2 goalies.
+
+Jonatan Berggren is a right wing (R) for the St. Louis Blues. He wears sweater number 29, shoots/catches left, and is 5'11" (71 inches) and 198 pounds. Born 2000-07-16 in Uppsala, SWE. Player ID 8481013.
+
+Pavel Buchnevich is a left wing (L) for the St. Louis Blues. He wears sweater number 89, shoots/catches left, and is 6'2" (74 inches) and 202 pounds. Born 1995-04-17 in Cherepovets, RUS. Player ID 8477402.
+
+Dillon Dube is a center (C) for the St. Louis Blues. He wears sweater number 65, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 1998-07-20 in Golden, BC, CAN. Player ID 8479346.
+
+Dylan Holloway is a left wing (L) for the St. Louis Blues. He wears sweater number 81, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 2001-09-23 in Calgary, AB, CAN. Player ID 8482077.
+
+Ross Johnston is a left wing (L) for the St. Louis Blues. He wears sweater number 49, shoots/catches left, and is 6'5" (77 inches) and 235 pounds. Born 1994-02-18 in Charlottetown, PE, CAN. Player ID 8477527.
+
+Aleksanteri Kaskimaki is a center (C) for the St. Louis Blues. He wears sweater number 41, shoots/catches left, and is 6'1" (73 inches) and 197 pounds. Born 2004-02-06 in Espoo, FIN. Player ID 8483463.
+
+Connor McMichael is a left wing (L) for the St. Louis Blues. He wears sweater number 77, shoots/catches left, and is 6'0" (72 inches) and 180 pounds. Born 2001-01-15 in Ajax, ON, CAN. Player ID 8481580.
+
+Mason McTavish is a center (C) for the St. Louis Blues. He wears sweater number 83, shoots/catches left, and is 6'1" (73 inches) and 219 pounds. Born 2003-01-30 in Zurich, CHE. Player ID 8482745.
+
+Jake Neighbours is a left wing (L) for the St. Louis Blues. He wears sweater number 63, shoots/catches left, and is 6'0" (72 inches) and 201 pounds. Born 2002-03-29 in Calgary, AB, CAN. Player ID 8482089.
+
+Jimmy Snuggerud is a right wing (R) for the St. Louis Blues. He wears sweater number 21, shoots/catches right, and is 6'2" (74 inches) and 193 pounds. Born 2004-06-01 in Minneapolis, MN, USA. Player ID 8483516.
+
+Otto Stenberg is a center (C) for the St. Louis Blues. He wears sweater number 28, shoots/catches left, and is 5'11" (71 inches) and 188 pounds. Born 2005-05-29 in Stenungsund, SWE. Player ID 8484230.
+
+Pius Suter is a center (C) for the St. Louis Blues. He wears sweater number 22, shoots/catches left, and is 5'11" (71 inches) and 178 pounds. Born 1996-05-24 in Zurich, CHE. Player ID 8480459.
+
+Robert Thomas is a center (C) for the St. Louis Blues. He wears sweater number 18, shoots/catches right, and is 6'0" (72 inches) and 213 pounds. Born 1999-07-02 in Aurora, ON, CAN. Player ID 8480023.
+
+Alexey Toropchenko is a right wing (R) for the St. Louis Blues. He wears sweater number 13, shoots/catches left, and is 6'6" (78 inches) and 227 pounds. Born 1999-06-25 in Moscow, RUS. Player ID 8480281.
+
+Justin Barron is a defenseman (D) for the St. Louis Blues. He wears sweater number 72, shoots/catches right, and is 6'2" (74 inches) and 198 pounds. Born 2001-11-15 in Halifax, NS, CAN. Player ID 8482111.
+
+Philip Broberg is a defenseman (D) for the St. Louis Blues. He wears sweater number 6, shoots/catches left, and is 6'3" (75 inches) and 210 pounds. Born 2001-06-25 in Orebro, SWE. Player ID 8481598.
+
+Brandon Carlo is a defenseman (D) for the St. Louis Blues. He wears sweater number 25, shoots/catches right, and is 6'5" (77 inches) and 214 pounds. Born 1996-11-26 in Colorado Springs, CO, USA. Player ID 8478443.
+
+Cam Fowler is a defenseman (D) for the St. Louis Blues. He wears sweater number 17, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 1991-12-05 in Windsor, ON, CAN. Player ID 8475764.
+
+Logan Mailloux is a defenseman (D) for the St. Louis Blues. He wears sweater number 23, shoots/catches right, and is 6'3" (75 inches) and 212 pounds. Born 2003-04-15 in Belle River, ON, CAN. Player ID 8482733.
+
+Colton Parayko is a defenseman (D) for the St. Louis Blues. He wears sweater number 55, shoots/catches right, and is 6'6" (78 inches) and 228 pounds. Born 1993-05-12 in St. Albert, AB, CAN. Player ID 8476892.
+
+Calle Rosen is a defenseman (D) for the St. Louis Blues. He wears sweater number 43, shoots/catches left, and is 6'1" (73 inches) and 188 pounds. Born 1994-02-02 in Vaxjo, SWE. Player ID 8480157.
+
+Tyler Tucker is a defenseman (D) for the St. Louis Blues. He wears sweater number 75, shoots/catches left, and is 6'2" (74 inches) and 209 pounds. Born 2000-03-01 in Thunder Bay, ON, CAN. Player ID 8481006.
+
+Jordan Binnington is a goalie (G) for the St. Louis Blues. He wears sweater number 50, shoots/catches left, and is 6'2" (74 inches) and 172 pounds. Born 1993-07-11 in Richmond Hill, ON, CAN. Player ID 8476412.
+
+Joel Hofer is a goalie (G) for the St. Louis Blues. He wears sweater number 30, shoots/catches left, and is 6'5" (77 inches) and 197 pounds. Born 2000-07-30 in Winnipeg, MB, CAN. Player ID 8480981.

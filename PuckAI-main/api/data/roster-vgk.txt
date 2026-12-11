@@ -1,0 +1,47 @@
+Source: https://api-web.nhle.com/v1/roster/VGK/current. The server redirected to https://api-web.nhle.com/v1/roster/VGK/20262027. Retrieved 2026-12-11 14:53 EST.
+
+The current Vegas Golden Knights (VGK) roster has 13 forwards, 7 defensemen, and 2 goalies.
+
+Ivan Barbashev is a left wing (L) for the Vegas Golden Knights. He wears sweater number 49, shoots/catches left, and is 6'0" (72 inches) and 198 pounds. Born 1995-12-14 in Moscow, RUS. Player ID 8477964.
+
+Braeden Bowman is a right wing (R) for the Vegas Golden Knights. He wears sweater number 42, shoots/catches right, and is 6'1" (73 inches) and 200 pounds. Born 2003-06-26 in Kitchener, ON, CAN. Player ID 8483890.
+
+Trevor Connelly is a left wing (L) for the Vegas Golden Knights. He wears sweater number 24, shoots/catches left, and is 6'1" (73 inches) and 177 pounds. Born 2006-02-28 in Tustin, CA, USA. Player ID 8484803.
+
+Nic Dowd is a center (C) for the Vegas Golden Knights. He wears sweater number 26, shoots/catches right, and is 6'2" (74 inches) and 195 pounds. Born 1990-05-27 in Huntsville, AL, USA. Player ID 8475343.
+
+Jack Eichel is a center (C) for the Vegas Golden Knights. He wears sweater number 9, shoots/catches right, and is 6'2" (74 inches) and 205 pounds. Born 1996-10-28 in North Chelmsford, MA, USA. Player ID 8478403.
+
+Marc Gatcomb is a center (C) for the Vegas Golden Knights. He wears sweater number 17, shoots/catches right, and is 6'2" (74 inches) and 200 pounds. Born 1999-07-22 in Woburn, MA, USA. Player ID 8483553.
+
+Tomas Hertl is a center (C) for the Vegas Golden Knights. He wears sweater number 48, shoots/catches left, and is 6'3" (75 inches) and 223 pounds. Born 1993-11-12 in Praha, CZE. Player ID 8476881.
+
+Brett Howden is a center (C) for the Vegas Golden Knights. He wears sweater number 21, shoots/catches left, and is 6'2" (74 inches) and 204 pounds. Born 1998-03-29 in Oakbank, MB, CAN. Player ID 8479353.
+
+William Karlsson is a center (C) for the Vegas Golden Knights. He wears sweater number 71, shoots/catches left, and is 6'0" (72 inches) and 190 pounds. Born 1993-01-08 in Marsta, SWE. Player ID 8476448.
+
+Raphael Lavoie is a center (C) for the Vegas Golden Knights. He wears sweater number 36, shoots/catches right, and is 6'4" (76 inches) and 214 pounds. Born 2000-09-25 in Chambly, QC, CAN. Player ID 8481534.
+
+Mitch Marner is a right wing (R) for the Vegas Golden Knights. He wears sweater number 93, shoots/catches right, and is 6'0" (72 inches) and 180 pounds. Born 1997-05-05 in Markham, ON, CAN. Player ID 8478483.
+
+Victor Olofsson is a left wing (L) for the Vegas Golden Knights. He wears sweater number 95, shoots/catches left, and is 5'11" (71 inches) and 181 pounds. Born 1995-07-18 in Ornskoldsvik, SWE. Player ID 8478109.
+
+Mark Stone is a right wing (R) for the Vegas Golden Knights. He wears sweater number 61, shoots/catches right, and is 6'3" (75 inches) and 210 pounds. Born 1992-05-13 in Winnipeg, MB, CAN. Player ID 8475913.
+
+Rasmus Andersson is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 4, shoots/catches right, and is 6'1" (73 inches) and 202 pounds. Born 1996-10-27 in Malmo, SWE. Player ID 8478397.
+
+Dylan Coghlan is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 52, shoots/catches right, and is 6'2" (74 inches) and 210 pounds. Born 1998-02-19 in Duncan, BC, CAN. Player ID 8479639.
+
+Noah Hanifin is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 15, shoots/catches left, and is 6'3" (75 inches) and 206 pounds. Born 1997-01-25 in Boston, MA, USA. Player ID 8478396.
+
+Jeremy Lauzon is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 5, shoots/catches left, and is 6'3" (75 inches) and 230 pounds. Born 1997-04-28 in Val-d'Or, QC, CAN. Player ID 8478468.
+
+Brayden McNabb is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 3, shoots/catches left, and is 6'4" (76 inches) and 215 pounds. Born 1991-01-21 in Davidson, SK, CAN. Player ID 8475188.
+
+Shea Theodore is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 27, shoots/catches left, and is 6'2" (74 inches) and 200 pounds. Born 1995-08-03 in Aldergrove, BC, CAN. Player ID 8477447.
+
+Parker Wotherspoon is a defenseman (D) for the Vegas Golden Knights. He wears sweater number 29, shoots/catches left, and is 6'1" (73 inches) and 195 pounds. Born 1997-08-24 in Surrey, BC, CAN. Player ID 8478450.
+
+Carter Hart is a goalie (G) for the Vegas Golden Knights. He wears sweater number 79, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 1998-08-13 in Sherwood Park, AB, CAN. Player ID 8479394.
+
+Adin Hill is a goalie (G) for the Vegas Golden Knights. He wears sweater number 33, shoots/catches left, and is 6'4" (76 inches) and 218 pounds. Born 1996-05-11 in Comox, BC, CAN. Player ID 8478499.

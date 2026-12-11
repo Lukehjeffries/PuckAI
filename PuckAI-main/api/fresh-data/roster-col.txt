@@ -1,0 +1,53 @@
+Source: https://api-web.nhle.com/v1/roster/COL/current. The server redirected to https://api-web.nhle.com/v1/roster/COL/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Colorado Avalanche (COL) roster has 14 forwards, 8 defensemen, and 3 goalies.
+
+T.J. Hughes is a right wing (R) for the Colorado Avalanche. He wears sweater number 13, shoots/catches right, and is 6'0" (72 inches) and 185 pounds. Born 2001-11-09 in Hamilton, ON, CAN. Player ID 8486171.
+
+Maros Jedlicka is a center (C) for the Colorado Avalanche. He wears sweater number 55, shoots/catches left, and is 6'2" (74 inches) and 194 pounds. Born 2002-10-23 in Trnava, SVK. Player ID 8484497.
+
+Nazem Kadri is a center (C) for the Colorado Avalanche. He wears sweater number 91, shoots/catches left, and is 6'0" (72 inches) and 185 pounds. Born 1990-10-06 in London, ON, CAN. Player ID 8475172.
+
+Parker Kelly is a center (C) for the Colorado Avalanche. He wears sweater number 17, shoots/catches left, and is 6'1" (73 inches) and 185 pounds. Born 1999-05-14 in Camrose, AB, CAN. Player ID 8480448.
+
+Zachary L'Heureux is a left wing (L) for the Colorado Avalanche. He wears sweater number 68, shoots/catches left, and is 5'11" (71 inches) and 197 pounds. Born 2003-05-15 in Montréal, QC, CAN. Player ID 8482742.
+
+Gabriel Landeskog is a left wing (L) for the Colorado Avalanche. He wears sweater number 92, shoots/catches left, and is 6'1" (73 inches) and 215 pounds. Born 1992-11-23 in Stockholm, SWE. Player ID 8476455.
+
+Artturi Lehkonen is a left wing (L) for the Colorado Avalanche. He wears sweater number 62, shoots/catches left, and is 5'11" (71 inches) and 179 pounds. Born 1995-07-04 in Piikkio, FIN. Player ID 8477476.
+
+Nathan MacKinnon is a center (C) for the Colorado Avalanche. He wears sweater number 29, shoots/catches right, and is 6'0" (72 inches) and 200 pounds. Born 1995-09-01 in Halifax, NS, CAN. Player ID 8477492.
+
+Martin Necas is a center (C) for the Colorado Avalanche. He wears sweater number 88, shoots/catches right, and is 6'3" (75 inches) and 195 pounds. Born 1999-01-15 in Nove Mesto na Morave, CZE. Player ID 8480039.
+
+Brock Nelson is a center (C) for the Colorado Avalanche. He wears sweater number 11, shoots/catches left, and is 6'4" (76 inches) and 205 pounds. Born 1991-10-15 in Warroad, MN, USA. Player ID 8475754.
+
+Logan O'Connor is a right wing (R) for the Colorado Avalanche. He wears sweater number 25, shoots/catches right, and is 6'0" (72 inches) and 175 pounds. Born 1996-08-14 in Missouri City, TX, USA. Player ID 8481186.
+
+Nicolas Roy is a center (C) for the Colorado Avalanche. He wears sweater number 10, shoots/catches right, and is 6'4" (76 inches) and 200 pounds. Born 1997-02-05 in Amos, QC, CAN. Player ID 8478462.
+
+Jaden Schwartz is a left wing (L) for the Colorado Avalanche. He wears sweater number 71, shoots/catches left, and is 5'10" (70 inches) and 185 pounds. Born 1992-06-25 in Wilcox, SK, CAN. Player ID 8475768.
+
+Fedor Svechkov is a center (C) for the Colorado Avalanche. He wears sweater number 9, shoots/catches left, and is 6'0" (72 inches) and 187 pounds. Born 2003-04-05 in Togliatti, RUS. Player ID 8482768.
+
+Brent Burns is a defenseman (D) for the Colorado Avalanche. He wears sweater number 84, shoots/catches right, and is 6'5" (77 inches) and 228 pounds. Born 1985-03-09 in Barrie, ON, CAN. Player ID 8470613.
+
+Noah Juulsen is a defenseman (D) for the Colorado Avalanche. He wears sweater number 47, shoots/catches right, and is 6'2" (74 inches) and 201 pounds. Born 1997-04-02 in Surrey, BC, CAN. Player ID 8478454.
+
+Brett Kulak is a defenseman (D) for the Colorado Avalanche. He wears sweater number 27, shoots/catches left, and is 6'1" (73 inches) and 192 pounds. Born 1994-01-06 in Edmonton, AB, CAN. Player ID 8476967.
+
+Cale Makar is a defenseman (D) for the Colorado Avalanche. He wears sweater number 8, shoots/catches right, and is 6'0" (72 inches) and 187 pounds. Born 1998-10-30 in Calgary, AB, CAN. Player ID 8480069.
+
+Sam Malinski is a defenseman (D) for the Colorado Avalanche. He wears sweater number 70, shoots/catches right, and is 5'11" (71 inches) and 190 pounds. Born 1998-07-27 in Lakeville, MN, USA. Player ID 8484258.
+
+Josh Manson is a defenseman (D) for the Colorado Avalanche. He wears sweater number 42, shoots/catches right, and is 6'3" (75 inches) and 218 pounds. Born 1991-10-07 in Hinsdale, IL, USA. Player ID 8476312.
+
+Mike Reilly is a defenseman (D) for the Colorado Avalanche. He wears sweater number 5, shoots/catches left, and is 6'2" (74 inches) and 191 pounds. Born 1993-07-13 in Glenview, IL, USA. Player ID 8476422.
+
+Devon Toews is a defenseman (D) for the Colorado Avalanche. He wears sweater number 7, shoots/catches left, and is 6'1" (73 inches) and 191 pounds. Born 1994-02-21 in Abbotsford, BC, CAN. Player ID 8478038.
+
+Mackenzie Blackwood is a goalie (G) for the Colorado Avalanche. He wears sweater number 39, shoots/catches left, and is 6'4" (76 inches) and 225 pounds. Born 1996-12-09 in Thunder Bay, ON, CAN. Player ID 8478406.
+
+Ilya Nabokov is a goalie (G) for the Colorado Avalanche. He wears sweater number 30, shoots/catches left, and is 6'0" (72 inches) and 179 pounds. Born 2003-03-27 in Kasli, RUS. Player ID 8484996.
+
+Scott Wedgewood is a goalie (G) for the Colorado Avalanche. He wears sweater number 41, shoots/catches left, and is 6'2" (74 inches) and 201 pounds. Born 1992-08-14 in Brampton, ON, CAN. Player ID 8475809.

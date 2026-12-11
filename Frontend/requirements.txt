@@ -1,3 +1,0 @@
-streamlit
-cat requirements.txt
-

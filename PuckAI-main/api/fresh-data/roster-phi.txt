@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/PHI/current. The server redirected to https://api-web.nhle.com/v1/roster/PHI/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Philadelphia Flyers (PHI) roster has 14 forwards, 7 defensemen, and 3 goalies.
+
+Noel Acciari is a center (C) for the Philadelphia Flyers. He wears sweater number 52, shoots/catches right, and is 5'11" (71 inches) and 204 pounds. Born 1991-12-01 in Johnston, RI, USA. Player ID 8478569.
+
+Denver Barkey is a center (C) for the Philadelphia Flyers. He wears sweater number 86, shoots/catches left, and is 5'10" (70 inches) and 171 pounds. Born 2005-04-27 in Newmarket, ON, CAN. Player ID 8484142.
+
+Michael Bunting is a left wing (L) for the Philadelphia Flyers. He wears sweater number 58, shoots/catches left, and is 6'0" (72 inches) and 186 pounds. Born 1995-09-17 in Scarborough, ON, CAN. Player ID 8478047.
+
+Noah Cates is a left wing (L) for the Philadelphia Flyers. He wears sweater number 27, shoots/catches left, and is 6'2" (74 inches) and 194 pounds. Born 1999-02-05 in Stillwater, MN, USA. Player ID 8480220.
+
+Sean Couturier is a center (C) for the Philadelphia Flyers. He wears sweater number 14, shoots/catches left, and is 6'4" (76 inches) and 210 pounds. Born 1992-12-07 in Phoenix, AZ, USA. Player ID 8476461.
+
+Christian Dvorak is a center (C) for the Philadelphia Flyers. He wears sweater number 22, shoots/catches left, and is 6'1" (73 inches) and 190 pounds. Born 1996-02-02 in Palos, IL, USA. Player ID 8477989.
+
+Tyson Foerster is a right wing (R) for the Philadelphia Flyers. He wears sweater number 71, shoots/catches right, and is 6'2" (74 inches) and 215 pounds. Born 2002-01-18 in Alliston, ON, CAN. Player ID 8482159.
+
+Nikita Grebenkin is a right wing (R) for the Philadelphia Flyers. He wears sweater number 17, shoots/catches left, and is 6'2" (74 inches) and 210 pounds. Born 2003-05-02 in Serov, RUS. Player ID 8483733.
+
+Cole Knuble is a right wing (R) for the Philadelphia Flyers. He wears sweater number 54, shoots/catches right, and is 5'10" (70 inches) and 184 pounds. Born 2004-07-01 in Grand Rapids, MI, USA. Player ID 8483787.
+
+Travis Konecny is a right wing (R) for the Philadelphia Flyers. He wears sweater number 11, shoots/catches right, and is 5'10" (70 inches) and 192 pounds. Born 1997-03-11 in London, ON, CAN. Player ID 8478439.
+
+Porter Martone is a right wing (R) for the Philadelphia Flyers. He wears sweater number 94, shoots/catches right, and is 6'3" (75 inches) and 214 pounds. Born 2006-10-26 in Peterborough, ON, CAN. Player ID 8485406.
+
+Matvei Michkov is a right wing (R) for the Philadelphia Flyers. He wears sweater number 39, shoots/catches left, and is 5'10" (70 inches) and 172 pounds. Born 2004-12-09 in Perm, RUS. Player ID 8484387.
+
+Owen Tippett is a right wing (R) for the Philadelphia Flyers. He wears sweater number 74, shoots/catches right, and is 6'1" (73 inches) and 210 pounds. Born 1999-02-16 in Peterborough, ON, CAN. Player ID 8480015.
+
+Trevor Zegras is a center (C) for the Philadelphia Flyers. He wears sweater number 46, shoots/catches left, and is 6'0" (72 inches) and 185 pounds. Born 2001-03-20 in Bedford, NY, USA. Player ID 8481533.
+
+Simon Benoit is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 44, shoots/catches left, and is 6'4" (76 inches) and 210 pounds. Born 1998-09-19 in Laval, QC, CAN. Player ID 8481122.
+
+Jamie Drysdale is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 9, shoots/catches right, and is 5'11" (71 inches) and 185 pounds. Born 2002-04-08 in Toronto, ON, CAN. Player ID 8482142.
+
+David Jiricek is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 5, shoots/catches right, and is 6'4" (76 inches) and 204 pounds. Born 2003-11-28 in Klatovy, CZE. Player ID 8483460.
+
+Rasmus Ristolainen is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 55, shoots/catches right, and is 6'4" (76 inches) and 208 pounds. Born 1994-10-27 in Turku, FIN. Player ID 8477499.
+
+Travis Sanheim is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 6, shoots/catches left, and is 6'4" (76 inches) and 222 pounds. Born 1996-03-29 in Elkhorn, MB, CAN. Player ID 8477948.
+
+Nick Seeler is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 24, shoots/catches left, and is 6'3" (75 inches) and 197 pounds. Born 1993-06-03 in Eden Prairie, MN, USA. Player ID 8476372.
+
+Cam York is a defenseman (D) for the Philadelphia Flyers. He wears sweater number 8, shoots/catches left, and is 6'0" (72 inches) and 194 pounds. Born 2001-01-05 in Anaheim, CA, USA. Player ID 8481546.
+
+Aleksei Kolosov is a goalie (G) for the Philadelphia Flyers. He wears sweater number 35, shoots/catches left, and is 6'1" (73 inches) and 185 pounds. Born 2002-01-04 in Minsk, BLR. Player ID 8482783.
+
+Dan Vladar is a goalie (G) for the Philadelphia Flyers. He wears sweater number 80, shoots/catches left, and is 6'5" (77 inches) and 209 pounds. Born 1997-08-20 in Prague, CZE. Player ID 8478435.
+
+Joseph Woll is a goalie (G) for the Philadelphia Flyers. He wears sweater number 53, shoots/catches left, and is 6'3" (75 inches) and 212 pounds. Born 1998-07-12 in Dardenne Prairie, MO, USA. Player ID 8479361.

@@ -1,0 +1,57 @@
+Source: https://api-web.nhle.com/v1/roster/CHI/current. The server redirected to https://api-web.nhle.com/v1/roster/CHI/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Chicago Blackhawks (CHI) roster has 16 forwards, 9 defensemen, and 2 goalies.
+
+Connor Bedard is a center (C) for the Chicago Blackhawks. He wears sweater number 98, shoots/catches right, and is 5'10" (70 inches) and 190 pounds. Born 2005-07-17 in North Vancouver, BC, CAN. Player ID 8484144.
+
+Tyler Bertuzzi is a left wing (L) for the Chicago Blackhawks. He wears sweater number 59, shoots/catches left, and is 6'2" (74 inches) and 200 pounds. Born 1995-02-24 in Sudbury, ON, CAN. Player ID 8477479.
+
+Dillon Boucher is a left wing (L) for the Chicago Blackhawks. He wears sweater number 36, shoots/catches left, and is 6'0" (72 inches) and 220 pounds. Born 1997-04-16 in Head of Chezzetcook, NS, CAN. Player ID 8485554.
+
+Ryan Donato is a center (C) for the Chicago Blackhawks. He wears sweater number 8, shoots/catches left, and is 6'0" (72 inches) and 190 pounds. Born 1996-04-09 in Boston, MA, USA. Player ID 8477987.
+
+Anton Frondell is a center (C) for the Chicago Blackhawks. He wears sweater number 16, shoots/catches left, and is 6'1" (73 inches) and 198 pounds. Born 2007-05-07 in Trangsund, SWE. Player ID 8485391.
+
+Luke Glendening is a center (C) for the Chicago Blackhawks. He wears sweater number 23, shoots/catches right, and is 5'11" (71 inches) and 190 pounds. Born 1989-04-28 in Grand Rapids, MI, USA. Player ID 8476822.
+
+Ryan Greene is a center (C) for the Chicago Blackhawks. He wears sweater number 20, shoots/catches right, and is 6'1" (73 inches) and 195 pounds. Born 2003-10-21 in St. John's, NL, CAN. Player ID 8483450.
+
+Jordan Greenway is a left wing (L) for the Chicago Blackhawks. He wears sweater number 12, shoots/catches left, and is 6'6" (78 inches) and 231 pounds. Born 1997-02-16 in Canton, NY, USA. Player ID 8478413.
+
+Patrick Kane is a right wing (R) for the Chicago Blackhawks. He wears sweater number 88, shoots/catches left, and is 5'10" (70 inches) and 176 pounds. Born 1988-11-19 in Buffalo, NY, USA. Player ID 8474141.
+
+Roman Kantserov is a right wing (R) for the Chicago Blackhawks. He wears sweater number 80, shoots/catches left, and is 5'9" (69 inches) and 176 pounds. Born 2004-09-20 in Magnitogorsk, RUS. Player ID 8484390.
+
+Andrew Mangiapane is a left wing (L) for the Chicago Blackhawks. He wears sweater number 26, shoots/catches left, and is 5'10" (70 inches) and 183 pounds. Born 1996-04-04 in Toronto, ON, CAN. Player ID 8478233.
+
+Oliver Moore is a center (C) for the Chicago Blackhawks. He wears sweater number 11, shoots/catches left, and is 5'11" (71 inches) and 192 pounds. Born 2005-01-22 in Mounds View, MN, USA. Player ID 8484197.
+
+Frank Nazar is a center (C) for the Chicago Blackhawks. He wears sweater number 91, shoots/catches right, and is 5'10" (70 inches) and 190 pounds. Born 2004-01-14 in Detroit, MI, USA. Player ID 8483493.
+
+Landon Slaggert is a left wing (L) for the Chicago Blackhawks. He wears sweater number 84, shoots/catches left, and is 6'0" (72 inches) and 180 pounds. Born 2002-06-25 in South Bend, IN, USA. Player ID 8482172.
+
+Cole Smith is a right wing (R) for the Chicago Blackhawks. He wears sweater number 22, shoots/catches left, and is 6'3" (75 inches) and 195 pounds. Born 1995-10-28 in Brainerd, MN, USA. Player ID 8482062.
+
+Teuvo Teravainen is a center (C) for the Chicago Blackhawks. He wears sweater number 86, shoots/catches left, and is 5'11" (71 inches) and 191 pounds. Born 1994-09-11 in Helsinki, FIN. Player ID 8476882.
+
+Bowen Byram is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 24, shoots/catches left, and is 6'1" (73 inches) and 205 pounds. Born 2001-06-13 in Cranbrook, BC, CAN. Player ID 8481524.
+
+Ian Cole is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 28, shoots/catches left, and is 6'1" (73 inches) and 237 pounds. Born 1989-02-21 in Ann Arbor, MI, USA. Player ID 8474013.
+
+Ethan Del Mastro is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 38, shoots/catches left, and is 6'4" (76 inches) and 210 pounds. Born 2003-01-15 in Burlington, ON, CAN. Player ID 8482807.
+
+Wyatt Kaiser is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 44, shoots/catches left, and is 6'0" (72 inches) and 190 pounds. Born 2002-07-31 in Andover, MN, USA. Player ID 8482176.
+
+Kevin Korchinski is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 14, shoots/catches left, and is 6'3" (75 inches) and 198 pounds. Born 2004-06-21 in Saskatoon, SK, CAN. Player ID 8483466.
+
+Artyom Levshunov is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 55, shoots/catches right, and is 6'2" (74 inches) and 208 pounds. Born 2005-10-28 in Zhlobin, BLR. Player ID 8484783.
+
+Connor Mackey is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 15, shoots/catches left, and is 6'3" (75 inches) and 205 pounds. Born 1996-09-12 in Tower Lakes, IL, USA. Player ID 8482067.
+
+Sam Rinzel is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 6, shoots/catches right, and is 6'4" (76 inches) and 200 pounds. Born 2004-06-25 in Chanhassen, MN, USA. Player ID 8483506.
+
+Alex Vlasic is a defenseman (D) for the Chicago Blackhawks. He wears sweater number 72, shoots/catches left, and is 6'6" (78 inches) and 225 pounds. Born 2001-06-05 in Wilmette, IL, USA. Player ID 8481568.
+
+Drew Commesso is a goalie (G) for the Chicago Blackhawks. He wears sweater number 33, shoots/catches left, and is 6'2" (74 inches) and 190 pounds. Born 2002-07-19 in Norwell, MA, USA. Player ID 8482123.
+
+Spencer Knight is a goalie (G) for the Chicago Blackhawks. He wears sweater number 30, shoots/catches left, and is 6'3" (75 inches) and 191 pounds. Born 2001-04-19 in Darien, CT, USA. Player ID 8481519.

@@ -4,12 +4,13 @@
 import os
 import re
 import sys
+import importlib
 from pathlib import Path
 import traceback
 
 import streamlit as st
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "rag-lab"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "rag-lab"))
 
 st.set_page_config(page_title="NHL Rules & Data Q&A", page_icon="🏒")
 
@@ -25,8 +26,8 @@ PASSAGE_HEAD = re.compile(r"^\[([^\]\n]+\.(?:txt|md))\] (.*)$", re.DOTALL)
 def load_backend():
     if DEMO:
         return None
-    import rag_agent  # opens rag-lab/chroma_db and builds the agent; __main__ block does not run
-    return rag_agent
+    # rag_agent is loaded from the rag-lab directory added to sys.path above.
+    return importlib.import_module("rag_agent")
 
 
 def parse_passages(tool_content: str):

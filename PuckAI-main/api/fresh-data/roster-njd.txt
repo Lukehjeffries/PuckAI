@@ -1,0 +1,57 @@
+Source: https://api-web.nhle.com/v1/roster/NJD/current. The server redirected to https://api-web.nhle.com/v1/roster/NJD/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current New Jersey Devils (NJD) roster has 16 forwards, 9 defensemen, and 2 goalies.
+
+Jesper Boqvist is a center (C) for the New Jersey Devils. He wears sweater number 70, shoots/catches left, and is 6'1" (73 inches) and 191 pounds. Born 1998-10-30 in Falun, SWE. Player ID 8480003.
+
+Jesper Bratt is a left wing (L) for the New Jersey Devils. He wears sweater number 63, shoots/catches left, and is 5'10" (70 inches) and 175 pounds. Born 1998-07-30 in Stockholm, SWE. Player ID 8479407.
+
+Connor Brown is a right wing (R) for the New Jersey Devils. He wears sweater number 16, shoots/catches right, and is 6'0" (72 inches) and 184 pounds. Born 1994-01-14 in Toronto, ON, CAN. Player ID 8477015.
+
+Luke Evangelista is a right wing (R) for the New Jersey Devils. He wears sweater number 77, shoots/catches right, and is 6'0" (72 inches) and 183 pounds. Born 2002-02-21 in Toronto, ON, CAN. Player ID 8482146.
+
+Cody Glass is a center (C) for the New Jersey Devils. He wears sweater number 12, shoots/catches right, and is 6'3" (75 inches) and 201 pounds. Born 1999-04-01 in Winnipeg, MB, CAN. Player ID 8479996.
+
+Arseny Gritsyuk is a right wing (R) for the New Jersey Devils. He wears sweater number 81, shoots/catches left, and is 6'0" (72 inches) and 195 pounds. Born 2001-03-15 in Krasnoyarsk, RUS. Player ID 8481721.
+
+Lenni Hameenaho is a right wing (R) for the New Jersey Devils. He wears sweater number 29, shoots/catches right, and is 6'1" (73 inches) and 195 pounds. Born 2004-11-07 in Kajaani, FIN. Player ID 8484177.
+
+Nico Hischier is a center (C) for the New Jersey Devils. He wears sweater number 13, shoots/catches left, and is 6'1" (73 inches) and 200 pounds. Born 1999-01-04 in Naters, CHE. Player ID 8480002.
+
+Jack Hughes is a center (C) for the New Jersey Devils. He wears sweater number 86, shoots/catches left, and is 5'11" (71 inches) and 175 pounds. Born 2001-05-14 in Orlando, FL, USA. Player ID 8481559.
+
+Amadeus Lombardi is a center (C) for the New Jersey Devils. He wears sweater number 93, shoots/catches left, and is 5'11" (71 inches) and 180 pounds. Born 2003-06-05 in Newmarket, ON, CAN. Player ID 8483695.
+
+Anthony Mantha is a right wing (R) for the New Jersey Devils. He wears sweater number 39, shoots/catches left, and is 6'5" (77 inches) and 240 pounds. Born 1994-09-16 in Longueuil, QC, CAN. Player ID 8477511.
+
+Marc McLaughlin is a center (C) for the New Jersey Devils. He wears sweater number 21, shoots/catches right, and is 6'0" (72 inches) and 202 pounds. Born 1999-07-26 in North Billerica, MA, USA. Player ID 8483397.
+
+Timo Meier is a right wing (R) for the New Jersey Devils. He wears sweater number 28, shoots/catches left, and is 6'1" (73 inches) and 220 pounds. Born 1996-10-08 in Herisau, CHE. Player ID 8478414.
+
+Stefan Noesen is a right wing (R) for the New Jersey Devils. He wears sweater number 11, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 1993-02-12 in Plano, TX, USA. Player ID 8476474.
+
+Evan Rodrigues is a center (C) for the New Jersey Devils. He wears sweater number 17, shoots/catches right, and is 5'11" (71 inches) and 182 pounds. Born 1993-07-28 in Toronto, ON, CAN. Player ID 8478542.
+
+Ben Steeves is a left wing (L) for the New Jersey Devils. He wears sweater number 68, shoots/catches left, and is 5'8" (68 inches) and 165 pounds. Born 2002-05-10 in Bedford, NH, USA. Player ID 8484834.
+
+Declan Chisholm is a defenseman (D) for the New Jersey Devils. He wears sweater number 47, shoots/catches left, and is 6'1" (73 inches) and 205 pounds. Born 2000-01-12 in Bowmanville, ON, CAN. Player ID 8480990.
+
+Brenden Dillon is a defenseman (D) for the New Jersey Devils. He wears sweater number 5, shoots/catches left, and is 6'4" (76 inches) and 225 pounds. Born 1990-11-13 in New Westminster, BC, CAN. Player ID 8475455.
+
+Ethan Edwards is a defenseman (D) for the New Jersey Devils. He wears sweater number 73, shoots/catches left, and is 5'10" (70 inches) and 176 pounds. Born 2002-06-06 in Grande Prairie, AB, CAN. Player ID 8482194.
+
+Dougie Hamilton is a defenseman (D) for the New Jersey Devils. He wears sweater number 7, shoots/catches right, and is 6'6" (78 inches) and 230 pounds. Born 1993-06-17 in Toronto, ON, CAN. Player ID 8476462.
+
+Luke Hughes is a defenseman (D) for the New Jersey Devils. He wears sweater number 43, shoots/catches left, and is 6'2" (74 inches) and 198 pounds. Born 2003-09-09 in Manchester, NH, USA. Player ID 8482684.
+
+Johnathan Kovacevic is a defenseman (D) for the New Jersey Devils. He wears sweater number 8, shoots/catches right, and is 6'5" (77 inches) and 223 pounds. Born 1997-07-12 in Hamilton, ON, CAN. Player ID 8480192.
+
+Brett Pesce is a defenseman (D) for the New Jersey Devils. He wears sweater number 22, shoots/catches right, and is 6'3" (75 inches) and 206 pounds. Born 1994-11-15 in Tarrytown, NY, USA. Player ID 8477488.
+
+Jonas Siegenthaler is a defenseman (D) for the New Jersey Devils. He wears sweater number 71, shoots/catches left, and is 6'2" (74 inches) and 218 pounds. Born 1997-05-06 in Zurich, CHE. Player ID 8478399.
+
+Anton Silaev is a defenseman (D) for the New Jersey Devils. He wears sweater number 52, shoots/catches left, and is 6'7" (79 inches) and 211 pounds. Born 2006-04-11 in Sarov, RUS. Player ID 8484987.
+
+Jake Allen is a goalie (G) for the New Jersey Devils. He wears sweater number 34, shoots/catches left, and is 6'2" (74 inches) and 197 pounds. Born 1990-08-07 in Fredericton, NB, CAN. Player ID 8474596.
+
+Connor Hellebuyck is a goalie (G) for the New Jersey Devils. He wears sweater number 37, shoots/catches left, and is 6'4" (76 inches) and 207 pounds. Born 1993-05-19 in Commerce, MI, USA. Player ID 8476945.

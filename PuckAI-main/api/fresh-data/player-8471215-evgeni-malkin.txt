@@ -1,0 +1,91 @@
+Source: https://api-web.nhle.com/v1/player/8471215/landing. Retrieved 2026-12-11 14:51 EST.
+
+Evgeni Malkin is a C for the Pittsburgh Penguins (PIT). Sweater number 71. Height 6'5" (77 inches), weight 211 pounds. Shoots/catches left. Born 1986-07-31 in Magnitogorsk, RUS. Player ID 8471215.
+
+Evgeni Malkin was drafted in 2004 by PIT, round 1, pick 2 of that round (overall pick 2).
+
+Evgeni Malkin's 2026-27 regular-season stats: 28 games played, 11 goals, 18 assists, 29 points, -2 plus-minus, 12 penalty minutes, 3 power-play goals, 8 power-play points, 0 shorthanded goals, 0 shorthanded points, 0 game-winning goals, 0 overtime goals, 63 shots, 0.175 shooting percentage.
+
+Evgeni Malkin's NHL regular-season career totals: 1297 games played, 544 goals, 892 assists, 1436 points, 39 plus-minus, 1275 penalty minutes, 190 power-play goals, 538 power-play points, 4 shorthanded goals, 5 shorthanded points, 89 game-winning goals, 14 overtime goals, 4021 shots, 0.135 shooting percentage, 19:26 average time on ice, 0.449 faceoff win percentage.
+
+Evgeni Malkin's NHL playoff career totals: 183 games played, 69 goals, 114 assists, 183 points, 6 plus-minus, 248 penalty minutes, 29 power-play goals, 82 power-play points, 1 shorthanded goals, 2 shorthanded points, 13 game-winning goals, 2 overtime goals, 616 shots, 0.112 shooting percentage, 19:47 average time on ice, 0.465 faceoff win percentage.
+
+Evgeni Malkin's NHL season-by-season record:
+
+2006-07, regular season, Pittsburgh Penguins, 78 GP, 33-52-85, plus-minus 2, TOI 19:10.
+
+2006-07, playoffs, Pittsburgh Penguins, 5 GP, 0-4-4, plus-minus -1, TOI 19:34.
+
+2007-08, regular season, Pittsburgh Penguins, 82 GP, 47-59-106, plus-minus 16, TOI 21:19.
+
+2007-08, playoffs, Pittsburgh Penguins, 20 GP, 10-12-22, plus-minus 3, TOI 20:48.
+
+2008-09, regular season, Pittsburgh Penguins, 82 GP, 35-78-113, plus-minus 17, TOI 22:31.
+
+2008-09, playoffs, Pittsburgh Penguins, 24 GP, 14-22-36, plus-minus 3, TOI 20:57.
+
+2009-10, regular season, Pittsburgh Penguins, 67 GP, 28-49-77, plus-minus -6, TOI 20:51.
+
+2009-10, playoffs, Pittsburgh Penguins, 13 GP, 5-6-11, plus-minus 0, TOI 21:54.
+
+2010-11, regular season, Pittsburgh Penguins, 43 GP, 15-22-37, plus-minus -4, TOI 19:49.
+
+2011-12, regular season, Pittsburgh Penguins, 75 GP, 50-59-109, plus-minus 18, TOI 21:01.
+
+2011-12, playoffs, Pittsburgh Penguins, 6 GP, 3-5-8, plus-minus -1, TOI 22:15.
+
+2012-13, regular season, Pittsburgh Penguins, 31 GP, 9-24-33, plus-minus 5, TOI 19:42.
+
+2012-13, playoffs, Pittsburgh Penguins, 15 GP, 4-12-16, plus-minus -2, TOI 20:29.
+
+2013-14, regular season, Pittsburgh Penguins, 60 GP, 23-49-72, plus-minus 10, TOI 20:04.
+
+2013-14, playoffs, Pittsburgh Penguins, 13 GP, 6-8-14, plus-minus 6, TOI 21:00.
+
+2014-15, regular season, Pittsburgh Penguins, 69 GP, 28-42-70, plus-minus -2, TOI 18:58.
+
+2014-15, playoffs, Pittsburgh Penguins, 5 GP, 0-0-0, plus-minus -1, TOI 19:19.
+
+2015-16, regular season, Pittsburgh Penguins, 57 GP, 27-31-58, plus-minus 1, TOI 19:22.
+
+2015-16, playoffs, Pittsburgh Penguins, 23 GP, 6-12-18, plus-minus 1, TOI 17:31.
+
+2016-17, regular season, Pittsburgh Penguins, 62 GP, 33-39-72, plus-minus 18, TOI 18:37.
+
+2016-17, playoffs, Pittsburgh Penguins, 25 GP, 10-18-28, plus-minus 9, TOI 18:04.
+
+2017-18, regular season, Pittsburgh Penguins, 78 GP, 42-56-98, plus-minus 16, TOI 18:59.
+
+2017-18, playoffs, Pittsburgh Penguins, 9 GP, 4-4-8, plus-minus -7, TOI 18:57.
+
+2018-19, regular season, Pittsburgh Penguins, 68 GP, 21-51-72, plus-minus -25, TOI 18:48.
+
+2018-19, playoffs, Pittsburgh Penguins, 4 GP, 1-2-3, plus-minus -1, TOI 18:43.
+
+2019-20, regular season, Pittsburgh Penguins, 55 GP, 25-49-74, plus-minus 7, TOI 19:31.
+
+2019-20, playoffs, Pittsburgh Penguins, 4 GP, 0-1-1, plus-minus -3, TOI 20:43.
+
+2020-21, regular season, Pittsburgh Penguins, 33 GP, 8-20-28, plus-minus -4, TOI 17:44.
+
+2020-21, playoffs, Pittsburgh Penguins, 4 GP, 1-4-5, plus-minus -2, TOI 18:33.
+
+2021-22, regular season, Pittsburgh Penguins, 41 GP, 20-22-42, plus-minus -10, TOI 18:20.
+
+2021-22, playoffs, Pittsburgh Penguins, 7 GP, 3-3-6, plus-minus 2, TOI 20:39.
+
+2022-23, regular season, Pittsburgh Penguins, 82 GP, 27-56-83, plus-minus -12, TOI 18:35.
+
+2023-24, regular season, Pittsburgh Penguins, 82 GP, 27-40-67, plus-minus 5, TOI 18:35.
+
+2024-25, regular season, Pittsburgh Penguins, 68 GP, 16-34-50, plus-minus -24, TOI 17:47.
+
+2025-26, regular season, Pittsburgh Penguins, 56 GP, 19-42-61, plus-minus 13, TOI 17:36.
+
+2025-26, playoffs, Pittsburgh Penguins, 6 GP, 2-1-3, plus-minus 0, TOI 17:56.
+
+2026-27, regular season, Pittsburgh Penguins, 28 GP, 11-18-29, plus-minus -2, TOI 17:53.
+
+Evgeni Malkin's last 5 games: 2026-12-10 at FLA: 0 goals, 0 assists, 0 points, 2 shots, TOI 18:02. 2026-12-08 vs CHI: 1 goals, 0 assists, 1 points, 3 shots, TOI 16:38. 2026-12-06 vs SJS: 0 goals, 2 assists, 2 points, 3 shots, TOI 17:02. 2026-12-05 vs NJD: 0 goals, 1 assists, 1 points, 2 shots, TOI 18:40. 2026-12-02 at STL: 1 goals, 1 assists, 2 points, 1 shots, TOI 15:54.
+
+Evgeni Malkin's awards: Stanley Cup (2016-17, 2015-16, 2008-09); Art Ross Trophy (2011-12, 2008-09); Calder Memorial Trophy (2006-07); Conn Smythe Trophy (2008-09); Hart Memorial Trophy (2011-12); Ted Lindsay Award (2011-12).

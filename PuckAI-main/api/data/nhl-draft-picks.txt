@@ -1,0 +1,467 @@
+Source: https://api-web.nhle.com/v1/draft/picks/2026/all. Retrieved 2026-12-11 14:53 EST.
+
+Also checked: https://api-web.nhle.com/v1/draft/picks/now. The server redirected to https://api-web.nhle.com/v1/draft/picks/2026/1. Retrieved 2026-12-11 14:53 EST.
+
+NHL Entry Draft 2026. The draft state reported by the API is 'over'. This file lists 224 picks across rounds 1, 2, 3, 4, 5, 6, 7.
+
+Round 1 (32 picks):
+
+Overall pick 1 (TOR, pick 1): Gavin McKenna (LW) to the Toronto Maple Leafs from PENN STATE (BIG10).
+
+Overall pick 2 (SJS, pick 2): Ivar Stenberg (LW) to the San Jose Sharks from FROLUNDA (SWEDEN).
+
+Overall pick 3 (VAN, pick 3): Caleb Malhotra (C) to the Vancouver Canucks from BRANTFORD (OHL).
+
+Overall pick 4 (BUF, pick 4): Daxon Rudolph (D) to the Buffalo Sabres from PRINCE ALBERT (WHL).
+
+Overall pick 5 (NYR, pick 5): Alberts Smits (D) to the New York Rangers from MUNCHEN (GERMANY).
+
+Overall pick 6 (CGY, pick 6): Carson Carels (D) to the Calgary Flames from PRINCE GEORGE (WHL).
+
+Overall pick 7 (SEA, pick 7): Chase Reid (D) to the Seattle Kraken from SAULT STE. MARIE (OHL).
+
+Overall pick 8 (WPG, pick 8): Viggo Bjorck (C) to the Winnipeg Jets from DJURGARDEN (SWEDEN).
+
+Overall pick 9 (SJS, pick 9): Keaton Verhoeff (D) to the San Jose Sharks from NORTH DAKOTA (NCHC).
+
+Overall pick 10 (NSH, pick 10): Wyatt Cullen (LW) to the Nashville Predators from USA U-18 (NTDP - USHL).
+
+Overall pick 11 (STL, pick 11): Tynan Lawrence (C) to the St. Louis Blues from BOSTON UNIVERSITY (H-EAST).
+
+Overall pick 12 (NJD, pick 12): Alexander Command (C) to the New Jersey Devils from OREBRO JR. (SWEDEN-JR.).
+
+Overall pick 13 (NYI, pick 13): Malte Gustafsson (D) to the New York Islanders from HV71 (SWEDEN).
+
+Overall pick 14 (CBJ, pick 14): Oscar Hemming (LW) to the Columbus Blue Jackets from BOSTON COLLEGE (H-EAST).
+
+Overall pick 15 (ANA, pick 15): Nikita Klepov (RW) to the Anaheim Ducks from SAGINAW (OHL).
+
+Overall pick 16 (STL, pick 16): Maddox Dagenais (C) to the St. Louis Blues from QUEBEC (QMJHL).
+
+Overall pick 17 (UTA, pick 17): Ethan Belchetz (LW) to the Utah Mammoth from WINDSOR (OHL).
+
+Overall pick 18 (WSH, pick 18): Oliver Suvanto (C) to the Washington Capitals from TAPPARA (FINLAND).
+
+Overall pick 19 (LAK, pick 19): Elton Hermansson (RW) to the Los Angeles Kings from MODO (SWEDEN-2).
+
+Overall pick 20 (BUF, pick 20): Ilia Morozov (C) to the Buffalo Sabres from MIAMI (NCHC).
+
+Overall pick 21 (SJS, pick 21): Ryan Lin (D) to the San Jose Sharks from VANCOUVER (WHL).
+
+Overall pick 22 (PIT, pick 22): Liam Ruck (RW) to the Pittsburgh Penguins from MEDICINE HAT (WHL).
+
+Overall pick 23 (DET, pick 23): Jeffrey (JP) Hurlbert (LW) to the Detroit Red Wings from KAMLOOPS (WHL).
+
+Overall pick 24 (VAN, pick 24): Adam Novotny (LW) to the Vancouver Canucks from PETERBOROUGH (OHL).
+
+Overall pick 25 (OTT, pick 25): Jonas Lagerberg Hoen (RW) to the Ottawa Senators from LEKSAND JR. (SWEDEN-JR.).
+
+Overall pick 26 (MTL, pick 26): Gleb Pugachyov (RW) to the Montréal Canadiens from NIZHNY NOVGOROD JR. (RUSSIA-JR.).
+
+Overall pick 27 (PHI, pick 27): Maksim Sokolovskii (D) to the Philadelphia Flyers from LONDON (OHL).
+
+Overall pick 28 (ANA, pick 28): Marcus Nordmark (LW) to the Anaheim Ducks from DJURGARDEN JR. (SWEDEN-JR.).
+
+Overall pick 29 (VGK, pick 29): Juho Piiparinen (D) to the Vegas Golden Knights from TAPPARA (FINLAND).
+
+Overall pick 30 (CGY, pick 30): Jack Hextall (C) to the Calgary Flames from YOUNGSTOWN (USHL).
+
+Overall pick 31 (NSH, pick 31): Thomas Bleyl (D) to the Nashville Predators from MONCTON (QMJHL).
+
+Overall pick 32 (OTT, pick 32): Jaxon Cover (RW) to the Ottawa Senators from LONDON (OHL).
+
+Round 2 (32 picks):
+
+Overall pick 33 (VAN, pick 1): Brooks Rogowski (C) to the Vancouver Canucks from OSHAWA (OHL).
+
+Overall pick 34 (CHI, pick 2): Xavier Villeneuve (D) to the Chicago Blackhawks from BLAINVILLE-BOISBRIAND (QMJHL).
+
+Overall pick 35 (CHI, pick 3): Ryan Roobroeck (LW) to the Chicago Blackhawks from NIAGARA (OHL).
+
+Overall pick 36 (CGY, pick 4): Chase Harrington (LW) to the Calgary Flames from SPOKANE (WHL).
+
+Overall pick 37 (NJD, pick 5): Matias Vanhanen (LW) to the New Jersey Devils from EVERETT (WHL).
+
+Overall pick 38 (SEA, pick 6): Casey Mutryn (RW) to the Seattle Kraken from USA U-18 (NTDP - USHL).
+
+Overall pick 39 (PIT, pick 7): Markus Ruck (C) to the Pittsburgh Penguins from MEDICINE HAT (WHL).
+
+Overall pick 40 (FLA, pick 8): Simas Ignatavicius (RW) to the Florida Panthers from GENEVE (SWISS).
+
+Overall pick 41 (VAN, pick 9): Niklas Aaram-Olsen (LW) to the Vancouver Canucks from OREBRO JR. (SWEDEN-JR.).
+
+Overall pick 42 (CGY, pick 10): Tobias Trejbal (G) to the Calgary Flames from YOUNGSTOWN (USHL).
+
+Overall pick 43 (COL, pick 11): Egor Shilov (C) to the Colorado Avalanche from VICTORIAVILLE (QMJHL).
+
+Overall pick 44 (NJD, pick 12): Nikita Shcherbakov (D) to the New Jersey Devils from UFA JR. (RUSSIA-JR.).
+
+Overall pick 45 (ANA, pick 13): Jayden Kurtz (D) to the Anaheim Ducks from ROGERS (HIGH-MN).
+
+Overall pick 46 (LAK, pick 14): Liam Lefebvre (C) to the Los Angeles Kings from CHICOUTIMI (QMJHL).
+
+Overall pick 47 (DET, pick 15): Victor Plante (LW) to the Detroit Red Wings from USA U-18 (NTDP - USHL).
+
+Overall pick 48 (FLA, pick 16): Ryder Cali (C) to the Florida Panthers from NORTH BAY (OHL).
+
+Overall pick 49 (LAK, pick 17): Adam Goljer (D) to the Los Angeles Kings from TRENCIN (SLOVAKIA).
+
+Overall pick 50 (ANA, pick 18): Mathis Preston (RW) to the Anaheim Ducks from VANCOUVER (WHL).
+
+Overall pick 51 (CAR, pick 19): William Hakansson (D) to the Carolina Hurricanes from LULEA (SWEDEN).
+
+Overall pick 52 (TBL, pick 20): Oleg Kulebiakin (RW) to the Tampa Bay Lightning from HALIFAX (QMJHL).
+
+Overall pick 53 (PHI, pick 21): Brek Liske (D) to the Philadelphia Flyers from EVERETT (WHL).
+
+Overall pick 54 (PIT, pick 22): Tomas Galvas (D) to the Pittsburgh Penguins from LIBEREC (CZECHIA).
+
+Overall pick 55 (CGY, pick 23): Alan Shaikhlislamov (RW) to the Calgary Flames from UFA JR. (RUSSIA-JR.).
+
+Overall pick 56 (BOS, pick 24): Yuri Ivanov (G) to the Boston Bruins from SPARTAK JR. (RUSSIA-JR.).
+
+Overall pick 57 (MTL, pick 25): Timofei Runtso (D) to the Montréal Canadiens from VICTORIA (WHL).
+
+Overall pick 58 (EDM, pick 26): Rudolfs Berzkalns (C) to the Edmonton Oilers from MUSKEGON (USHL).
+
+Overall pick 59 (DAL, pick 27): Jakub Vaněček (D) to the Dallas Stars from TRI-CITY (WHL).
+
+Overall pick 60 (TOR, pick 28): Alexander Bilecki (D) to the Toronto Maple Leafs from KITCHENER (OHL).
+
+Overall pick 61 (CAR, pick 29): Wiggo Sorensson (C) to the Carolina Hurricanes from BORO/VETLANDA (SWEDEN-4).
+
+Overall pick 62 (PHI, pick 30): Martin Psohlavec (G) to the Philadelphia Flyers from KARLOVY VARY JR. (CZECHIA-JR.).
+
+Overall pick 63 (VGK, pick 31): Forfeited () to the Vegas Golden Knights.
+
+Overall pick 64 (NYR, pick 32): Benjamin MacBeath (D) to the New York Rangers from CALGARY (WHL).
+
+Round 3 (32 picks):
+
+Overall pick 65 (CGY, pick 1): Joe Iginla (RW) to the Calgary Flames from VANCOUVER (WHL).
+
+Overall pick 66 (CHI, pick 2): Samu Alalauri (D) to the Chicago Blackhawks from PELICANS JR. (FINLAND-JR.).
+
+Overall pick 67 (NYR, pick 3): Danai Shaiikov (G) to the New York Rangers from GATINEAU (QMJHL).
+
+Overall pick 68 (CAR, pick 4): Zachary Lansard (RW) to the Carolina Hurricanes from REGINA (WHL).
+
+Overall pick 69 (TOR, pick 5): Ethan MacKenzie (D) to the Toronto Maple Leafs from EDMONTON (WHL).
+
+Overall pick 70 (NSH, pick 6): Dmitri Borichev (G) to the Nashville Predators from LOKO-76 YAROSLAVL (RUSSIA-JR.).
+
+Overall pick 71 (WPG, pick 7): Samuel Hrenak (G) to the Winnipeg Jets from FARGO (USHL).
+
+Overall pick 72 (OTT, pick 8): Adam Nemec (LW) to the Ottawa Senators from SUDBURY (OHL).
+
+Overall pick 73 (TOR, pick 9): Zach Olsen (RW) to the Toronto Maple Leafs from SASKATOON (WHL).
+
+Overall pick 74 (COL, pick 10): Beckett Hamilton (C) to the Colorado Avalanche from RED DEER (WHL).
+
+Overall pick 75 (STL, pick 11): Luke Schairer (D) to the St. Louis Blues from USA U-18 (NTDP - USHL).
+
+Overall pick 76 (TOR, pick 12): Mans Gudmundsson (D) to the Toronto Maple Leafs from FARJESTAD JR. (SWEDEN-JR.).
+
+Overall pick 77 (NYR, pick 13): Charlie Morrison (D) to the New York Rangers from QUEBEC (QMJHL).
+
+Overall pick 78 (VAN, pick 14): Dmitri Ivchenko (G) to the Vancouver Canucks from OMSK JR. (RUSSIA-JR.).
+
+Overall pick 79 (DET, pick 15): Michal Orsulak (G) to the Detroit Red Wings from PRINCE ALBERT (WHL).
+
+Overall pick 80 (LAK, pick 16): Blake Zielinski (C) to the Los Angeles Kings from DES MOINES (USHL).
+
+Overall pick 81 (NYR, pick 17): Tomas Chrenko (C) to the New York Rangers from NITRA (SLOVAKIA).
+
+Overall pick 82 (ANA, pick 18): Rian Chudzinski (RW) to the Anaheim Ducks from MONCTON (QMJHL).
+
+Overall pick 83 (MIN, pick 19): Adam Andersson (C) to the Minnesota Wild from LEKSAND JR. (SWEDEN-JR.).
+
+Overall pick 84 (EDM, pick 20): Malcom Gastrin (LW) to the Edmonton Oilers from MODO JR. (SWEDEN-JR.).
+
+Overall pick 85 (TOR, pick 21): Juuso Ainasto (G) to the Toronto Maple Leafs from JOKERIT JR. (FINLAND-JR.).
+
+Overall pick 86 (PIT, pick 22): Pierce Mbuyi (LW) to the Pittsburgh Penguins from OWEN SOUND (OHL).
+
+Overall pick 87 (OTT, pick 23): Oscar Holmertz (C) to the Ottawa Senators from LINKOPING JR. (SWEDEN-JR.).
+
+Overall pick 88 (BOS, pick 24): Nils Bartholdsson (RW) to the Boston Bruins from ROGLE JR. (SWEDEN-JR.).
+
+Overall pick 89 (LAK, pick 25): Yegor Rybkin (G) to the Los Angeles Kings from NIZHNY NOVGOROD JR. (RUSSIA-JR.).
+
+Overall pick 90 (TBL, pick 26): Tomas Kralovic (D) to the Tampa Bay Lightning from BRATISLAVA (SLOVAKIA).
+
+Overall pick 91 (OTT, pick 27): Louis Felix Bourque (RW) to the Ottawa Senators from DRUMMONDVILLE (QMJHL).
+
+Overall pick 92 (VGK, pick 28): Benjamin Wilmott (C) to the Vegas Golden Knights from BARRIE (OHL).
+
+Overall pick 93 (MTL, pick 29): Cooper Cleaves (D) to the Montréal Canadiens from DARTMOUTH (ECAC).
+
+Overall pick 94 (CBJ, pick 30): Alessandro Di Iorio (C) to the Columbus Blue Jackets from SARNIA (OHL).
+
+Overall pick 95 (VGK, pick 31): Sean Burick (D) to the Vegas Golden Knights from PENTICTON (WHL).
+
+Overall pick 96 (UTA, pick 32): Adam Valentini (C) to the Utah Mammoth from MICHIGAN (BIG10).
+
+Round 4 (32 picks):
+
+Overall pick 97 (VAN, pick 1): Yaroslav Bryzgalov (LW) to the Vancouver Canucks from MEDICINE HAT (WHL).
+
+Overall pick 98 (FLA, pick 2): Jonas Kemps (D) to the Florida Panthers from CHICAGO (USHL).
+
+Overall pick 99 (SEA, pick 3): Viktor Fedorov (C) to the Seattle Kraken from TORPEDO-GORKY NN (RUSSIA-2).
+
+Overall pick 100 (CGY, pick 4): Egor Barabanov (C) to the Calgary Flames from SAGINAW (OHL).
+
+Overall pick 101 (WSH, pick 5): Tyus Sparks (C) to the Washington Capitals from SPOKANE (WHL).
+
+Overall pick 102 (NYR, pick 6): Spencer Bowes (LW) to the New York Rangers from OTTAWA (OHL).
+
+Overall pick 103 (LAK, pick 7): Thomas Vandenberg (C) to the Los Angeles Kings from OTTAWA (OHL).
+
+Overall pick 104 (BOS, pick 8): Matvei Kotkov (RW) to the Boston Bruins from YAROSLAVL JR. (RUSSIA-JR.).
+
+Overall pick 105 (CAR, pick 9): Michael Berchild (LW) to the Carolina Hurricanes from USA U-18 (NTDP - USHL).
+
+Overall pick 106 (NSH, pick 10): Jakub Floris (D) to the Nashville Predators from LUKKO JR. (FINLAND-JR.).
+
+Overall pick 107 (STL, pick 11): Landon Nycz (D) to the St. Louis Blues from UMASS (H-EAST).
+
+Overall pick 108 (DET, pick 12): Adam Levac (C) to the Detroit Red Wings from PETERBOROUGH (OHL).
+
+Overall pick 109 (NYI, pick 13): Lincoln Kuehne (D) to the New York Islanders from ARIZONA STATE (NCHC).
+
+Overall pick 110 (OTT, pick 14): Elliot Lennon (G) to the Ottawa Senators from DEERFIELD (HIGH-MA).
+
+Overall pick 111 (PIT, pick 15): Parker Von Richter (D) to the Pittsburgh Penguins from BARRIE (OHL).
+
+Overall pick 112 (MIN, pick 16): Kayden Lemire (RW) to the Minnesota Wild from PRINCE GEORGE (WHL).
+
+Overall pick 113 (VGK, pick 17): Jonah Sivertson (RW) to the Vegas Golden Knights from PRINCE ALBERT (WHL).
+
+Overall pick 114 (TOR, pick 18): Patriks Plumins (G) to the Toronto Maple Leafs from ZEMGALE (LATVIA).
+
+Overall pick 115 (UTA, pick 19): Carl Axelsson (G) to the Utah Mammoth from MUSKEGON (USHL).
+
+Overall pick 116 (WPG, pick 20): Zach Wooten (LW) to the Winnipeg Jets from GREEN BAY (USHL).
+
+Overall pick 117 (MTL, pick 21): Brayden Klimpke (D) to the Montréal Canadiens from SASKATOON (WHL).
+
+Overall pick 118 (NSH, pick 22): Justin Graf (LW) to the Nashville Predators from CEDAR RAPIDS (USHL).
+
+Overall pick 119 (NJD, pick 23): Lavr Gashilov (C) to the New Jersey Devils from YEKATERINBURG JR. (RUSSIA-JR.).
+
+Overall pick 120 (PHI, pick 24): Marek Sklenicka (G) to the Philadelphia Flyers from SEATTLE (WHL).
+
+Overall pick 121 (CBJ, pick 25): Evan Jardine (LW) to the Columbus Blue Jackets from YOUNGSTOWN (USHL).
+
+Overall pick 122 (BOS, pick 26): Oscar Olsson (LW) to the Boston Bruins from OREBRO JR. (SWEDEN-JR.).
+
+Overall pick 123 (STL, pick 27): Vladimir Proskurin (G) to the St. Louis Blues from MYTISCHI JR. (RUSSIA-JR.).
+
+Overall pick 124 (BUF, pick 28): Olivers Murnieks (C) to the Buffalo Sabres from SAINT JOHN (QMJHL).
+
+Overall pick 125 (CAR, pick 29): Ryder Fetterolf (G) to the Carolina Hurricanes from OTTAWA (OHL).
+
+Overall pick 126 (COL, pick 30): Tobias Tvrznik (G) to the Colorado Avalanche from WENATCHEE (WHL).
+
+Overall pick 127 (SJS, pick 31): Brady Knowling (G) to the San Jose Sharks from USA U-18 (NTDP - USHL).
+
+Overall pick 128 (COL, pick 32): Axel Elofsson (D) to the Colorado Avalanche from OREBRO JR. (SWEDEN-JR.).
+
+Round 5 (32 picks):
+
+Overall pick 129 (VAN, pick 1): Connor Davis (RW) to the Vancouver Canucks from CEDAR RAPIDS (USHL).
+
+Overall pick 130 (UTA, pick 2): Theodor Knights (D) to the Utah Mammoth from MODO JR. (SWEDEN-JR.).
+
+Overall pick 131 (SEA, pick 3): Finn Kearns (D) to the Seattle Kraken from ST. ANDREWS COLLEGE (HIGH-ON).
+
+Overall pick 132 (CGY, pick 4): Simon Katolicky (LW) to the Calgary Flames from TAPPARA JR. (FINLAND-JR.).
+
+Overall pick 133 (EDM, pick 5): Andrew Robinson (D) to the Edmonton Oilers from WINDSOR (OHL).
+
+Overall pick 134 (TBL, pick 6): Morgan Anderberg (C) to the Tampa Bay Lightning from VAXJO (SWEDEN).
+
+Overall pick 135 (WPG, pick 7): Alexandre Taillefer (D) to the Winnipeg Jets from QUEBEC (QMJHL).
+
+Overall pick 136 (PHI, pick 8): Kent Sauer (C) to the Philadelphia Flyers from ANDOVER (HIGH-MN).
+
+Overall pick 137 (MIN, pick 9): Filip Ruzicka (G) to the Minnesota Wild from BRANDON (WHL).
+
+Overall pick 138 (NSH, pick 10): Philip Hemmyr (LW) to the Nashville Predators from BJORKLOVEN (SWEDEN-2).
+
+Overall pick 139 (STL, pick 11): Nicholas Bogas (D) to the St. Louis Blues from USA U-18 (NTDP - USHL).
+
+Overall pick 140 (COL, pick 12): Cole Tuminaro (D) to the Colorado Avalanche from CHICAGO (USHL).
+
+Overall pick 141 (NYI, pick 13): Vladimir Dravecky (D) to the New York Islanders from BRANTFORD (OHL).
+
+Overall pick 142 (CBJ, pick 14): Parker Snell (G) to the Columbus Blue Jackets from EDMONTON (WHL).
+
+Overall pick 143 (DET, pick 15): Beckham Edwards (C) to the Detroit Red Wings from SARNIA (OHL).
+
+Overall pick 144 (WSH, pick 16): Brian McFadden (D) to the Washington Capitals from THAYER ACADEMY (HIGH-MA).
+
+Overall pick 145 (LAK, pick 17): Vertti Svensk (D) to the Los Angeles Kings from SAIPA JR. (FINLAND-JR.).
+
+Overall pick 146 (ANA, pick 18): Eric Frossard (D) to the Anaheim Ducks from GUELPH (OHL).
+
+Overall pick 147 (UTA, pick 19): Florent Houle (RW) to the Utah Mammoth from SHERBROOKE (QMJHL).
+
+Overall pick 148 (SEA, pick 20): Luken Huff (D) to the Seattle Kraken from CEDAR RAPIDS (USHL).
+
+Overall pick 149 (NJD, pick 21): Daniil Rusakovich (G) to the New Jersey Devils from DINAMO-SHINNIK JR. (RUSSIA-JR.).
+
+Overall pick 150 (STL, pick 22): Carter Stevens (RW) to the St. Louis Blues from GUELPH (OHL).
+
+Overall pick 151 (OTT, pick 23): Harris Pangretitsch (D) to the Ottawa Senators from SAULT STE. MARIE (OHL).
+
+Overall pick 152 (COL, pick 24): Theodore Lechner (D) to the Colorado Avalanche from HOLY ANGELS (HIGH-MN).
+
+Overall pick 153 (LAK, pick 25): Giorgos Pantelas (D) to the Los Angeles Kings from BRANDON (WHL).
+
+Overall pick 154 (TBL, pick 26): Cooper Soller (C) to the Tampa Bay Lightning from SIOUX FALLS (USHL).
+
+Overall pick 155 (DAL, pick 27): Ryan Brown (LW) to the Dallas Stars from LONDON (OHL).
+
+Overall pick 156 (BUF, pick 28): Doman Szongoth (C) to the Buffalo Sabres from KOOKOO JR. (FINLAND-JR.).
+
+Overall pick 157 (BOS, pick 29): Jacob Vandeven (D) to the Boston Bruins from KOMOKA (GOHL).
+
+Overall pick 158 (TOR, pick 30): Cooper Williams (C) to the Toronto Maple Leafs from SASKATOON (WHL).
+
+Overall pick 159 (VGK, pick 31): Will McLaughlin (D) to the Vegas Golden Knights from PORTLAND (WHL).
+
+Overall pick 160 (PIT, pick 32): Matvei Nikonovich (G) to the Pittsburgh Penguins from TOGLIATTI JR. (RUSSIA-JR.).
+
+Round 6 (32 picks):
+
+Overall pick 161 (TOR, pick 1): Yaroslav Fedoseyev (D) to the Toronto Maple Leafs from CHELYABINSK JR. (RUSSIA-JR.).
+
+Overall pick 162 (NYR, pick 2): Andre Mondoux (D) to the New York Rangers from KINGSTON (OHL).
+
+Overall pick 163 (NYR, pick 3): Darian Anderson (RW) to the New York Rangers from FLINT (OHL).
+
+Overall pick 164 (CGY, pick 4): Bode Laylin (D) to the Calgary Flames from TRI-CITY (USHL).
+
+Overall pick 165 (CAR, pick 5): Zachary Jovanovski (G) to the Carolina Hurricanes from GUELPH (OHL).
+
+Overall pick 166 (SEA, pick 6): Ola Palme (D) to the Seattle Kraken from VAXJO JR. (SWEDEN-JR.).
+
+Overall pick 167 (WPG, pick 7): Landon Hafele (C) to the Winnipeg Jets from GREEN BAY (USHL).
+
+Overall pick 168 (FLA, pick 8): Vilho Vanhatalo (RW) to the Florida Panthers from TAPPARA JR. (FINLAND-JR.).
+
+Overall pick 169 (TOR, pick 9): Brody Pepoy (RW) to the Toronto Maple Leafs from SAGINAW (OHL).
+
+Overall pick 170 (BOS, pick 10): Roberto Henriquez (G) to the Boston Bruins from GREEN BAY (USHL).
+
+Overall pick 171 (STL, pick 11): Lars Steiner (RW) to the St. Louis Blues from ROUYN-NORANDA (QMJHL).
+
+Overall pick 172 (NJD, pick 12): Luke Wilfley (C) to the New Jersey Devils from PORTLAND (WHL).
+
+Overall pick 173 (NYI, pick 13): Artyom Matyuk (C) to the New York Islanders from NIZHNY NOVGOROD JR. (RUSSIA-JR.).
+
+Overall pick 174 (SJS, pick 14): Jake Gustafson (C) to the San Jose Sharks from PORTLAND (WHL).
+
+Overall pick 175 (DET, pick 15): Luka Arkko (LW) to the Detroit Red Wings from PELICANS JR. (FINLAND-JR.).
+
+Overall pick 176 (VAN, pick 16): Lucian Bernat (RW) to the Vancouver Canucks from TAPPARA JR. (FINLAND-JR.).
+
+Overall pick 177 (LAK, pick 17): Alex Kostov (RW) to the Los Angeles Kings from FLINT (OHL).
+
+Overall pick 178 (ANA, pick 18): Gleb Peshkov (G) to the Anaheim Ducks from VLADIVOSTOK JR. (RUSSIA-JR.).
+
+Overall pick 179 (NSH, pick 19): Benjamin Cossette Ayotte (D) to the Nashville Predators from VAL-D'OR (QMJHL).
+
+Overall pick 180 (EDM, pick 20): Caden Harvey (C) to the Edmonton Oilers from WINDSOR (OHL).
+
+Overall pick 181 (FLA, pick 21): Cole Zurawski (RW) to the Florida Panthers from OWEN SOUND (OHL).
+
+Overall pick 182 (CBJ, pick 22): Anttoni Uronen (C) to the Columbus Blue Jackets from HIFK (FINLAND).
+
+Overall pick 183 (OTT, pick 23): Alexander Grunin (D) to the Ottawa Senators from NOVOSIBIRSK JR. (RUSSIA-JR.).
+
+Overall pick 184 (VAN, pick 24): Samuel Eriksson (D) to the Vancouver Canucks from FARJESTAD JR. (SWEDEN-JR.).
+
+Overall pick 185 (CBJ, pick 25): Jonas Woo (D) to the Columbus Blue Jackets from MEDICINE HAT (WHL).
+
+Overall pick 186 (TBL, pick 26): Stepan Shurygin (G) to the Tampa Bay Lightning from SAGINAW (OHL).
+
+Overall pick 187 (DAL, pick 27): Anton Emil Wilde Larsen (G) to the Dallas Stars from FREDERIKSHAVN (DENMARK).
+
+Overall pick 188 (BUF, pick 28): Dylan Dumont (RW) to the Buffalo Sabres from DRUMMONDVILLE (QMJHL).
+
+Overall pick 189 (MTL, pick 29): Parker Trottier (LW) to the Montréal Canadiens from USA U-18 (NTDP - USHL).
+
+Overall pick 190 (MTL, pick 30): Wesley Royston (RW) to the Montréal Canadiens from OWEN SOUND (OHL).
+
+Overall pick 191 (VGK, pick 31): Matthew Minchak (G) to the Vegas Golden Knights from KINGSTON (OHL).
+
+Overall pick 192 (ANA, pick 32): Noah Kosick (C) to the Anaheim Ducks from SEATTLE (WHL).
+
+Round 7 (32 picks):
+
+Overall pick 193 (NYR, pick 1): Ivan Patrikhayev (D) to the New York Rangers from CSKA (RUSSIA).
+
+Overall pick 194 (CHI, pick 2): Alexander Ivanov (D) to the Chicago Blackhawks from BARS KAZAN (RUSSIA-2).
+
+Overall pick 195 (COL, pick 3): Shawn Carrier (LW) to the Colorado Avalanche from HALIFAX (QMJHL).
+
+Overall pick 196 (DET, pick 4): Myles Brosnan (D) to the Detroit Red Wings from DEXTER SCHOOL (HIGH-MA).
+
+Overall pick 197 (DAL, pick 5): Jasper Kuhta (C) to the Dallas Stars from OTTAWA (OHL).
+
+Overall pick 198 (SEA, pick 6): Rylan Singh (D) to the Seattle Kraken from GUELPH (OHL).
+
+Overall pick 199 (WPG, pick 7): Alofa Tunoa Ta'amu (D) to the Winnipeg Jets from EDMONTON (WHL).
+
+Overall pick 200 (CHI, pick 8): William Sorbrand (C) to the Chicago Blackhawks from TIMRA JR. (SWEDEN-JR.).
+
+Overall pick 201 (SJS, pick 9): Alexander Karmanov (D) to the San Jose Sharks from NORTH BAY (OHL).
+
+Overall pick 202 (NSH, pick 10): Charlie Puglisi (C) to the Nashville Predators from WINCHENDON (HIGH-MA).
+
+Overall pick 203 (STL, pick 11): Colin Fitzgerald (C) to the St. Louis Blues from SAULT STE. MARIE (OHL).
+
+Overall pick 204 (SEA, pick 12): William Tomko (C) to the Seattle Kraken from SIOUX CITY (USHL).
+
+Overall pick 205 (NYI, pick 13): Robert Cowan (RW) to the New York Islanders from WESTERN MICHIGAN (NCHC).
+
+Overall pick 206 (CBJ, pick 14): Filip Novak (LW) to the Columbus Blue Jackets from SPARTA JR. (CZECHIA-JR.).
+
+Overall pick 207 (VGK, pick 15): Noel Pakarinen (LW) to the Vegas Golden Knights from K-ESPOO JR. (FINLAND-JR.).
+
+Overall pick 208 (WSH, pick 16): Logan Stuart (C) to the Washington Capitals from USA U-18 (NTDP - USHL).
+
+Overall pick 209 (LAK, pick 17): Tobias Krestan (RW) to the Los Angeles Kings from HV71 JR. (SWEDEN-JR.).
+
+Overall pick 210 (ANA, pick 18): James Rieber (D) to the Anaheim Ducks from WATERLOO (USHL).
+
+Overall pick 211 (UTA, pick 19): Artem Prima (LW) to the Utah Mammoth from MINOT (NAHL).
+
+Overall pick 212 (EDM, pick 20): Ryan Cameron (G) to the Edmonton Oilers from CEDAR RAPIDS (USHL).
+
+Overall pick 213 (PHI, pick 21): Max Laatikainen (D) to the Philadelphia Flyers from K-ESPOO JR. (FINLAND-JR.).
+
+Overall pick 214 (COL, pick 22): Ondrej Ruml (D) to the Colorado Avalanche from OTTAWA (OHL).
+
+Overall pick 215 (COL, pick 23): Alexandre Raymond (G) to the Colorado Avalanche from ROUYN-NORANDA (QMJHL).
+
+Overall pick 216 (BOS, pick 24): Cullen McCrate (D) to the Boston Bruins from FARGO (USHL).
+
+Overall pick 217 (FLA, pick 25): Louis-Antoine Denault (G) to the Florida Panthers from NEWFOUNDLAND (QMJHL).
+
+Overall pick 218 (TBL, pick 26): Max Vilen (D) to the Tampa Bay Lightning from MONCTON (QMJHL).
+
+Overall pick 219 (DAL, pick 27): Mikhail Cherepanov (D) to the Dallas Stars from NEW HAMPSHIRE (NAHL).
+
+Overall pick 220 (WPG, pick 28): John Parsons (G) to the Winnipeg Jets from PROVIDENCE (H-EAST).
+
+Overall pick 221 (MTL, pick 29): Jean-Samuel Daigneault (D) to the Montréal Canadiens from MUSKEGON (USHL).
+
+Overall pick 222 (NJD, pick 30): Quinn McKenzie (C) to the New Jersey Devils from SAULT STE. MARIE (OHL).
+
+Overall pick 223 (LAK, pick 31): Lucas Ambrosio (D) to the Los Angeles Kings from ERIE (OHL).
+
+Overall pick 224 (MTL, pick 32): Tyler Deakos (RW) to the Montréal Canadiens from WATERLOO (USHL).

@@ -1,0 +1,57 @@
+Source: https://api-web.nhle.com/v1/roster/SEA/current. The server redirected to https://api-web.nhle.com/v1/roster/SEA/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Seattle Kraken (SEA) roster has 16 forwards, 8 defensemen, and 3 goalies.
+
+Matty Beniers is a center (C) for the Seattle Kraken. He wears sweater number 10, shoots/catches left, and is 6'2" (74 inches) and 181 pounds. Born 2002-11-05 in Hingham, MA, USA. Player ID 8482665.
+
+Berkly Catton is a center (C) for the Seattle Kraken. He wears sweater number 27, shoots/catches left, and is 5'11" (71 inches) and 179 pounds. Born 2006-01-14 in Saskatoon, SK, CAN. Player ID 8484800.
+
+Curtis Douglas is a center (C) for the Seattle Kraken. He wears sweater number 42, shoots/catches left, and is 6'9" (81 inches) and 242 pounds. Born 2000-03-06 in Oakville, ON, CAN. Player ID 8480876.
+
+Jordan Eberle is a right wing (R) for the Seattle Kraken. He wears sweater number 7, shoots/catches right, and is 5'11" (71 inches) and 180 pounds. Born 1990-05-15 in Regina, SK, CAN. Player ID 8474586.
+
+Jagger Firkus is a right wing (R) for the Seattle Kraken. He wears sweater number 57, shoots/catches right, and is 5'11" (71 inches) and 177 pounds. Born 2004-04-29 in Irma, AB, CAN. Player ID 8483442.
+
+Oscar Fisker Molgaard is a center (C) for the Seattle Kraken. He wears sweater number 78, shoots/catches left, and is 6'0" (72 inches) and 182 pounds. Born 2005-02-18 in Hjørring, DNK. Player ID 8484168.
+
+Frederick Gaudreau is a center (C) for the Seattle Kraken. He wears sweater number 89, shoots/catches right, and is 6'0" (72 inches) and 184 pounds. Born 1993-05-01 in Bromont, QC, CAN. Player ID 8477919.
+
+Kaapo Kakko is a right wing (R) for the Seattle Kraken. He wears sweater number 84, shoots/catches left, and is 6'2" (74 inches) and 215 pounds. Born 2001-02-13 in Turku, FIN. Player ID 8481554.
+
+Jared McCann is a left wing (L) for the Seattle Kraken. He wears sweater number 19, shoots/catches left, and is 6'1" (73 inches) and 191 pounds. Born 1996-05-31 in Stratford, ON, CAN. Player ID 8477955.
+
+Bobby McMann is a center (C) for the Seattle Kraken. He wears sweater number 74, shoots/catches left, and is 6'2" (74 inches) and 217 pounds. Born 1996-06-15 in Wainwright, AB, CAN. Player ID 8482259.
+
+Jacob Melanson is a right wing (R) for the Seattle Kraken. He wears sweater number 63, shoots/catches right, and is 6'0" (72 inches) and 207 pounds. Born 2003-04-22 in Halifax, NS, CAN. Player ID 8482874.
+
+Ben Meyers is a center (C) for the Seattle Kraken. He wears sweater number 59, shoots/catches left, and is 5'11" (71 inches) and 194 pounds. Born 1998-11-15 in Delano, MN, USA. Player ID 8483570.
+
+Mackie Samoskevich is a right wing (R) for the Seattle Kraken. He wears sweater number 11, shoots/catches right, and is 5'11" (71 inches) and 192 pounds. Born 2002-11-15 in Newtown, CT, USA. Player ID 8482713.
+
+Chandler Stephenson is a center (C) for the Seattle Kraken. He wears sweater number 9, shoots/catches left, and is 6'0" (72 inches) and 201 pounds. Born 1994-04-22 in Saskatoon, SK, CAN. Player ID 8476905.
+
+Ryan Winterton is a center (C) for the Seattle Kraken. He wears sweater number 26, shoots/catches right, and is 6'2" (74 inches) and 186 pounds. Born 2003-09-04 in Markham, ON, CAN. Player ID 8482751.
+
+Matthew Wood is a right wing (R) for the Seattle Kraken. He wears sweater number 71, shoots/catches right, and is 6'4" (76 inches) and 202 pounds. Born 2005-02-06 in Nanaimo, BC, CAN. Player ID 8484241.
+
+Vince Dunn is a defenseman (D) for the Seattle Kraken. He wears sweater number 29, shoots/catches left, and is 6'0" (72 inches) and 200 pounds. Born 1996-10-29 in Mississauga, ON, CAN. Player ID 8478407.
+
+Ryker Evans is a defenseman (D) for the Seattle Kraken. He wears sweater number 41, shoots/catches left, and is 6'0" (72 inches) and 199 pounds. Born 2001-12-13 in Calgary, AB, CAN. Player ID 8482858.
+
+Cale Fleury is a defenseman (D) for the Seattle Kraken. He wears sweater number 8, shoots/catches right, and is 6'1" (73 inches) and 204 pounds. Born 1998-11-19 in Carlyle, SK, CAN. Player ID 8479985.
+
+Adam Larsson is a defenseman (D) for the Seattle Kraken. He wears sweater number 6, shoots/catches right, and is 6'3" (75 inches) and 207 pounds. Born 1992-11-12 in Skelleftea, SWE. Player ID 8476457.
+
+Ryan Lindgren is a defenseman (D) for the Seattle Kraken. He wears sweater number 55, shoots/catches left, and is 6'0" (72 inches) and 194 pounds. Born 1998-02-11 in Burnsville, MN, USA. Player ID 8479324.
+
+Josh Mahura is a defenseman (D) for the Seattle Kraken. He wears sweater number 28, shoots/catches left, and is 6'0" (72 inches) and 193 pounds. Born 1998-05-05 in St. Albert, AB, CAN. Player ID 8479372.
+
+Brandon Montour is a defenseman (D) for the Seattle Kraken. He wears sweater number 62, shoots/catches right, and is 6'0" (72 inches) and 199 pounds. Born 1994-04-11 in Brantford, ON, CAN. Player ID 8477986.
+
+Ville Ottavainen is a defenseman (D) for the Seattle Kraken. He wears sweater number 46, shoots/catches right, and is 6'5" (77 inches) and 223 pounds. Born 2002-08-12 in Oulu, FIN. Player ID 8482866.
+
+Joey Daccord is a goalie (G) for the Seattle Kraken. He wears sweater number 35, shoots/catches left, and is 6'2" (74 inches) and 201 pounds. Born 1996-08-19 in Boston, MA, USA. Player ID 8478916.
+
+Philipp Grubauer is a goalie (G) for the Seattle Kraken. He wears sweater number 31, shoots/catches left, and is 6'1" (73 inches) and 188 pounds. Born 1991-11-25 in Rosenheim, DEU. Player ID 8475831.
+
+Nikke Kokko is a goalie (G) for the Seattle Kraken. He wears sweater number 39, shoots/catches left, and is 6'3" (75 inches) and 184 pounds. Born 2004-03-14 in Oulu, FIN. Player ID 8483668.

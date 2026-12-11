@@ -1,0 +1,59 @@
+Source: https://api-web.nhle.com/v1/roster/TOR/current. The server redirected to https://api-web.nhle.com/v1/roster/TOR/20262027. Retrieved 2026-12-11 14:53 EST.
+
+The current Toronto Maple Leafs (TOR) roster has 15 forwards, 11 defensemen, and 2 goalies.
+
+Teddy Blueger is a center (C) for the Toronto Maple Leafs. He wears sweater number 73, shoots/catches left, and is 6'0" (72 inches) and 185 pounds. Born 1994-08-15 in Riga, LVA. Player ID 8476927.
+
+Easton Cowan is a right wing (R) for the Toronto Maple Leafs. He wears sweater number 53, shoots/catches left, and is 6'0" (72 inches) and 189 pounds. Born 2005-05-20 in Mount Brydges, ON, CAN. Player ID 8484158.
+
+Brandon Duhaime is a left wing (L) for the Toronto Maple Leafs. He wears sweater number 24, shoots/catches left, and is 6'2" (74 inches) and 213 pounds. Born 1997-05-22 in Coral Springs, FL, USA. Player ID 8479520.
+
+Luke Haymes is a center (C) for the Toronto Maple Leafs. He wears sweater number 37, shoots/catches left, and is 6'1" (73 inches) and 192 pounds. Born 2003-07-28 in Ottawa, ON, CAN. Player ID 8485467.
+
+Dakota Joshua is a center (C) for the Toronto Maple Leafs. He wears sweater number 81, shoots/catches left, and is 6'3" (75 inches) and 218 pounds. Born 1996-05-15 in Dearborn, MI, USA. Player ID 8478057.
+
+Zack MacEwen is a right wing (R) for the Toronto Maple Leafs. He wears sweater number 19, shoots/catches right, and is 6'4" (76 inches) and 226 pounds. Born 1996-07-08 in Charlottetown, PE, CAN. Player ID 8479772.
+
+Kirill Marchenko is a right wing (R) for the Toronto Maple Leafs. He wears sweater number 86, shoots/catches right, and is 6'3" (75 inches) and 201 pounds. Born 2000-07-21 in Barnaul, RUS. Player ID 8480893.
+
+Auston Matthews is a center (C) for the Toronto Maple Leafs. He wears sweater number 34, shoots/catches left, and is 6'3" (75 inches) and 214 pounds. Born 1997-09-17 in San Ramon, CA, USA. Player ID 8479318.
+
+Gavin McKenna is a left wing (L) for the Toronto Maple Leafs. He wears sweater number 92, shoots/catches left, and is 5'11" (71 inches) and 164 pounds. Born 2007-12-20 in Whitehorse, YT, CAN. Player ID 8486067.
+
+William Nylander is a right wing (R) for the Toronto Maple Leafs. He wears sweater number 88, shoots/catches right, and is 6'0" (72 inches) and 200 pounds. Born 1996-05-01 in Calgary, AB, CAN. Player ID 8477939.
+
+Nick Paul is a left wing (L) for the Toronto Maple Leafs. He wears sweater number 20, shoots/catches left, and is 6'3" (75 inches) and 225 pounds. Born 1995-03-20 in Mississauga, ON, CAN. Player ID 8477426.
+
+Jack Roslovic is a center (C) for the Toronto Maple Leafs. He wears sweater number 96, shoots/catches right, and is 6'1" (73 inches) and 195 pounds. Born 1997-01-29 in Columbus, OH, USA. Player ID 8478458.
+
+Colton Sissons is a center (C) for the Toronto Maple Leafs. He wears sweater number 15, shoots/catches right, and is 6'1" (73 inches) and 207 pounds. Born 1993-11-05 in North Vancouver, BC, CAN. Player ID 8476925.
+
+John Tavares is a center (C) for the Toronto Maple Leafs. He wears sweater number 91, shoots/catches left, and is 6'1" (73 inches) and 211 pounds. Born 1990-09-20 in Mississauga, ON, CAN. Player ID 8475166.
+
+Miles Wood is a left wing (L) for the Toronto Maple Leafs. He wears sweater number 18, shoots/catches left, and is 6'2" (74 inches) and 209 pounds. Born 1995-09-13 in Buffalo, NY, USA. Player ID 8477425.
+
+Nick Blankenburg is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 3, shoots/catches right, and is 5'9" (69 inches) and 179 pounds. Born 1998-05-12 in Washington, MI, USA. Player ID 8483565.
+
+Noah Chadwick is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 58, shoots/catches left, and is 6'4" (76 inches) and 207 pounds. Born 2005-05-10 in Saskatoon, SK, CAN. Player ID 8484464.
+
+Oliver Ekman-Larsson is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 95, shoots/catches left, and is 6'2" (74 inches) and 191 pounds. Born 1991-07-17 in Karlskrona, SWE. Player ID 8475171.
+
+Jake McCabe is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 22, shoots/catches left, and is 6'1" (73 inches) and 205 pounds. Born 1993-10-12 in Eau Claire, WI, USA. Player ID 8476931.
+
+Cole McWard is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 82, shoots/catches right, and is 6'2" (74 inches) and 196 pounds. Born 2001-06-09 in Fenton, MO, USA. Player ID 8484287.
+
+Dakota Mermis is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 36, shoots/catches left, and is 6'0" (72 inches) and 197 pounds. Born 1994-01-05 in Alton, IL, USA. Player ID 8477541.
+
+Darren Raddysh is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 43, shoots/catches right, and is 6'1" (73 inches) and 204 pounds. Born 1996-02-28 in Toronto, ON, CAN. Player ID 8478178.
+
+Morgan Rielly is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 44, shoots/catches left, and is 6'1" (73 inches) and 224 pounds. Born 1994-03-09 in Vancouver, BC, CAN. Player ID 8476853.
+
+Marshall Rifai is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 83, shoots/catches left, and is 6'2" (74 inches) and 211 pounds. Born 1998-03-16 in Beaconsfield, QC, CAN. Player ID 8483546.
+
+Troy Stecher is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 28, shoots/catches right, and is 5'11" (71 inches) and 184 pounds. Born 1994-04-07 in Richmond, BC, CAN. Player ID 8479442.
+
+Chris Tanev is a defenseman (D) for the Toronto Maple Leafs. He wears sweater number 8, shoots/catches right, and is 6'3" (75 inches) and 199 pounds. Born 1989-12-20 in Toronto, ON, CAN. Player ID 8475690.
+
+Sergei Bobrovsky is a goalie (G) for the Toronto Maple Leafs. He wears sweater number 72, shoots/catches left, and is 6'2" (74 inches) and 187 pounds. Born 1988-09-20 in Novokuznetsk, RUS. Player ID 8475683.
+
+Anthony Stolarz is a goalie (G) for the Toronto Maple Leafs. He wears sweater number 41, shoots/catches left, and is 6'6" (78 inches) and 248 pounds. Born 1994-01-20 in Edison, NJ, USA. Player ID 8476932.

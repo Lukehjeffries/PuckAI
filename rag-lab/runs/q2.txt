@@ -1,6 +1,0 @@
-=== Q2: A team is killing a minor penalty and the other team scores. What happens to the penalty?
-  [tool call] search_notes({"query":"minor penalty"})
-  [tool result] '[section04-types-of-penalties.txt] by the non-offending side, the signaled minor or bench minor penalty shall not be imp'
-According to Rule 16 in section [section04-types-of-penalties.txt], when a team is already short-handed due to one or more minor penalties, and another team scores a goal before the Referee can stop play to award a penalty shot, the signaled minor penalty will be assessed as a double-minor (a minor penalty doubled) instead of being immediately imposed. Therefore, the original minor penalty will not be enforced, but it will still count towards the total number of penalties that need to be served by the team.
-
-So in this scenario, the minor penalty would not be enforced and the first minor penalty already being served would automatically terminate. The second minor penalty (if there was one) would also not be imposed as a result of the goal scoring.

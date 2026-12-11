@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/DET/current. The server redirected to https://api-web.nhle.com/v1/roster/DET/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Detroit Red Wings (DET) roster has 14 forwards, 7 defensemen, and 3 goalies.
+
+Mason Appleton is a center (C) for the Detroit Red Wings. He wears sweater number 22, shoots/catches right, and is 6'2" (74 inches) and 193 pounds. Born 1996-01-15 in Green Bay, WI, USA. Player ID 8478891.
+
+Viktor Arvidsson is a left wing (L) for the Detroit Red Wings. He wears sweater number 33, shoots/catches right, and is 5'10" (70 inches) and 181 pounds. Born 1993-04-08 in Skelleftea, SWE. Player ID 8478042.
+
+Michael Brandsegg-Nygård is a right wing (R) for the Detroit Red Wings. He wears sweater number 28, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 2005-10-05 in Oslo, NOR. Player ID 8484794.
+
+J.T. Compher is a left wing (L) for the Detroit Red Wings. He wears sweater number 37, shoots/catches right, and is 6'0" (72 inches) and 192 pounds. Born 1995-04-08 in Northbrook, IL, USA. Player ID 8477456.
+
+Andrew Copp is a center (C) for the Detroit Red Wings. He wears sweater number 18, shoots/catches left, and is 6'1" (73 inches) and 200 pounds. Born 1994-07-08 in Ann Arbor, MI, USA. Player ID 8477429.
+
+Kirby Dach is a center (C) for the Detroit Red Wings. He wears sweater number 17, shoots/catches right, and is 6'4" (76 inches) and 221 pounds. Born 2001-01-21 in Fort Saskatchewan, AB, CAN. Player ID 8481523.
+
+Nate Danielson is a center (C) for the Detroit Red Wings. He wears sweater number 29, shoots/catches right, and is 6'2" (74 inches) and 196 pounds. Born 2004-09-27 in Red Deer, AB, CAN. Player ID 8484160.
+
+Alex DeBrincat is a right wing (R) for the Detroit Red Wings. He wears sweater number 93, shoots/catches right, and is 5'8" (68 inches) and 177 pounds. Born 1997-12-18 in Farmington Hills, MI, USA. Player ID 8479337.
+
+Emmitt Finnie is a center (C) for the Detroit Red Wings. He wears sweater number 58, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 2005-06-27 in Lethbridge, AB, CAN. Player ID 8484471.
+
+Marco Kasper is a center (C) for the Detroit Red Wings. He wears sweater number 92, shoots/catches left, and is 6'1" (73 inches) and 203 pounds. Born 2004-04-08 in Innsbruck, AUT. Player ID 8483464.
+
+Keegan Kolesar is a right wing (R) for the Detroit Red Wings. He wears sweater number 55, shoots/catches right, and is 6'2" (74 inches) and 218 pounds. Born 1997-04-08 in Brandon, MB, CAN. Player ID 8478434.
+
+Carter Mazur is a left wing (L) for the Detroit Red Wings. He wears sweater number 34, shoots/catches right, and is 6'1" (73 inches) and 200 pounds. Born 2002-03-28 in Jackson, MI, USA. Player ID 8482802.
+
+Michael Rasmussen is a center (C) for the Detroit Red Wings. He wears sweater number 27, shoots/catches left, and is 6'6" (78 inches) and 220 pounds. Born 1999-04-17 in Surrey, BC, CAN. Player ID 8479992.
+
+Lucas Raymond is a left wing (L) for the Detroit Red Wings. He wears sweater number 23, shoots/catches right, and is 5'11" (71 inches) and 188 pounds. Born 2002-03-28 in Gothenburg, SWE. Player ID 8482078.
+
+Ben Chiarot is a defenseman (D) for the Detroit Red Wings. He wears sweater number 8, shoots/catches left, and is 6'3" (75 inches) and 224 pounds. Born 1991-05-09 in Hamilton, ON, CAN. Player ID 8475279.
+
+Simon Edvinsson is a defenseman (D) for the Detroit Red Wings. He wears sweater number 77, shoots/catches left, and is 6'6" (78 inches) and 222 pounds. Born 2003-02-05 in Kungsbacka, SWE. Player ID 8482762.
+
+Justin Faulk is a defenseman (D) for the Detroit Red Wings. He wears sweater number 72, shoots/catches right, and is 6'0" (72 inches) and 209 pounds. Born 1992-03-20 in South St. Paul, MN, USA. Player ID 8475753.
+
+Albert Johansson is a defenseman (D) for the Detroit Red Wings. He wears sweater number 20, shoots/catches left, and is 6'0" (72 inches) and 200 pounds. Born 2001-01-04 in Karlstad, SWE. Player ID 8481607.
+
+Anton Johansson is a defenseman (D) for the Detroit Red Wings. He wears sweater number 42, shoots/catches right, and is 6'4" (76 inches) and 203 pounds. Born 2004-06-10 in Stockholm, SWE. Player ID 8483679.
+
+Moritz Seider is a defenseman (D) for the Detroit Red Wings. He wears sweater number 53, shoots/catches right, and is 6'4" (76 inches) and 211 pounds. Born 2001-04-06 in Zell, DEU. Player ID 8481542.
+
+William Wallinder is a defenseman (D) for the Detroit Red Wings. He wears sweater number 54, shoots/catches left, and is 6'5" (77 inches) and 210 pounds. Born 2002-07-28 in Solleftea, SWE. Player ID 8482171.
+
+John Gibson is a goalie (G) for the Detroit Red Wings. He wears sweater number 36, shoots/catches left, and is 6'3" (75 inches) and 209 pounds. Born 1993-07-14 in Pittsburgh, PA, USA. Player ID 8476434.
+
+Samuel Montembeault is a goalie (G) for the Detroit Red Wings. He wears sweater number 32, shoots/catches left, and is 6'3" (75 inches) and 218 pounds. Born 1996-10-30 in Becancour, QC, CAN. Player ID 8478470.
+
+Daniil Tarasov is a goalie (G) for the Detroit Red Wings. He wears sweater number 80, shoots/catches left, and is 6'5" (77 inches) and 204 pounds. Born 1999-03-27 in Novokuznetsk, RUS. Player ID 8480193.

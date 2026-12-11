@@ -1,0 +1,55 @@
+Source: https://api-web.nhle.com/v1/roster/NYI/current. The server redirected to https://api-web.nhle.com/v1/roster/NYI/20262027. Retrieved 2026-12-11 14:53 EST.
+
+The current New York Islanders (NYI) roster has 15 forwards, 9 defensemen, and 2 goalies.
+
+Mathew Barzal is a center (C) for the New York Islanders. He wears sweater number 13, shoots/catches right, and is 6'1" (73 inches) and 190 pounds. Born 1997-05-26 in Coquitlam, BC, CAN. Player ID 8478445.
+
+Mitchell Chaffee is a right wing (R) for the New York Islanders. He wears sweater number 26, shoots/catches right, and is 6'1" (73 inches) and 205 pounds. Born 1998-01-26 in Grand Rapids, MI, USA. Player ID 8482070.
+
+Casey Cizikas is a center (C) for the New York Islanders. He wears sweater number 53, shoots/catches left, and is 5'11" (71 inches) and 190 pounds. Born 1991-02-27 in Toronto, ON, CAN. Player ID 8475231.
+
+Anthony Duclair is a left wing (L) for the New York Islanders. He wears sweater number 11, shoots/catches left, and is 6'0" (72 inches) and 192 pounds. Born 1995-08-26 in Pointe-Claire, QC, CAN. Player ID 8477407.
+
+Victor Eklund is a right wing (R) for the New York Islanders. He wears sweater number 38, shoots/catches right, and is 5'11" (71 inches) and 175 pounds. Born 2006-10-03 in Stockholm, SWE. Player ID 8485388.
+
+Pierre Engvall is a left wing (L) for the New York Islanders. He wears sweater number 18, shoots/catches left, and is 6'6" (78 inches) and 213 pounds. Born 1996-05-31 in Ljungby, SWE. Player ID 8478115.
+
+Quinn Finley is a left wing (L) for the New York Islanders. He wears sweater number 12, shoots/catches left, and is 6'1" (73 inches) and 189 pounds. Born 2004-08-08 in Valparaiso, IN, USA. Player ID 8483441.
+
+Emil Heineman is a left wing (L) for the New York Islanders. He wears sweater number 51, shoots/catches left, and is 6'2" (74 inches) and 205 pounds. Born 2001-11-16 in Leksand, SWE. Player ID 8482476.
+
+Simon Holmstrom is a right wing (R) for the New York Islanders. He wears sweater number 92, shoots/catches left, and is 6'2" (74 inches) and 219 pounds. Born 2001-05-24 in Tranas, SWE. Player ID 8481601.
+
+Bo Horvat is a center (C) for the New York Islanders. He wears sweater number 14, shoots/catches left, and is 6'1" (73 inches) and 220 pounds. Born 1995-04-05 in London, ON, CAN. Player ID 8477500.
+
+Matias Maccelli is a left wing (L) for the New York Islanders. He wears sweater number 63, shoots/catches left, and is 6'0" (72 inches) and 184 pounds. Born 2000-10-14 in Turku, FIN. Player ID 8481711.
+
+Jean-Gabriel Pageau is a center (C) for the New York Islanders. He wears sweater number 44, shoots/catches right, and is 5'11" (71 inches) and 181 pounds. Born 1992-11-11 in Ottawa, ON, CAN. Player ID 8476419.
+
+Ondrej Palat is a left wing (L) for the New York Islanders. He wears sweater number 81, shoots/catches left, and is 6'0" (72 inches) and 194 pounds. Born 1991-03-28 in Frydek-Mistek, CZE. Player ID 8476292.
+
+Kyle Palmieri is a center (C) for the New York Islanders. He wears sweater number 21, shoots/catches right, and is 5'11" (71 inches) and 195 pounds. Born 1991-02-01 in Smithtown, NY, USA. Player ID 8475151.
+
+Brayden Schenn is a center (C) for the New York Islanders. He wears sweater number 10, shoots/catches left, and is 6'1" (73 inches) and 202 pounds. Born 1991-08-22 in Saskatoon, SK, CAN. Player ID 8475170.
+
+Tony DeAngelo is a defenseman (D) for the New York Islanders. He wears sweater number 77, shoots/catches right, and is 5'11" (71 inches) and 189 pounds. Born 1995-10-24 in Sewell, NJ, USA. Player ID 8477950.
+
+Ben Hutton is a defenseman (D) for the New York Islanders. He wears sweater number 71, shoots/catches left, and is 6'3" (75 inches) and 209 pounds. Born 1993-04-20 in Brockville, ON, CAN. Player ID 8477018.
+
+Matthew Kessel is a defenseman (D) for the New York Islanders. He wears sweater number 4, shoots/catches right, and is 6'3" (75 inches) and 215 pounds. Born 2000-06-23 in Bloomfield Hills, MI, USA. Player ID 8482516.
+
+Scott Mayfield is a defenseman (D) for the New York Islanders. He wears sweater number 24, shoots/catches right, and is 6'5" (77 inches) and 215 pounds. Born 1992-10-14 in St. Louis, MO, USA. Player ID 8476429.
+
+Adam Pelech is a defenseman (D) for the New York Islanders. He wears sweater number 3, shoots/catches left, and is 6'3" (75 inches) and 211 pounds. Born 1994-08-16 in Toronto, ON, CAN. Player ID 8476917.
+
+Ryan Pulock is a defenseman (D) for the New York Islanders. He wears sweater number 6, shoots/catches right, and is 6'2" (74 inches) and 221 pounds. Born 1994-10-06 in Dauphin, MB, CAN. Player ID 8477506.
+
+Alexander Romanov is a defenseman (D) for the New York Islanders. He wears sweater number 28, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 2000-01-06 in Moscow, RUS. Player ID 8481014.
+
+Matthew Schaefer is a defenseman (D) for the New York Islanders. He wears sweater number 48, shoots/catches left, and is 6'3" (75 inches) and 193 pounds. Born 2007-09-05 in Stoney Creek, ON, CAN. Player ID 8485366.
+
+Logan Stanley is a defenseman (D) for the New York Islanders. He wears sweater number 8, shoots/catches left, and is 6'7" (79 inches) and 231 pounds. Born 1998-05-26 in Waterloo, ON, CAN. Player ID 8479378.
+
+Ilya Sorokin is a goalie (G) for the New York Islanders. He wears sweater number 30, shoots/catches left, and is 6'2" (74 inches) and 195 pounds. Born 1995-08-04 in Mezhdurechensk, RUS. Player ID 8478009.
+
+Semyon Varlamov is a goalie (G) for the New York Islanders. He wears sweater number 40, shoots/catches left, and is 6'1" (73 inches) and 203 pounds. Born 1988-04-27 in Samara, RUS. Player ID 8473575.

@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/SJS/current. The server redirected to https://api-web.nhle.com/v1/roster/SJS/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current San Jose Sharks (SJS) roster has 15 forwards, 7 defensemen, and 2 goalies.
+
+Macklin Celebrini is a center (C) for the San Jose Sharks. He wears sweater number 71, shoots/catches left, and is 6'0" (72 inches) and 190 pounds. Born 2006-06-13 in North Vancouver, BC, CAN. Player ID 8484801.
+
+Igor Chernyshov is a left wing (L) for the San Jose Sharks. He wears sweater number 92, shoots/catches right, and is 6'3" (75 inches) and 195 pounds. Born 2005-11-30 in Penza, RUS. Player ID 8484994.
+
+Ty Dellandrea is a center (C) for the San Jose Sharks. He wears sweater number 10, shoots/catches right, and is 6'2" (74 inches) and 190 pounds. Born 2000-07-21 in Port Perry, ON, CAN. Player ID 8480848.
+
+Adam Gaudette is a right wing (R) for the San Jose Sharks. He wears sweater number 81, shoots/catches right, and is 6'1" (73 inches) and 190 pounds. Born 1996-10-03 in Braintree, MA, USA. Player ID 8478874.
+
+Barclay Goodrow is a center (C) for the San Jose Sharks. He wears sweater number 23, shoots/catches left, and is 6'2" (74 inches) and 210 pounds. Born 1993-02-26 in Toronto, ON, CAN. Player ID 8476624.
+
+Collin Graf is a right wing (R) for the San Jose Sharks. He wears sweater number 51, shoots/catches right, and is 6'1" (73 inches) and 190 pounds. Born 2002-09-21 in Lincoln, MA, USA. Player ID 8484911.
+
+Cam Lund is a center (C) for the San Jose Sharks. He wears sweater number 46, shoots/catches right, and is 6'2" (74 inches) and 195 pounds. Born 2004-06-07 in Bridgewater, MA, USA. Player ID 8483481.
+
+Mason Marchment is a left wing (L) for the San Jose Sharks. He wears sweater number 27, shoots/catches left, and is 6'5" (77 inches) and 215 pounds. Born 1995-06-18 in Uxbridge, ON, CAN. Player ID 8478975.
+
+Michael Misa is a center (C) for the San Jose Sharks. He wears sweater number 77, shoots/catches left, and is 6'1" (73 inches) and 185 pounds. Born 2007-02-16 in Oakville, ON, CAN. Player ID 8485402.
+
+Zack Ostapchuk is a center (C) for the San Jose Sharks. He wears sweater number 63, shoots/catches left, and is 6'4" (76 inches) and 215 pounds. Born 2003-05-29 in St. Albert, AB, CAN. Player ID 8482859.
+
+Kiefer Sherwood is a left wing (L) for the San Jose Sharks. He wears sweater number 44, shoots/catches right, and is 6'0" (72 inches) and 195 pounds. Born 1995-03-31 in Columbus, OH, USA. Player ID 8480748.
+
+Will Smith is a center (C) for the San Jose Sharks. He wears sweater number 2, shoots/catches right, and is 6'0" (72 inches) and 180 pounds. Born 2005-03-17 in Boston, MA, USA. Player ID 8484227.
+
+Ivar Stenberg is a left wing (L) for the San Jose Sharks. He wears sweater number 41, shoots/catches left, and is 5'11" (71 inches) and 185 pounds. Born 2007-09-30 in Gothenburg, SWE. Player ID 8486103.
+
+Tyler Toffoli is a center (C) for the San Jose Sharks. He wears sweater number 73, shoots/catches right, and is 6'0" (72 inches) and 205 pounds. Born 1992-04-24 in Scarborough, ON, CAN. Player ID 8475726.
+
+Alexander Wennberg is a center (C) for the San Jose Sharks. He wears sweater number 21, shoots/catches left, and is 6'2" (74 inches) and 190 pounds. Born 1994-09-22 in Stockholm, SWE. Player ID 8477505.
+
+Nolan Allan is a defenseman (D) for the San Jose Sharks. He wears sweater number 5, shoots/catches left, and is 6'2" (74 inches) and 195 pounds. Born 2003-04-28 in Saskatoon, SK, CAN. Player ID 8482700.
+
+Luca Cagnoni is a defenseman (D) for the San Jose Sharks. He wears sweater number 42, shoots/catches left, and is 5'9" (69 inches) and 180 pounds. Born 2004-12-21 in Burnaby, BC, CAN. Player ID 8484152.
+
+Sam Dickinson is a defenseman (D) for the San Jose Sharks. He wears sweater number 6, shoots/catches left, and is 6'3" (75 inches) and 200 pounds. Born 2006-06-07 in Toronto, ON, CAN. Player ID 8484806.
+
+Michael Kesselring is a defenseman (D) for the San Jose Sharks. He wears sweater number 7, shoots/catches right, and is 6'5" (77 inches) and 215 pounds. Born 2000-01-13 in Florence, SC, USA. Player ID 8480891.
+
+Darnell Nurse is a defenseman (D) for the San Jose Sharks. He wears sweater number 25, shoots/catches left, and is 6'4" (76 inches) and 215 pounds. Born 1995-02-04 in Hamilton, ON, CAN. Player ID 8477498.
+
+Dmitry Orlov is a defenseman (D) for the San Jose Sharks. He wears sweater number 9, shoots/catches left, and is 5'11" (71 inches) and 215 pounds. Born 1991-07-23 in Novokuznetsk, RUS. Player ID 8475200.
+
+Jacob Trouba is a defenseman (D) for the San Jose Sharks. He wears sweater number 65, shoots/catches right, and is 6'3" (75 inches) and 215 pounds. Born 1994-02-26 in Rochester, MI, USA. Player ID 8476885.
+
+Yaroslav Askarov is a goalie (G) for the San Jose Sharks. He wears sweater number 30, shoots/catches right, and is 6'3" (75 inches) and 180 pounds. Born 2002-06-16 in Omsk, RUS. Player ID 8482137.
+
+Alex Nedeljkovic is a goalie (G) for the San Jose Sharks. He wears sweater number 33, shoots/catches left, and is 6'0" (72 inches) and 205 pounds. Born 1996-01-07 in Parma, OH, USA. Player ID 8477968.

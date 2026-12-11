@@ -1,0 +1,53 @@
+Source: https://api-web.nhle.com/v1/roster/BOS/current. The server redirected to https://api-web.nhle.com/v1/roster/BOS/20262027. Retrieved 2026-12-11 14:53 EST.
+
+The current Boston Bruins (BOS) roster has 15 forwards, 8 defensemen, and 2 goalies.
+
+Morgan Geekie is a center (C) for the Boston Bruins. He wears sweater number 39, shoots/catches right, and is 6'3" (75 inches) and 212 pounds. Born 1998-07-20 in Strathclair, MB, CAN. Player ID 8479987.
+
+James Hagens is a center (C) for the Boston Bruins. He wears sweater number 44, shoots/catches left, and is 5'11" (71 inches) and 186 pounds. Born 2006-11-03 in Hauppauge, NY, USA. Player ID 8485395.
+
+Ivan Ivan is a center (C) for the Boston Bruins. He wears sweater number 49, shoots/catches left, and is 6'0" (72 inches) and 206 pounds. Born 2002-08-20 in Ostrava, CZE. Player ID 8483930.
+
+Tanner Jeannot is a left wing (L) for the Boston Bruins. He wears sweater number 84, shoots/catches left, and is 6'2" (74 inches) and 222 pounds. Born 1997-05-29 in Estevan, SK, CAN. Player ID 8479661.
+
+Mark Kastelic is a center (C) for the Boston Bruins. He wears sweater number 47, shoots/catches right, and is 6'4" (76 inches) and 231 pounds. Born 1999-03-11 in Phoenix, AZ, USA. Player ID 8480355.
+
+Marat Khusnutdinov is a center (C) for the Boston Bruins. He wears sweater number 92, shoots/catches left, and is 5'10" (70 inches) and 189 pounds. Born 2002-07-17 in Moscow, RUS. Player ID 8482177.
+
+Sean Kuraly is a center (C) for the Boston Bruins. He wears sweater number 52, shoots/catches left, and is 6'2" (74 inches) and 214 pounds. Born 1993-01-20 in Niagara Falls, NY, USA. Player ID 8476374.
+
+Elias Lindholm is a center (C) for the Boston Bruins. He wears sweater number 28, shoots/catches right, and is 6'1" (73 inches) and 204 pounds. Born 1994-12-02 in Boden, SWE. Player ID 8477496.
+
+Fraser Minten is a center (C) for the Boston Bruins. He wears sweater number 93, shoots/catches left, and is 6'2" (74 inches) and 207 pounds. Born 2004-07-05 in Vancouver, BC, CAN. Player ID 8483489.
+
+Casey Mittelstadt is a center (C) for the Boston Bruins. He wears sweater number 11, shoots/catches left, and is 6'1" (73 inches) and 202 pounds. Born 1998-11-22 in Eden Prairie, MN, USA. Player ID 8479999.
+
+David Pastrnak is a right wing (R) for the Boston Bruins. He wears sweater number 88, shoots/catches right, and is 6'0" (72 inches) and 199 pounds. Born 1996-05-25 in Havirov, CZE. Player ID 8477956.
+
+JJ Peterka is a right wing (R) for the Boston Bruins. He wears sweater number 10, shoots/catches left, and is 6'0" (72 inches) and 184 pounds. Born 2002-01-14 in Munich, DEU. Player ID 8482175.
+
+Matthew Poitras is a center (C) for the Boston Bruins. He wears sweater number 51, shoots/catches right, and is 6'0" (72 inches) and 189 pounds. Born 2004-03-10 in Whitby, ON, CAN. Player ID 8483505.
+
+Alex Steeves is a center (C) for the Boston Bruins. He wears sweater number 21, shoots/catches left, and is 6'0" (72 inches) and 205 pounds. Born 1999-12-10 in Saint Paul, MN, USA. Player ID 8482634.
+
+Pavel Zacha is a center (C) for the Boston Bruins. He wears sweater number 18, shoots/catches left, and is 6'4" (76 inches) and 212 pounds. Born 1997-04-06 in Brno, CZE. Player ID 8478401.
+
+Jonathan Aspirot is a defenseman (D) for the Boston Bruins. He wears sweater number 45, shoots/catches left, and is 6'0" (72 inches) and 216 pounds. Born 1999-05-16 in Mascouche, QC, CAN. Player ID 8481219.
+
+Will Borgen is a defenseman (D) for the Boston Bruins. He wears sweater number 17, shoots/catches right, and is 6'3" (75 inches) and 200 pounds. Born 1996-12-19 in Moorhead, MN, USA. Player ID 8478840.
+
+Frederic Brunet is a defenseman (D) for the Boston Bruins. He wears sweater number 42, shoots/catches left, and is 6'3" (75 inches) and 203 pounds. Born 2003-08-21 in Gatineau, QC, CAN. Player ID 8483017.
+
+Connor Clifton is a defenseman (D) for the Boston Bruins. He wears sweater number 75, shoots/catches right, and is 6'0" (72 inches) and 200 pounds. Born 1995-04-28 in Matawan, NJ, USA. Player ID 8477365.
+
+Hampus Lindholm is a defenseman (D) for the Boston Bruins. He wears sweater number 27, shoots/catches left, and is 6'4" (76 inches) and 220 pounds. Born 1994-01-20 in Helsingborg, SWE. Player ID 8476854.
+
+Mason Lohrei is a defenseman (D) for the Boston Bruins. He wears sweater number 6, shoots/catches left, and is 6'5" (77 inches) and 224 pounds. Born 2001-01-17 in Baton Rouge, LA, USA. Player ID 8482511.
+
+Charlie McAvoy is a defenseman (D) for the Boston Bruins. He wears sweater number 73, shoots/catches right, and is 6'1" (73 inches) and 215 pounds. Born 1997-12-21 in Long Beach, NY, USA. Player ID 8479325.
+
+Nikita Zadorov is a defenseman (D) for the Boston Bruins. He wears sweater number 91, shoots/catches left, and is 6'7" (79 inches) and 244 pounds. Born 1995-04-16 in Moscow, RUS. Player ID 8477507.
+
+Michael DiPietro is a goalie (G) for the Boston Bruins. He wears sweater number 30, shoots/catches left, and is 6'1" (73 inches) and 207 pounds. Born 1999-06-09 in Windsor, ON, CAN. Player ID 8480022.
+
+Jeremy Swayman is a goalie (G) for the Boston Bruins. He wears sweater number 1, shoots/catches left, and is 6'3" (75 inches) and 196 pounds. Born 1998-11-24 in Anchorage, AK, USA. Player ID 8480280.

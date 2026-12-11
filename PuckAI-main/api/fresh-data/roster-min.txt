@@ -1,0 +1,51 @@
+Source: https://api-web.nhle.com/v1/roster/MIN/current. The server redirected to https://api-web.nhle.com/v1/roster/MIN/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Minnesota Wild (MIN) roster has 14 forwards, 8 defensemen, and 2 goalies.
+
+Matt Boldy is a left wing (L) for the Minnesota Wild. He wears sweater number 12, shoots/catches left, and is 6'2" (74 inches) and 201 pounds. Born 2001-04-05 in Milford, MA, USA. Player ID 8481557.
+
+Bobby Brink is a right wing (R) for the Minnesota Wild. He wears sweater number 10, shoots/catches right, and is 5'8" (68 inches) and 169 pounds. Born 2001-07-08 in Minnetonka, MN, USA. Player ID 8481553.
+
+Blake Coleman is a left wing (L) for the Minnesota Wild. He wears sweater number 20, shoots/catches left, and is 5'11" (71 inches) and 199 pounds. Born 1991-11-28 in Plano, TX, USA. Player ID 8476399.
+
+Joel Eriksson Ek is a center (C) for the Minnesota Wild. He wears sweater number 14, shoots/catches left, and is 6'3" (75 inches) and 207 pounds. Born 1997-01-29 in Karlstad, SWE. Player ID 8478493.
+
+Marcus Foligno is a left wing (L) for the Minnesota Wild. He wears sweater number 17, shoots/catches left, and is 6'3" (75 inches) and 226 pounds. Born 1991-08-10 in Buffalo, NY, USA. Player ID 8475220.
+
+Nick Foligno is a left wing (L) for the Minnesota Wild. He wears sweater number 71, shoots/catches left, and is 6'0" (72 inches) and 210 pounds. Born 1987-10-31 in Buffalo, NY, USA. Player ID 8473422.
+
+Dylan Gambrell is a center (C) for the Minnesota Wild. He wears sweater number 23, shoots/catches right, and is 6'0" (72 inches) and 191 pounds. Born 1996-08-26 in Bonney Lake, WA, USA. Player ID 8479580.
+
+Ryan Hartman is a right wing (R) for the Minnesota Wild. He wears sweater number 38, shoots/catches right, and is 6'0" (72 inches) and 197 pounds. Born 1994-09-20 in Hilton Head Island, SC, USA. Player ID 8477451.
+
+Kirill Kaprizov is a left wing (L) for the Minnesota Wild. He wears sweater number 97, shoots/catches left, and is 5'10" (70 inches) and 202 pounds. Born 1997-04-26 in Novokuznetsk, RUS. Player ID 8478864.
+
+Michael McCarron is a center (C) for the Minnesota Wild. He wears sweater number 47, shoots/catches right, and is 6'6" (78 inches) and 232 pounds. Born 1995-03-07 in Grosse Pointe, MI, USA. Player ID 8477446.
+
+Maxim Shabanov is a right wing (R) for the Minnesota Wild. He wears sweater number 49, shoots/catches left, and is 5'9" (69 inches) and 167 pounds. Born 2000-10-07 in Chelyabinsk, RUS. Player ID 8485702.
+
+Nico Sturm is a center (C) for the Minnesota Wild. He wears sweater number 78, shoots/catches left, and is 6'3" (75 inches) and 209 pounds. Born 1995-05-03 in Augsburg, DEU. Player ID 8481477.
+
+Yakov Trenin is a center (C) for the Minnesota Wild. He wears sweater number 13, shoots/catches left, and is 6'2" (74 inches) and 201 pounds. Born 1997-01-13 in Chelyabinsk, RUS. Player ID 8478508.
+
+Danila Yurov is a right wing (R) for the Minnesota Wild. He wears sweater number 22, shoots/catches left, and is 6'1" (73 inches) and 178 pounds. Born 2003-12-22 in Chelyabinsk, RUS. Player ID 8483525.
+
+Zach Bogosian is a defenseman (D) for the Minnesota Wild. He wears sweater number 24, shoots/catches right, and is 6'3" (75 inches) and 231 pounds. Born 1990-07-15 in Massena, NY, USA. Player ID 8474567.
+
+Jonas Brodin is a defenseman (D) for the Minnesota Wild. He wears sweater number 25, shoots/catches left, and is 6'2" (74 inches) and 196 pounds. Born 1993-07-12 in Karlstad, SWE. Player ID 8476463.
+
+Brock Faber is a defenseman (D) for the Minnesota Wild. He wears sweater number 7, shoots/catches right, and is 6'1" (73 inches) and 200 pounds. Born 2002-08-22 in Maple Grove, MN, USA. Player ID 8482122.
+
+Quinn Hughes is a defenseman (D) for the Minnesota Wild. He wears sweater number 43, shoots/catches left, and is 5'10" (70 inches) and 180 pounds. Born 1999-10-14 in Orlando, FL, USA. Player ID 8480800.
+
+Matt Kiersted is a defenseman (D) for the Minnesota Wild. He wears sweater number 26, shoots/catches left, and is 6'0" (72 inches) and 182 pounds. Born 1998-04-14 in Elk River, MN, USA. Player ID 8482641.
+
+Olli Maatta is a defenseman (D) for the Minnesota Wild. He wears sweater number 3, shoots/catches left, and is 6'2" (74 inches) and 207 pounds. Born 1994-08-22 in Jyväskylä, FIN. Player ID 8476874.
+
+David Spacek is a defenseman (D) for the Minnesota Wild. He wears sweater number 82, shoots/catches right, and is 6'0" (72 inches) and 174 pounds. Born 2003-02-18 in Columbus, OH, USA. Player ID 8483766.
+
+Jared Spurgeon is a defenseman (D) for the Minnesota Wild. He wears sweater number 46, shoots/catches right, and is 5'9" (69 inches) and 166 pounds. Born 1989-11-29 in Edmonton, AB, CAN. Player ID 8474716.
+
+Filip Gustavsson is a goalie (G) for the Minnesota Wild. He wears sweater number 32, shoots/catches left, and is 6'2" (74 inches) and 184 pounds. Born 1998-06-07 in Skelleftea, SWE. Player ID 8479406.
+
+Jesper Wallstedt is a goalie (G) for the Minnesota Wild. He wears sweater number 30, shoots/catches left, and is 6'3" (75 inches) and 214 pounds. Born 2002-11-14 in Vasteras, SWE. Player ID 8482661.

@@ -1,0 +1,53 @@
+Source: https://api-web.nhle.com/v1/roster/PIT/current. The server redirected to https://api-web.nhle.com/v1/roster/PIT/20262027. Retrieved 2026-12-11 14:51 EST.
+
+The current Pittsburgh Penguins (PIT) roster has 16 forwards, 7 defensemen, and 2 goalies.
+
+Justin Brazeau is a right wing (R) for the Pittsburgh Penguins. He wears sweater number 16, shoots/catches right, and is 6'7" (79 inches) and 236 pounds. Born 1998-02-02 in New Liskeard, ON, CAN. Player ID 8479638.
+
+Atley Calvert is a center (C) for the Pittsburgh Penguins. He wears sweater number 84, shoots/catches right, and is 6'1" (73 inches) and 203 pounds. Born 2003-09-17 in Moose Jaw, SK, CAN. Player ID 8483833.
+
+Egor Chinakhov is a right wing (R) for the Pittsburgh Penguins. He wears sweater number 59, shoots/catches left, and is 6'1" (73 inches) and 206 pounds. Born 2001-02-01 in Omsk, RUS. Player ID 8482475.
+
+Sidney Crosby is a center (C) for the Pittsburgh Penguins. He wears sweater number 87, shoots/catches left, and is 5'11" (71 inches) and 206 pounds. Born 1987-08-07 in Cole Harbour, NS, CAN. Player ID 8471675.
+
+Connor Dewar is a center (C) for the Pittsburgh Penguins. He wears sweater number 19, shoots/catches left, and is 5'10" (70 inches) and 187 pounds. Born 1999-06-26 in The Pas, MB, CAN. Player ID 8480980.
+
+Ben Kindel is a center (C) for the Pittsburgh Penguins. He wears sweater number 81, shoots/catches right, and is 5'11" (71 inches) and 183 pounds. Born 2007-04-19 in Coquitlam, BC, CAN. Player ID 8485414.
+
+Ville Koivunen is a right wing (R) for the Pittsburgh Penguins. He wears sweater number 41, shoots/catches left, and is 6'0" (72 inches) and 186 pounds. Born 2003-06-13 in Oulu, FIN. Player ID 8482758.
+
+Hendrix Lapierre is a center (C) for the Pittsburgh Penguins. He wears sweater number 22, shoots/catches left, and is 6'0" (72 inches) and 191 pounds. Born 2002-02-09 in Gatineau, QC, CAN. Player ID 8482148.
+
+Blake Lizotte is a center (C) for the Pittsburgh Penguins. He wears sweater number 46, shoots/catches left, and is 5'9" (69 inches) and 176 pounds. Born 1997-12-13 in Lindstrom, MN, USA. Player ID 8481481.
+
+Evgeni Malkin is a center (C) for the Pittsburgh Penguins. He wears sweater number 71, shoots/catches left, and is 6'5" (77 inches) and 211 pounds. Born 1986-07-31 in Magnitogorsk, RUS. Player ID 8471215.
+
+Rutger McGroarty is a right wing (R) for the Pittsburgh Penguins. He wears sweater number 2, shoots/catches left, and is 6'2" (74 inches) and 212 pounds. Born 2004-03-30 in Lincoln, NE, USA. Player ID 8483487.
+
+Tommy Novak is a center (C) for the Pittsburgh Penguins. He wears sweater number 18, shoots/catches left, and is 6'1" (73 inches) and 188 pounds. Born 1997-04-28 in St. Paul, MN, USA. Player ID 8478438.
+
+Rickard Rakell is a right wing (R) for the Pittsburgh Penguins. He wears sweater number 67, shoots/catches right, and is 6'1" (73 inches) and 190 pounds. Born 1993-05-05 in Sundbyberg, SWE. Player ID 8476483.
+
+Nick Robertson is a left wing (L) for the Pittsburgh Penguins. He wears sweater number 14, shoots/catches left, and is 5'9" (69 inches) and 180 pounds. Born 2001-09-11 in Pasadena, CA, USA. Player ID 8481582.
+
+Bryan Rust is a right wing (R) for the Pittsburgh Penguins. He wears sweater number 17, shoots/catches right, and is 5'11" (71 inches) and 206 pounds. Born 1992-05-11 in Pontiac, MI, USA. Player ID 8475810.
+
+Elmer Soderblom is a left wing (L) for the Pittsburgh Penguins. He wears sweater number 25, shoots/catches left, and is 6'8" (80 inches) and 254 pounds. Born 2001-07-05 in Gothenburg, SWE. Player ID 8481725.
+
+Declan Carlile is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 72, shoots/catches left, and is 6'3" (75 inches) and 192 pounds. Born 2000-05-18 in Hartland, MI, USA. Player ID 8483398.
+
+Samuel Girard is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 49, shoots/catches left, and is 5'10" (70 inches) and 184 pounds. Born 1998-05-12 in Roberval, QC, CAN. Player ID 8479398.
+
+Erik Karlsson is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 65, shoots/catches right, and is 6'0" (72 inches) and 185 pounds. Born 1990-05-31 in Landsbro, SWE. Player ID 8474578.
+
+Kaedan Korczak is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 6, shoots/catches right, and is 6'3" (75 inches) and 206 pounds. Born 2001-01-29 in Yorkton, SK, CAN. Player ID 8481527.
+
+Kris Letang is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 58, shoots/catches right, and is 6'0" (72 inches) and 199 pounds. Born 1987-04-24 in Montréal, QC, CAN. Player ID 8471724.
+
+Spencer Stastney is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 24, shoots/catches left, and is 5'11" (71 inches) and 196 pounds. Born 2000-01-04 in Woodridge, IL, USA. Player ID 8481056.
+
+Trevor van Riemsdyk is a defenseman (D) for the Pittsburgh Penguins. He wears sweater number 57, shoots/catches right, and is 6'3" (75 inches) and 209 pounds. Born 1991-07-24 in Middletown, NJ, USA. Player ID 8477845.
+
+Sergei Murashov is a goalie (G) for the Pittsburgh Penguins. He wears sweater number 1, shoots/catches right, and is 6'2" (74 inches) and 186 pounds. Born 2004-04-01 in Yaroslavl, RUS. Player ID 8483703.
+
+Arturs Silovs is a goalie (G) for the Pittsburgh Penguins. He wears sweater number 37, shoots/catches left, and is 6'4" (76 inches) and 219 pounds. Born 2001-03-22 in Riga, LVA. Player ID 8481668.

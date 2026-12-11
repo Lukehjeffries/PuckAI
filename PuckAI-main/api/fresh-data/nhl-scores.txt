@@ -1,0 +1,11 @@
+Source: https://api-web.nhle.com/v1/score/now. The server redirected to https://api-web.nhle.com/v1/score/2026-12-11. Retrieved 2026-12-11 14:51 EST.
+
+NHL scores for 2026-12-11. This snapshot has 4 games. Previous date 2026-12-10; next date 2026-12-12.
+
+Rangers (NYR) None at Red Wings (DET) None, 2026-12-11. The game has not started. Venue: Little Caesars Arena.
+
+Flames (CGY) None at Flyers (PHI) None, 2026-12-11. The game has not started. Venue: Xfinity Mobile Arena.
+
+Islanders (NYI) None at Hurricanes (CAR) None, 2026-12-11. The game has not started. Venue: Lenovo Center.
+
+Kings (LAK) None at Sharks (SJS) None, 2026-12-11. The game has not started. Venue: SAP Center at San Jose.
