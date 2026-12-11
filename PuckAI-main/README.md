@@ -8,7 +8,7 @@ With Python 3 and Ollama installed:
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r rag-lab/requirements.txt -r Frontend/requirements.txt tzdata
+.\.venv\Scripts\python.exe -m pip install -r raglab/requirements.txt -r Frontend/requirements.txt tzdata
 ollama pull qwen2.5:3b
 .\.venv\Scripts\python.exe api/fetch_nhl_api.py
 .\.venv\Scripts\python.exe rag-lab/index.py
